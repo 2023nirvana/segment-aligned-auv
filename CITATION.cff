@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "Please attribute the accompanying working manuscript; publication metadata is pending."
+type: software
+title: "Segment-Aligned AUV: Service-Boundary Alignment for Asynchronous Data Collection"
+version: 0.1.0
+date-released: 2026-09-15
+authors:
+  - family-names: Zhang
+    given-names: Kunhao
+  - family-names: Xu
+    given-names: Jingzehua
+  - family-names: Ma
+    given-names: Dongfang
+  - family-names: Li
+    given-names: Xiaofan
+abstract: "Local research artifact accompanying the working manuscript Segment-Aligned Motion Learning for Asynchronous Surface-Assisted Multi-AUV Data Collection. No publication or acceptance is claimed."

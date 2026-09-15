@@ -1,0 +1,800 @@
+{
+  "artifact": "segment-aligned-auv",
+  "version": "0.1.0",
+  "snapshot": "2026-09-15",
+  "status": "local release candidate; rights/license pending",
+  "manuscript_sha256": "0551a08b819a218b51e187d21f91b593d53c6febccb9df2605f11926f7dadfb9",
+  "fleet_results_included": false,
+  "files": [
+    {
+      "path": ".gitignore",
+      "bytes": 156,
+      "sha256": "c8beb7df6f91b8796ab215b9fe3e6d4736f1595ec5946759d1484e9944fb13c6",
+      "adaptation": "new release documentation, metadata, test, or orchestration"
+    },
+    {
+      "path": "CITATION.cff",
+      "bytes": 667,
+      "sha256": "2a8c5bf5848bb95631c0ff2e8be7183f7ce85cbcfbdf2c1bccb5072386e539d8",
+      "adaptation": "new release documentation, metadata, test, or orchestration"
+    },
+    {
+      "path": "EVIDENCE_MAP.md",
+      "bytes": 3383,
+      "sha256": "98931667157c78b87e152006351b40edcf4c839822776ecabd676301645a31dd",
+      "adaptation": "new release documentation, metadata, test, or orchestration"
+    },
+    {
+      "path": "LICENSE-NOTICE.md",
+      "bytes": 1180,
+      "sha256": "a411db1c33880950b50a180ebe0786c1169aae10a4bb8934685998521a729bc6",
+      "adaptation": "new release documentation, metadata, test, or orchestration"
+    },
+    {
+      "path": "README.md",
+      "bytes": 8367,
+      "sha256": "f9bfdc0c38d1f80c4a97b1d009a711408abe0a1783acda170fcd14fb82ef642b",
+      "adaptation": "new release documentation, metadata, test, or orchestration"
+    },
+    {
+      "path": "README_CN.md",
+      "bytes": 2079,
+      "sha256": "ba504ff7d6547be3b41e09e674475228adeca2439a4c47763a305e81056b981a",
+      "adaptation": "new release documentation, metadata, test, or orchestration"
+    },
+    {
+      "path": "REPRODUCING.md",
+      "bytes": 7477,
+      "sha256": "8fcf27b3ef7f3c91a9d0b89d7149358efbc6e01224c27a3c9acd519605143ae4",
+      "adaptation": "new release documentation, metadata, test, or orchestration"
+    },
+    {
+      "path": "VALIDATION.md",
+      "bytes": 3218,
+      "sha256": "acee5ad0702cf88f7785547dff4d1818f913a6af15b276cf22d23b68bc13d18f",
+      "adaptation": "new release documentation, metadata, test, or orchestration"
+    },
+    {
+      "path": "artifacts/data/phase1_multiseed/final_test/ddpg_seed_101.csv",
+      "bytes": 10045,
+      "sha256": "f699ed7901e3c6c5ca9632e0499680ad277815e4745c2f2d712d185857798953",
+      "source": "icassp2027_rewrite/data/phase1_multiseed/final_test/ddpg_seed_101.csv",
+      "adaptation": "byte-for-byte recorded evidence",
+      "source_sha256": "f699ed7901e3c6c5ca9632e0499680ad277815e4745c2f2d712d185857798953"
+    },
+    {
+      "path": "artifacts/data/phase1_multiseed/final_test/ddpg_seed_202.csv",
+      "bytes": 10208,
+      "sha256": "af17c7bbcab6b98993530d89dc63c4a9d4cbcb98ee52fb86690fd2c7ee330d86",
+      "source": "icassp2027_rewrite/data/phase1_multiseed/final_test/ddpg_seed_202.csv",
+      "adaptation": "byte-for-byte recorded evidence",
+      "source_sha256": "af17c7bbcab6b98993530d89dc63c4a9d4cbcb98ee52fb86690fd2c7ee330d86"
+    },
+    {
+      "path": "artifacts/data/phase1_multiseed/final_test/ddpg_seed_303.csv",
+      "bytes": 9834,
+      "sha256": "af47312e8351f6a3c457c19a43c0481f1b71300694634d6480c8dd57aa896711",
+      "source": "icassp2027_rewrite/data/phase1_multiseed/final_test/ddpg_seed_303.csv",
+      "adaptation": "byte-for-byte recorded evidence",
+      "source_sha256": "af47312e8351f6a3c457c19a43c0481f1b71300694634d6480c8dd57aa896711"
+    },
+    {
+      "path": "artifacts/data/phase1_multiseed/final_test/ddpg_seed_404.csv",
+      "bytes": 10300,
+      "sha256": "9a4f8edb3ce8a0809e2fe30f8ac6068ab61b7385f637eb1c18c195a25a32b104",
+      "source": "icassp2027_rewrite/data/phase1_multiseed/final_test/ddpg_seed_404.csv",
+      "adaptation": "byte-for-byte recorded evidence",
+      "source_sha256": "9a4f8edb3ce8a0809e2fe30f8ac6068ab61b7385f637eb1c18c195a25a32b104"
+    },
+    {
+      "path": "artifacts/data/phase1_multiseed/final_test/ddpg_seed_505.csv",
+      "bytes": 8066,
+      "sha256": "f2621cf5931fbb5457c24403e2319ec9621cc533d7c5ec21ccf37ccf28d48ab7",
+      "source": "icassp2027_rewrite/data/phase1_multiseed/final_test/ddpg_seed_505.csv",
+      "adaptation": "byte-for-byte recorded evidence",
+      "source_sha256": "f2621cf5931fbb5457c24403e2319ec9621cc533d7c5ec21ccf37ccf28d48ab7"
+    },
+    {
+      "path": "artifacts/data/phase1_multiseed/final_test/lac_pure_seed_101.csv",
+      "bytes": 14939,
+      "sha256": "0b8e4d3c9f80b0774f565f294fbc46cd9386a1c244dfee79b1336c255bffb663",
+      "source": "icassp2027_rewrite/data/phase1_multiseed/final_test/lac_pure_seed_101.csv",
+      "adaptation": "byte-for-byte recorded evidence",
+      "source_sha256": "0b8e4d3c9f80b0774f565f294fbc46cd9386a1c244dfee79b1336c255bffb663"
+    },
+    {
+      "path": "artifacts/data/phase1_multiseed/final_test/lac_pure_seed_202.csv",
+      "bytes": 14861,
+      "sha256": "320890b998695e314ed45ae909d111be45bb81977a9e79912ebe4ae2b10e9e8a",
+      "source": "icassp2027_rewrite/data/phase1_multiseed/final_test/lac_pure_seed_202.csv",
+      "adaptation": "byte-for-byte recorded evidence",
+      "source_sha256": "320890b998695e314ed45ae909d111be45bb81977a9e79912ebe4ae2b10e9e8a"
+    },
+    {
+      "path": "artifacts/data/phase1_multiseed/final_test/lac_pure_seed_303.csv",
+      "bytes": 14901,
+      "sha256": "7fb07db562721f9d034b97268cedcb2276d6680291a3513a0677b24d18b7fb35",
+      "source": "icassp2027_rewrite/data/phase1_multiseed/final_test/lac_pure_seed_303.csv",
+      "adaptation": "byte-for-byte recorded evidence",
+      "source_sha256": "7fb07db562721f9d034b97268cedcb2276d6680291a3513a0677b24d18b7fb35"
+    },
+    {
+      "path": "artifacts/data/phase1_multiseed/final_test/lac_pure_seed_404.csv",
+      "bytes": 14712,
+      "sha256": "33bbe261e160c600fc666fae680e259ab949d0d5d28d9286b56b89ea08a3857a",
+      "source": "icassp2027_rewrite/data/phase1_multiseed/final_test/lac_pure_seed_404.csv",
+      "adaptation": "byte-for-byte recorded evidence",
+      "source_sha256": "33bbe261e160c600fc666fae680e259ab949d0d5d28d9286b56b89ea08a3857a"
+    },
+    {
+      "path": "artifacts/data/phase1_multiseed/final_test/lac_pure_seed_505.csv",
+      "bytes": 14713,
+      "sha256": "0d3226668e55bbbe955fbd47e45e0eadd13586b1dc8ae4ab7e16e1fc97c52585",
+      "source": "icassp2027_rewrite/data/phase1_multiseed/final_test/lac_pure_seed_505.csv",
+      "adaptation": "byte-for-byte recorded evidence",
+      "source_sha256": "0d3226668e55bbbe955fbd47e45e0eadd13586b1dc8ae4ab7e16e1fc97c52585"
+    },
+    {
+      "path": "artifacts/data/phase1_multiseed/final_test/sa_lac_seed_101.csv",
+      "bytes": 14820,
+      "sha256": "a3429af0eeec148ad346e2939bb4e936bc1eaa0cc383d1a0d3a6731e12c9c218",
+      "source": "icassp2027_rewrite/data/phase1_multiseed/final_test/sa_lac_seed_101.csv",
+      "adaptation": "byte-for-byte recorded evidence",
+      "source_sha256": "a3429af0eeec148ad346e2939bb4e936bc1eaa0cc383d1a0d3a6731e12c9c218"
+    },
+    {
+      "path": "artifacts/data/phase1_multiseed/final_test/sa_lac_seed_202.csv",
+      "bytes": 14855,
+      "sha256": "6215eb7f1436159e76d9f49a9fc5e5daff817da9f2e634ec72685564a6fc502f",
+      "source": "icassp2027_rewrite/data/phase1_multiseed/final_test/sa_lac_seed_202.csv",
+      "adaptation": "byte-for-byte recorded evidence",
+      "source_sha256": "6215eb7f1436159e76d9f49a9fc5e5daff817da9f2e634ec72685564a6fc502f"
+    },
+    {
+      "path": "artifacts/data/phase1_multiseed/final_test/sa_lac_seed_303.csv",
+      "bytes": 14784,
+      "sha256": "b21851dea692c36d66e9791343af8c300767bb37ae300fa81bfc6bd33d14b61d",
+      "source": "icassp2027_rewrite/data/phase1_multiseed/final_test/sa_lac_seed_303.csv",
+      "adaptation": "byte-for-byte recorded evidence",
+      "source_sha256": "b21851dea692c36d66e9791343af8c300767bb37ae300fa81bfc6bd33d14b61d"
+    },
+    {
+      "path": "artifacts/data/phase1_multiseed/final_test/sa_lac_seed_404.csv",
+      "bytes": 14819,
+      "sha256": "5935db57a1cd38f8cbb0de2f833bb636d051066019a567ab0e123e5197eda411",
+      "source": "icassp2027_rewrite/data/phase1_multiseed/final_test/sa_lac_seed_404.csv",
+      "adaptation": "byte-for-byte recorded evidence",
+      "source_sha256": "5935db57a1cd38f8cbb0de2f833bb636d051066019a567ab0e123e5197eda411"
+    },
+    {
+      "path": "artifacts/data/phase1_multiseed/final_test/sa_lac_seed_505.csv",
+      "bytes": 14703,
+      "sha256": "28554e11e3a3e84f320fb458599a82095288458a5becd1b05c99ab7ac69af7e8",
+      "source": "icassp2027_rewrite/data/phase1_multiseed/final_test/sa_lac_seed_505.csv",
+      "adaptation": "byte-for-byte recorded evidence",
+      "source_sha256": "28554e11e3a3e84f320fb458599a82095288458a5becd1b05c99ab7ac69af7e8"
+    },
+    {
+      "path": "artifacts/data/phase1_multiseed/final_test/sac_seed_101.csv",
+      "bytes": 10464,
+      "sha256": "11525c87f72b4a026b8972b9a4aa68d56e002da07cab169895c0e78497397200",
+      "source": "icassp2027_rewrite/data/phase1_multiseed/final_test/sac_seed_101.csv",
+      "adaptation": "byte-for-byte recorded evidence",
+      "source_sha256": "11525c87f72b4a026b8972b9a4aa68d56e002da07cab169895c0e78497397200"
+    },
+    {
+      "path": "artifacts/data/phase1_multiseed/final_test/sac_seed_202.csv",
+      "bytes": 10298,
+      "sha256": "c6ecea6e1f4dc8dbe76df45db55307f5883c0791655bcc653ad4cb507766f35c",
+      "source": "icassp2027_rewrite/data/phase1_multiseed/final_test/sac_seed_202.csv",
+      "adaptation": "byte-for-byte recorded evidence",
+      "source_sha256": "c6ecea6e1f4dc8dbe76df45db55307f5883c0791655bcc653ad4cb507766f35c"
+    },
+    {
+      "path": "artifacts/data/phase1_multiseed/final_test/sac_seed_303.csv",
+      "bytes": 10382,
+      "sha256": "e3ef9ecb65b2e140557c99c1241b9551330fbe49916fa60af8807257a96c8450",
+      "source": "icassp2027_rewrite/data/phase1_multiseed/final_test/sac_seed_303.csv",
+      "adaptation": "byte-for-byte recorded evidence",
+      "source_sha256": "e3ef9ecb65b2e140557c99c1241b9551330fbe49916fa60af8807257a96c8450"
+    },
+    {
+      "path": "artifacts/data/phase1_multiseed/final_test/sac_seed_404.csv",
+      "bytes": 10362,
+      "sha256": "62649536dbe48b6fc5bd1fd234d84072d5fbe9150b74882c4d910d3206d83861",
+      "source": "icassp2027_rewrite/data/phase1_multiseed/final_test/sac_seed_404.csv",
+      "adaptation": "byte-for-byte recorded evidence",
+      "source_sha256": "62649536dbe48b6fc5bd1fd234d84072d5fbe9150b74882c4d910d3206d83861"
+    },
+    {
+      "path": "artifacts/data/phase1_multiseed/final_test/sac_seed_505.csv",
+      "bytes": 10319,
+      "sha256": "fe22246db23ed90d84aeebcb0807fe236121a0273c99ba8190f8d4a97dffe6e2",
+      "source": "icassp2027_rewrite/data/phase1_multiseed/final_test/sac_seed_505.csv",
+      "adaptation": "byte-for-byte recorded evidence",
+      "source_sha256": "fe22246db23ed90d84aeebcb0807fe236121a0273c99ba8190f8d4a97dffe6e2"
+    },
+    {
+      "path": "artifacts/data/reviewer_priority/event_aligned_sac/paired_test/event_sac_ep400.csv",
+      "bytes": 48342,
+      "sha256": "dc57143e2a6236a53808c5d81d9bc35238b5063c560b6fc7ff46ff0bc6110184",
+      "source": "icassp2027_rewrite/data/reviewer_priority/event_aligned_sac/paired_test/event_sac_ep400.csv",
+      "adaptation": "byte-for-byte recorded evidence",
+      "source_sha256": "dc57143e2a6236a53808c5d81d9bc35238b5063c560b6fc7ff46ff0bc6110184"
+    },
+    {
+      "path": "artifacts/data/reviewer_priority/event_sac_500_20260915/paired_test/event_sac_ep500.csv",
+      "bytes": 48102,
+      "sha256": "77824b41ff7c6cb1e3fa6065afcfbf128dfa628ed99831ddbd170dec269c6d4b",
+      "source": "icassp2027_rewrite/data/reviewer_priority/event_sac_500_20260915/paired_test/event_sac_ep500.csv",
+      "adaptation": "byte-for-byte recorded evidence",
+      "source_sha256": "77824b41ff7c6cb1e3fa6065afcfbf128dfa628ed99831ddbd170dec269c6d4b"
+    },
+    {
+      "path": "artifacts/data/reviewer_priority/paired_test/mask_ep400_both.csv",
+      "bytes": 68601,
+      "sha256": "791cb2676114a8aaa86b1285cb5dba2581f96e0cf7c3f9ed33bed3d7c0a57dd8",
+      "source": "icassp2027_rewrite/data/reviewer_priority/paired_test/mask_ep400_both.csv",
+      "adaptation": "byte-for-byte recorded evidence",
+      "source_sha256": "791cb2676114a8aaa86b1285cb5dba2581f96e0cf7c3f9ed33bed3d7c0a57dd8"
+    },
+    {
+      "path": "artifacts/data/reviewer_priority/paired_test/mask_ep400_l.csv",
+      "bytes": 67636,
+      "sha256": "ef997926b788746d140d622b520cf844ce8ff2fde553421ba308fa611088383c",
+      "source": "icassp2027_rewrite/data/reviewer_priority/paired_test/mask_ep400_l.csv",
+      "adaptation": "byte-for-byte recorded evidence",
+      "source_sha256": "ef997926b788746d140d622b520cf844ce8ff2fde553421ba308fa611088383c"
+    },
+    {
+      "path": "artifacts/data/reviewer_priority/paired_test/mask_ep400_none.csv",
+      "bytes": 67799,
+      "sha256": "336d804f180ff34474eafe16d3970ee54c93d790a8801693bea5557901a0987d",
+      "source": "icassp2027_rewrite/data/reviewer_priority/paired_test/mask_ep400_none.csv",
+      "adaptation": "byte-for-byte recorded evidence",
+      "source_sha256": "336d804f180ff34474eafe16d3970ee54c93d790a8801693bea5557901a0987d"
+    },
+    {
+      "path": "artifacts/data/reviewer_priority/paired_test/mask_ep400_q.csv",
+      "bytes": 67899,
+      "sha256": "9ce8226756d24b34496b84293ca32193dfea5028aecab1dced069a31656989c1",
+      "source": "icassp2027_rewrite/data/reviewer_priority/paired_test/mask_ep400_q.csv",
+      "adaptation": "byte-for-byte recorded evidence",
+      "source_sha256": "9ce8226756d24b34496b84293ca32193dfea5028aecab1dced069a31656989c1"
+    },
+    {
+      "path": "artifacts/data/reviewer_priority/theory_diagnostics/event_records.csv",
+      "bytes": 264555,
+      "sha256": "5982664810a0a4c709853f5c8b64ccbffc233e7f4cf0bbbd2dd19c9d672a9df5",
+      "source": "icassp2027_rewrite/data/reviewer_priority/theory_diagnostics/event_records.csv",
+      "adaptation": "byte-for-byte recorded evidence",
+      "source_sha256": "5982664810a0a4c709853f5c8b64ccbffc233e7f4cf0bbbd2dd19c9d672a9df5"
+    },
+    {
+      "path": "artifacts/data/reviewer_priority/theory_diagnostics/nonarrival_records.csv",
+      "bytes": 3419989,
+      "sha256": "f9e56b9b84d447bc5b959b709e74d212bd0964132b72f61301a0a8f388956d32",
+      "source": "icassp2027_rewrite/data/reviewer_priority/theory_diagnostics/nonarrival_records.csv",
+      "adaptation": "byte-for-byte recorded evidence",
+      "source_sha256": "f9e56b9b84d447bc5b959b709e74d212bd0964132b72f61301a0a8f388956d32"
+    },
+    {
+      "path": "artifacts/data/scaling_event/radius_sweep/radius_10.csv",
+      "bytes": 234887,
+      "sha256": "fe2030c2aaf2b27d37bd3451085427caec5b48602bd9d21bf5a07f473de98d83",
+      "source": "icassp2027_rewrite/data/scaling_event/radius_sweep/radius_10.csv",
+      "adaptation": "byte-for-byte recorded evidence",
+      "source_sha256": "fe2030c2aaf2b27d37bd3451085427caec5b48602bd9d21bf5a07f473de98d83"
+    },
+    {
+      "path": "artifacts/data/scaling_event/radius_sweep/radius_4.csv",
+      "bytes": 230555,
+      "sha256": "dc9f826ed8a649c602228826545ffc199ad2e57e011712b86921d21dfcdd1300",
+      "source": "icassp2027_rewrite/data/scaling_event/radius_sweep/radius_4.csv",
+      "adaptation": "byte-for-byte recorded evidence",
+      "source_sha256": "dc9f826ed8a649c602228826545ffc199ad2e57e011712b86921d21dfcdd1300"
+    },
+    {
+      "path": "artifacts/data/scaling_event/radius_sweep/radius_8.csv",
+      "bytes": 234058,
+      "sha256": "ffd704888bab2952edb447ef83c3c7fd8e154bf2a045f7aa5eb837a36183b254",
+      "source": "icassp2027_rewrite/data/scaling_event/radius_sweep/radius_8.csv",
+      "adaptation": "byte-for-byte recorded evidence",
+      "source_sha256": "ffd704888bab2952edb447ef83c3c7fd8e154bf2a045f7aa5eb837a36183b254"
+    },
+    {
+      "path": "artifacts/learning/ddpg_seed_101.csv",
+      "bytes": 19893,
+      "sha256": "dbac060b31573373c120a84e98867c50551105ed67abf37b44ae249ea21fadc0",
+      "source": "icassp2027_rewrite/data/phase1_multiseed/training/ddpg/seed_101/training_history.json",
+      "adaptation": "500 raw episodes; lossless projection of episode/uploads/propulsion_energy_kj/overflow_ratio; no smoothing",
+      "source_sha256": "ef6e3e6404219cfb527d4541b7ea02398529a2556a21ed4cdf330d72589375b0"
+    },
+    {
+      "path": "artifacts/learning/ddpg_seed_202.csv",
+      "bytes": 18903,
+      "sha256": "769b1147f6e56961843c9dc4a570bc64e2cb1ab7debb34f7aeca344b62e49d01",
+      "source": "icassp2027_rewrite/data/phase1_multiseed/training/ddpg/seed_202/training_history.json",
+      "adaptation": "500 raw episodes; lossless projection of episode/uploads/propulsion_energy_kj/overflow_ratio; no smoothing",
+      "source_sha256": "60923f2753886234e3576d716eabb05513fe51d2c6ec6b0bcada461ed60497cf"
+    },
+    {
+      "path": "artifacts/learning/ddpg_seed_303.csv",
+      "bytes": 19656,
+      "sha256": "54594a3f213f7f69fa61ba5cb15c17110e5e9f9603377272c702d2f7af57795f",
+      "source": "icassp2027_rewrite/data/phase1_multiseed/training/ddpg/seed_303/training_history.json",
+      "adaptation": "500 raw episodes; lossless projection of episode/uploads/propulsion_energy_kj/overflow_ratio; no smoothing",
+      "source_sha256": "7e777552394e7318bd3197cd1a711ddfd1e415aad2f6862166d9da12b1d12737"
+    },
+    {
+      "path": "artifacts/learning/ddpg_seed_404.csv",
+      "bytes": 20211,
+      "sha256": "fd479e3395a35d7e507b58678a97f7945f4e830c1cb51c2cd4997246c7ff9a6b",
+      "source": "icassp2027_rewrite/data/phase1_multiseed/training/ddpg/seed_404/training_history.json",
+      "adaptation": "500 raw episodes; lossless projection of episode/uploads/propulsion_energy_kj/overflow_ratio; no smoothing",
+      "source_sha256": "6c9bd30c187ea3b4d47f52ede3f918a4bda135cba5d70951babdbee0271371fa"
+    },
+    {
+      "path": "artifacts/learning/ddpg_seed_505.csv",
+      "bytes": 19326,
+      "sha256": "d4582a26a06403d417180b2d5b10d4e02d31a843cd6cdbd9ae269c0919844bce",
+      "source": "icassp2027_rewrite/data/phase1_multiseed/training/ddpg/seed_505/training_history.json",
+      "adaptation": "500 raw episodes; lossless projection of episode/uploads/propulsion_energy_kj/overflow_ratio; no smoothing",
+      "source_sha256": "464cec95d87d6772db9dd6b6b7ff3a47e8e7803b3263a509f0ef768cef59f4da"
+    },
+    {
+      "path": "artifacts/learning/lac_pure_seed_101.csv",
+      "bytes": 17353,
+      "sha256": "ddd7308cfb6b6c9e396065615cb01007e65c302b577c6211b45654ebea38161b",
+      "source": "icassp2027_rewrite/data/phase1_multiseed/training/lac_pure/seed_101/training_history.json",
+      "adaptation": "500 raw episodes; lossless projection of episode/uploads/propulsion_energy_kj/overflow_ratio; no smoothing",
+      "source_sha256": "1f92d05900ae1302d7a33254fb6eb5523f2f0644ced1b5d84cdd47b7c4d5d0b3"
+    },
+    {
+      "path": "artifacts/learning/lac_pure_seed_202.csv",
+      "bytes": 17348,
+      "sha256": "927d2153fed20bc69c5b36c976f2920f177b19734916c07a80e091fdc8129ed8",
+      "source": "icassp2027_rewrite/data/phase1_multiseed/training/lac_pure/seed_202/training_history.json",
+      "adaptation": "500 raw episodes; lossless projection of episode/uploads/propulsion_energy_kj/overflow_ratio; no smoothing",
+      "source_sha256": "32486610df87e313b99bedb43d88b3c079c791ad67dce28bcfb198043ec5fb67"
+    },
+    {
+      "path": "artifacts/learning/lac_pure_seed_303.csv",
+      "bytes": 16305,
+      "sha256": "7288106fcec0f74a8f4979a4e608614fd960ca3f3357d657bbfbc0bd71ef481e",
+      "source": "icassp2027_rewrite/data/phase1_multiseed/training/lac_pure/seed_303/training_history.json",
+      "adaptation": "500 raw episodes; lossless projection of episode/uploads/propulsion_energy_kj/overflow_ratio; no smoothing",
+      "source_sha256": "804599718a94725db6136313909ee7a7b4c60daf5b1995175313f0b1f6b38e56"
+    },
+    {
+      "path": "artifacts/learning/lac_pure_seed_404.csv",
+      "bytes": 19353,
+      "sha256": "a2f9458f3196b7ff8e39bc20205b1b57000b560b14877d9a692893c5c41aa45e",
+      "source": "icassp2027_rewrite/data/phase1_multiseed/training/lac_pure/seed_404/training_history.json",
+      "adaptation": "500 raw episodes; lossless projection of episode/uploads/propulsion_energy_kj/overflow_ratio; no smoothing",
+      "source_sha256": "0669a768ab59f5639f542cdbf5cb47ce21d8046dfd355615d8b296fd1d27c603"
+    },
+    {
+      "path": "artifacts/learning/lac_pure_seed_505.csv",
+      "bytes": 17016,
+      "sha256": "ad7415a65a49c9d6202c71c02d571aefa7077d0ab10f9f32c770097dcd348613",
+      "source": "icassp2027_rewrite/data/phase1_multiseed/training/lac_pure/seed_505/training_history.json",
+      "adaptation": "500 raw episodes; lossless projection of episode/uploads/propulsion_energy_kj/overflow_ratio; no smoothing",
+      "source_sha256": "b7afcfbe13836ccadbd7ad3bd3dce5b1d2260129656d8f28eed3eb48a9a1459f"
+    },
+    {
+      "path": "artifacts/learning/sa_lac_seed_101.csv",
+      "bytes": 16945,
+      "sha256": "3ba7005d6a7cb6bf22b4fc3c6b001ac58dc30c4609a34a5f717cdf37dcaa71ec",
+      "source": "icassp2027_rewrite/data/phase1_multiseed/training/sa_lac/seed_101/training_history.json",
+      "adaptation": "500 raw episodes; lossless projection of episode/uploads/propulsion_energy_kj/overflow_ratio; no smoothing",
+      "source_sha256": "226f11abcb16f756de49c3692ea56e6ff71a33131008bfcacbce421171bc5058"
+    },
+    {
+      "path": "artifacts/learning/sa_lac_seed_202.csv",
+      "bytes": 16478,
+      "sha256": "a57c0b1ef3e24617acb72af7973cd7f79867f84bd00634fb3ccee78ab4f602c9",
+      "source": "icassp2027_rewrite/data/phase1_multiseed/training/sa_lac/seed_202/training_history.json",
+      "adaptation": "500 raw episodes; lossless projection of episode/uploads/propulsion_energy_kj/overflow_ratio; no smoothing",
+      "source_sha256": "d0a3db34b9c3cd08a361dbee414cfcdd3a78c746b4722841fea637125427a811"
+    },
+    {
+      "path": "artifacts/learning/sa_lac_seed_303.csv",
+      "bytes": 16273,
+      "sha256": "03ecb84f7530d1179b5e8fb9b43f84acb9e08aceccbc1e9c0edeff521bea5162",
+      "source": "icassp2027_rewrite/data/phase1_multiseed/training/sa_lac/seed_303/training_history.json",
+      "adaptation": "500 raw episodes; lossless projection of episode/uploads/propulsion_energy_kj/overflow_ratio; no smoothing",
+      "source_sha256": "1e6dec422f0544c2835ad3025e6d876309a3d2d2929f648b10ae5368898dc8e0"
+    },
+    {
+      "path": "artifacts/learning/sa_lac_seed_404.csv",
+      "bytes": 18097,
+      "sha256": "30cab4847bfdcc04007c269fbf4aaa8f943a41e11fd4068a0b4236fc8e98fef3",
+      "source": "icassp2027_rewrite/data/phase1_multiseed/training/sa_lac/seed_404/training_history.json",
+      "adaptation": "500 raw episodes; lossless projection of episode/uploads/propulsion_energy_kj/overflow_ratio; no smoothing",
+      "source_sha256": "3dd0c446e03e2e92b0a82a4ffe9ad753a2001dc6fbe589afac8021b32324b148"
+    },
+    {
+      "path": "artifacts/learning/sa_lac_seed_505.csv",
+      "bytes": 16917,
+      "sha256": "85fc0407f2c6b180e7a51f34286c4498a3329ce79206a64d0aba175bbe9250d3",
+      "source": "icassp2027_rewrite/data/phase1_multiseed/training/sa_lac/seed_505/training_history.json",
+      "adaptation": "500 raw episodes; lossless projection of episode/uploads/propulsion_energy_kj/overflow_ratio; no smoothing",
+      "source_sha256": "4308087bec00b94d5f54f4e61a14919cec0a129938abfd010b33183c82433702"
+    },
+    {
+      "path": "artifacts/learning/sac_seed_101.csv",
+      "bytes": 17437,
+      "sha256": "40b0a40cd286c192957d0c4c5514a78476e1b02e967583567bf215df0fc130cc",
+      "source": "icassp2027_rewrite/data/phase1_multiseed/training/sac/seed_101/training_history.json",
+      "adaptation": "500 raw episodes; lossless projection of episode/uploads/propulsion_energy_kj/overflow_ratio; no smoothing",
+      "source_sha256": "219dbde11d08b328f49624008482043e648b2d07cf8f86c73ca058cd0260ada1"
+    },
+    {
+      "path": "artifacts/learning/sac_seed_202.csv",
+      "bytes": 17033,
+      "sha256": "e4ec01ef26cba028d1a3175aa3a1778d401ad59e7d82ec1a6ff01f0ca2fbaeaf",
+      "source": "icassp2027_rewrite/data/phase1_multiseed/training/sac/seed_202/training_history.json",
+      "adaptation": "500 raw episodes; lossless projection of episode/uploads/propulsion_energy_kj/overflow_ratio; no smoothing",
+      "source_sha256": "f23cf08149bbadd17c10a6ab860bb95f3da19ae5a50820966d5fdba45b4a5c59"
+    },
+    {
+      "path": "artifacts/learning/sac_seed_303.csv",
+      "bytes": 16404,
+      "sha256": "138e21e27ce6de2141df617121db2d23fc5909c3433292b9e85ab0c53116bd16",
+      "source": "icassp2027_rewrite/data/phase1_multiseed/training/sac/seed_303/training_history.json",
+      "adaptation": "500 raw episodes; lossless projection of episode/uploads/propulsion_energy_kj/overflow_ratio; no smoothing",
+      "source_sha256": "61aed987a4f822968bfa72b3c921e68c89dfe6b30c34edcd4473cb41e350c8f9"
+    },
+    {
+      "path": "artifacts/learning/sac_seed_404.csv",
+      "bytes": 19011,
+      "sha256": "1f74a73e8887d2110137df90d99d1964642d57dba0b89d34ec950d989f633bd6",
+      "source": "icassp2027_rewrite/data/phase1_multiseed/training/sac/seed_404/training_history.json",
+      "adaptation": "500 raw episodes; lossless projection of episode/uploads/propulsion_energy_kj/overflow_ratio; no smoothing",
+      "source_sha256": "8adc2c9160b5dd459bc8335b3f419514e7e5ec8f975195774044510ef5e9d386"
+    },
+    {
+      "path": "artifacts/learning/sac_seed_505.csv",
+      "bytes": 18083,
+      "sha256": "6dd595e5c710335da737408f70333da0c09ec904f90b0c2792a3b0bd521a49c8",
+      "source": "icassp2027_rewrite/data/phase1_multiseed/training/sac/seed_505/training_history.json",
+      "adaptation": "500 raw episodes; lossless projection of episode/uploads/propulsion_energy_kj/overflow_ratio; no smoothing",
+      "source_sha256": "6b41c102c096f68a74da299740ad7a6cf15441f8be1173d8f23bf4fe436f7423"
+    },
+    {
+      "path": "artifacts/trajectories/locked_timeline_SA-LAC.json",
+      "bytes": 16203,
+      "sha256": "2a9a675803d510347bf097763d3ed06f5b206168385fe17e216a93b907213ef2",
+      "source": "ICASSP2027_TEXT_REVISION_20260915_R4/figures/data/locked_timeline_SA-LAC.json",
+      "adaptation": "byte-for-byte recorded evidence",
+      "source_sha256": "2a9a675803d510347bf097763d3ed06f5b206168385fe17e216a93b907213ef2"
+    },
+    {
+      "path": "artifacts/trajectories/locked_timeline_SAC.json",
+      "bytes": 16214,
+      "sha256": "2e06b778119cc3437edea231f1191cf55c0efb34262e99c00e85a03970a71158",
+      "source": "ICASSP2027_TEXT_REVISION_20260915_R4/figures/data/locked_timeline_SAC.json",
+      "adaptation": "byte-for-byte recorded evidence",
+      "source_sha256": "2e06b778119cc3437edea231f1191cf55c0efb34262e99c00e85a03970a71158"
+    },
+    {
+      "path": "artifacts/trajectories/paired_rollout_locked_9pt_data.xlsx",
+      "bytes": 114158,
+      "sha256": "9e3fadbfa55645168b1d3a4b48a5124e745d6961746c719f016a9c4b485df226",
+      "source": "icassp2027_rewrite/figures/v5_fused/paired_rollout_locked_9pt_data.xlsx",
+      "adaptation": "byte-for-byte recorded evidence",
+      "source_sha256": "9e3fadbfa55645168b1d3a4b48a5124e745d6961746c719f016a9c4b485df226"
+    },
+    {
+      "path": "configs/paper_protocol.json",
+      "bytes": 1555,
+      "sha256": "7303a896de5c0ef343f162833996add931862089263a07a15944d12dd7e75cc7",
+      "adaptation": "new release documentation, metadata, test, or orchestration"
+    },
+    {
+      "path": "core/base_agent.py",
+      "bytes": 13098,
+      "sha256": "fb20b2bf406e4c94fe10bdc07765fa1f15cab02e2956b29094bb06e32cf9ef50",
+      "source": "_archive/modified_code/base_agent.py",
+      "adaptation": "byte-for-byte copy",
+      "source_sha256": "fb20b2bf406e4c94fe10bdc07765fa1f15cab02e2956b29094bb06e32cf9ef50"
+    },
+    {
+      "path": "core/ealf_module.py",
+      "bytes": 9638,
+      "sha256": "537325698c0af410aca72dafc91a501b68d77d3ee2e70b36b5773b3c868778ea",
+      "source": "_archive/modified_code/ealf_module.py",
+      "adaptation": "byte-for-byte copy",
+      "source_sha256": "537325698c0af410aca72dafc91a501b68d77d3ee2e70b36b5773b3c868778ea"
+    },
+    {
+      "path": "core/env.py",
+      "bytes": 22889,
+      "sha256": "4c374ba281c62deac4ce176aa87f78e4dc331217ecd4f868b81cf89b8f5c4f6a",
+      "source": "_archive/modified_code/env.py",
+      "adaptation": "byte-for-byte copy",
+      "source_sha256": "4c374ba281c62deac4ce176aa87f78e4dc331217ecd4f868b81cf89b8f5c4f6a"
+    },
+    {
+      "path": "core/hilac_agent.py",
+      "bytes": 14678,
+      "sha256": "29f73f54e4851948974ea491b8ff2684169bffece36c1b9bfb84e70907e0f947",
+      "source": "_archive/modified_code/hilac_agent.py",
+      "adaptation": "byte-for-byte copy",
+      "source_sha256": "29f73f54e4851948974ea491b8ff2684169bffece36c1b9bfb84e70907e0f947"
+    },
+    {
+      "path": "core/lac_core.py",
+      "bytes": 9003,
+      "sha256": "d73496dce4655a5a4d6b6a7fd3090a74b6ee2aae42868bbb057ee34cf76b84c2",
+      "source": "_archive/modified_code/lac_core.py",
+      "adaptation": "byte-for-byte copy",
+      "source_sha256": "d73496dce4655a5a4d6b6a7fd3090a74b6ee2aae42868bbb057ee34cf76b84c2"
+    },
+    {
+      "path": "core/lyapunov_td3.py",
+      "bytes": 29123,
+      "sha256": "8a78b4309dabeafc4984abe7f6b9bf29f396842750b0cda97dfaaaacf063ca9f",
+      "source": "_archive/modified_code/lyapunov_td3.py",
+      "adaptation": "byte-for-byte copy",
+      "source_sha256": "8a78b4309dabeafc4984abe7f6b9bf29f396842750b0cda97dfaaaacf063ca9f"
+    },
+    {
+      "path": "core/stability_utils.py",
+      "bytes": 5498,
+      "sha256": "5ae32b19c0e208f1b1a20cb25330d1e58bc59045cead9bcde9e8f66ddce839ea",
+      "source": "_archive/modified_code/stability_utils.py",
+      "adaptation": "byte-for-byte copy",
+      "source_sha256": "5ae32b19c0e208f1b1a20cb25330d1e58bc59045cead9bcde9e8f66ddce839ea"
+    },
+    {
+      "path": "core/td3.py",
+      "bytes": 10195,
+      "sha256": "b35bdadac744fdb78d9ae3512693eb8fd55a6e55a790de7d3f6412a4b30fcf5a",
+      "source": "_archive/modified_code/td3.py",
+      "adaptation": "byte-for-byte copy",
+      "source_sha256": "b35bdadac744fdb78d9ae3512693eb8fd55a6e55a790de7d3f6412a4b30fcf5a"
+    },
+    {
+      "path": "core/tidewave_usbl.py",
+      "bytes": 10591,
+      "sha256": "19f8946e3ebdecc886393be18b799ebf0f77f400878d884e05ac76384eadc9dc",
+      "source": "_archive/modified_code/tidewave_usbl.py",
+      "adaptation": "byte-for-byte copy",
+      "source_sha256": "19f8946e3ebdecc886393be18b799ebf0f77f400878d884e05ac76384eadc9dc"
+    },
+    {
+      "path": "requirements-train.txt",
+      "bytes": 33,
+      "sha256": "96df305457ef8de6de59aa93407b290d00d66ba8cf00734a8472c5b8ad16baa1",
+      "adaptation": "new release documentation, metadata, test, or orchestration"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 210,
+      "sha256": "9f070a56f15e56e5df5201d76cee6a602d563aa96b3c2017b7c4deb81b52927c",
+      "adaptation": "new release documentation, metadata, test, or orchestration"
+    },
+    {
+      "path": "research/experiments/phase1_multiseed/ddpg_agent.py",
+      "bytes": 2159,
+      "sha256": "ed20219b713d7a323e7291f0fdbda391d968209ac5742adc3546b5b63ededc10",
+      "source": "icassp2027_rewrite/experiments/phase1_multiseed/ddpg_agent.py",
+      "adaptation": "byte-for-byte copy",
+      "source_sha256": "ed20219b713d7a323e7291f0fdbda391d968209ac5742adc3546b5b63ededc10"
+    },
+    {
+      "path": "research/experiments/phase1_multiseed/evaluate_checkpoints.py",
+      "bytes": 16937,
+      "sha256": "b8b734eabbc3e0d547c6501bd3257505a450b928314897f7aedb979529ac5bc5",
+      "source": "icassp2027_rewrite/experiments/phase1_multiseed/evaluate_checkpoints.py",
+      "adaptation": "portable paths; plotting input/output adapters only",
+      "source_sha256": "e02cf51c805a71026ae632ce24e802abe0c79793674ef2efd7f43149c5dc2f8e"
+    },
+    {
+      "path": "research/experiments/phase1_multiseed/evaluate_trained_seed.py",
+      "bytes": 4313,
+      "sha256": "667ba5873999f5c0dbe9fc8f9be9c3f31650ffdb176415c5dcfccb8879ccbaac",
+      "source": "icassp2027_rewrite/experiments/phase1_multiseed/evaluate_trained_seed.py",
+      "adaptation": "portable paths; plotting input/output adapters only",
+      "source_sha256": "0d1dbe2b01524c92cab910b7eade92c2cdf19235a9e4598fed3ca190658efec3"
+    },
+    {
+      "path": "research/experiments/phase1_multiseed/segment_aligned_agent.py",
+      "bytes": 4818,
+      "sha256": "97f7a5601847fa113198a080e58a9538434eae3a1ab8401cf95bb1e63224bdf2",
+      "source": "icassp2027_rewrite/experiments/phase1_multiseed/segment_aligned_agent.py",
+      "adaptation": "byte-for-byte copy",
+      "source_sha256": "97f7a5601847fa113198a080e58a9538434eae3a1ab8401cf95bb1e63224bdf2"
+    },
+    {
+      "path": "research/experiments/phase1_multiseed/train_baseline.py",
+      "bytes": 6522,
+      "sha256": "ecf276c6db73d0560c273532ae0ad5d4f5726050069ec2f182330a8a45c3b5dc",
+      "source": "icassp2027_rewrite/experiments/phase1_multiseed/train_baseline.py",
+      "adaptation": "portable paths; plotting input/output adapters only",
+      "source_sha256": "9226416e988b1cbbf1d4f0edce4efdc16645049574bf51d0ada2301040318538"
+    },
+    {
+      "path": "research/experiments/phase1_multiseed/train_salac.py",
+      "bytes": 7908,
+      "sha256": "73148db53f817e69c75a91371b029abdd6a6472cf2a9f6901e922a664d8cb208",
+      "source": "icassp2027_rewrite/experiments/phase1_multiseed/train_salac.py",
+      "adaptation": "portable paths; plotting input/output adapters only",
+      "source_sha256": "5efe5ca090b7d397bddc971a454a95ccfad7af7f99377013b5be2de85659eaf0"
+    },
+    {
+      "path": "research/experiments/reviewer_priority/collect_theory_diagnostics.py",
+      "bytes": 16283,
+      "sha256": "861d9b7a71530cc895b05fc3be98441e679a5fb048b4536d219f5e95402aec5d",
+      "source": "icassp2027_rewrite/experiments/reviewer_priority/collect_theory_diagnostics.py",
+      "adaptation": "portable paths; plotting input/output adapters only",
+      "source_sha256": "69285230f36dd9e0bd857f32dba4fe437ff3aea454c388f31d6b2ade0b8f8f64"
+    },
+    {
+      "path": "research/experiments/reviewer_priority/evaluate_event_aligned_sac.py",
+      "bytes": 3892,
+      "sha256": "85b64a1b4044df9b78ea4f14951e59ca7200bbfe535db61486f4485b10ae77be",
+      "source": "icassp2027_rewrite/experiments/reviewer_priority/evaluate_event_aligned_sac.py",
+      "adaptation": "portable paths; output filenames follow requested checkpoint number",
+      "source_sha256": "d1f3eae415135a7158348ef207a008ef4f2d3b05bb891777fb6baea17983ad92"
+    },
+    {
+      "path": "research/experiments/reviewer_priority/evaluate_reviewer_models.py",
+      "bytes": 5660,
+      "sha256": "688bd73773840a5cbb2c822f2ff32d8cc5518742d4f098b274606256a9ed5d52",
+      "source": "icassp2027_rewrite/experiments/reviewer_priority/evaluate_reviewer_models.py",
+      "adaptation": "portable paths; plotting input/output adapters only",
+      "source_sha256": "de889bbda16b649abeb8bf703d2ba239f3f989f4caca7f746123a9351ea843dc"
+    },
+    {
+      "path": "research/experiments/reviewer_priority/event_aligned_sac_agent.py",
+      "bytes": 6774,
+      "sha256": "0d657bfb7055f799408d8033a72d151a3256478ed39607102b330434c2188201",
+      "source": "icassp2027_rewrite/experiments/reviewer_priority/event_aligned_sac_agent.py",
+      "adaptation": "byte-for-byte copy",
+      "source_sha256": "0d657bfb7055f799408d8033a72d151a3256478ed39607102b330434c2188201"
+    },
+    {
+      "path": "research/experiments/reviewer_priority/factorized_mask_agent.py",
+      "bytes": 5788,
+      "sha256": "6f358a3157536eed4cbd9d612fc5caa94b7b671a72afaa954fe70239b6b5ca2d",
+      "source": "icassp2027_rewrite/experiments/reviewer_priority/factorized_mask_agent.py",
+      "adaptation": "byte-for-byte copy",
+      "source_sha256": "6f358a3157536eed4cbd9d612fc5caa94b7b671a72afaa954fe70239b6b5ca2d"
+    },
+    {
+      "path": "research/experiments/reviewer_priority/test_factorized_mask.py",
+      "bytes": 1227,
+      "sha256": "c9a24bf975905155aa1d14c348b4ab9f156309ac58274ee8949655b03c8a515b",
+      "source": "icassp2027_rewrite/experiments/reviewer_priority/test_factorized_mask.py",
+      "adaptation": "portable paths; plotting input/output adapters only",
+      "source_sha256": "ca60215c57e325b0bd718d4a5e563036604c8ee91b2943a0557267e889e08f45"
+    },
+    {
+      "path": "research/experiments/reviewer_priority/train_event_aligned_sac.py",
+      "bytes": 7917,
+      "sha256": "e93de3bc07de6d5b52bd1140040cf6e54ea78e4f11177de582ef392bb98630a6",
+      "source": "icassp2027_rewrite/experiments/reviewer_priority/train_event_aligned_sac.py",
+      "adaptation": "portable paths; plotting input/output adapters only",
+      "source_sha256": "19fed4c6b1148bf917ec4084e62c43b0d7f40dd7dabef00fca31e06858ad7eef"
+    },
+    {
+      "path": "research/experiments/reviewer_priority/train_factorial_mask.py",
+      "bytes": 8921,
+      "sha256": "b15d61bbad8de761127f9dd1fd9ad5b168e3ceefd20d473e7a9f229d3d650ef9",
+      "source": "icassp2027_rewrite/experiments/reviewer_priority/train_factorial_mask.py",
+      "adaptation": "portable paths; plotting input/output adapters only",
+      "source_sha256": "a94380b632b1a453af8c3ed860852e4e3302bf5e62c95f760ab2ad8de41142b5"
+    },
+    {
+      "path": "research/experiments/scaling_event/evaluate_fleet_r4.py",
+      "bytes": 13324,
+      "sha256": "3244ea41c3fa3bb2c4a562d6573e971e38d3f51466df00674d98a23a92eba430",
+      "source": "icassp2027_rewrite/experiments/scaling_event/evaluate_fleet_r4.py",
+      "adaptation": "portable paths; plotting input/output adapters only",
+      "source_sha256": "3ba6c971a19d8cfbc026fda5ea339259a61d1ecdbc9cbf73f53f237e8fffc12f"
+    },
+    {
+      "path": "research/experiments/scaling_event/reliable_checkpoint.py",
+      "bytes": 1760,
+      "sha256": "98f5797788d9546a3cde2e85ad3b3e49e30bbba1e513abdd5d9bcdd52b80c9cc",
+      "source": "icassp2027_rewrite/experiments/scaling_event/reliable_checkpoint.py",
+      "adaptation": "byte-for-byte copy",
+      "source_sha256": "98f5797788d9546a3cde2e85ad3b3e49e30bbba1e513abdd5d9bcdd52b80c9cc"
+    },
+    {
+      "path": "research/experiments/scaling_event/scalable_env.py",
+      "bytes": 3622,
+      "sha256": "e5d0f1c91fb436c088f03207bba1d9aa93e524a0ca75fc4af60d8ac5f6ac7e31",
+      "source": "icassp2027_rewrite/experiments/scaling_event/scalable_env.py",
+      "adaptation": "portable paths; plotting input/output adapters only",
+      "source_sha256": "427bd3cc36d86fa65d04f8d9c8d19a9e88fd2aeaebba5ee7809ee1d15a015259"
+    },
+    {
+      "path": "research/experiments/scaling_event/summarize_fleet_r4.py",
+      "bytes": 5115,
+      "sha256": "38d4ff62a4ba03ebbb1620485f42d86c2746cb9b48a76c77641e94eff159b70b",
+      "source": "icassp2027_rewrite/experiments/scaling_event/summarize_fleet_r4.py",
+      "adaptation": "portable --data-root; status file optional, complete histories/tests/checkpoint hashes still required",
+      "source_sha256": "adfc96aae20e3ddeb5b652a88f27d6124a7a5e2681482c896fa749378caca1c8"
+    },
+    {
+      "path": "research/experiments/scaling_event/train_scaling_reliable.py",
+      "bytes": 10586,
+      "sha256": "0ed72a6d862b27b4909dcad509f917568cf832aaca4ae4a6f85ef22aab9ee989",
+      "source": "icassp2027_rewrite/experiments/scaling_event/train_scaling_reliable.py",
+      "adaptation": "portable paths; plotting input/output adapters only",
+      "source_sha256": "a74d2c74639f24f643a6f4d6e8298716283b8d8d170541d801f36ea6ad626649"
+    },
+    {
+      "path": "research/experiments/scaling_event/verify_full_resume.py",
+      "bytes": 2664,
+      "sha256": "0ebf2cc10e57b4916e52bc4b3aaf2b3aeea5c1d87bb08f045520dac53668a24e",
+      "source": "icassp2027_rewrite/experiments/scaling_event/verify_full_resume.py",
+      "adaptation": "portable paths; plotting input/output adapters only",
+      "source_sha256": "0971f1cb2f53dd31a3397f3308c05b0880bf11a2f314593fb3fc29607380961c"
+    },
+    {
+      "path": "scripts/package_release.py",
+      "bytes": 3573,
+      "sha256": "f83e7ad59daa619530e59f8e17b3ac97fb5188b2a2eecedf04f5fb92c4f47ab7",
+      "adaptation": "new release documentation, metadata, test, or orchestration"
+    },
+    {
+      "path": "scripts/plot_diagnostics.py",
+      "bytes": 4217,
+      "sha256": "15c04cb73b1bc9edf1efbf13f12f3502698793776a118d4311bb3c1d4ea5d355",
+      "source": "icassp2027_rewrite/figures/plot_v5_fused_theory.py",
+      "adaptation": "portable paths; plotting input/output adapters only",
+      "source_sha256": "914be6265c460818e0bb85a4fcb761a5731410529089c24f25fc934be5f98f3a"
+    },
+    {
+      "path": "scripts/plot_learning.py",
+      "bytes": 4587,
+      "sha256": "90083a2093df576b21b9b16ff0cccc12df6e3af0c0da2869d16ffbefa5ca7065",
+      "source": "ICASSP2027_TEXT_REVISION_20260915_R4/advisor_notes/refresh_learning_label.py",
+      "adaptation": "portable paths; plotting input/output adapters only",
+      "source_sha256": "78350210b2931291005469c7ec239d4c49c1bfc181be49b2c4f9169d52743d95"
+    },
+    {
+      "path": "scripts/plot_trajectories.py",
+      "bytes": 7765,
+      "sha256": "6a6e687e5824766e816dd18fe2264c04d0060f4b815d7d02be72d54b8efd0341",
+      "source": "ICASSP2027_TEXT_REVISION_20260915_R4/advisor_notes/plot_evidence_r4.py",
+      "adaptation": "portable artifact paths; omit unverified radius checkpoint-budget subtitle; no numeric changes",
+      "source_sha256": "dd5ed295f4a41be4bba56b4cd9a76b7fc179cb694e957a93b3cacd1fd3cb8f50"
+    },
+    {
+      "path": "scripts/reproduce_figures.py",
+      "bytes": 548,
+      "sha256": "f0bde8332b23a1b91a4488a8827ecd65b86591465e9ac2976584460fef2b8bf5",
+      "adaptation": "new release documentation, metadata, test, or orchestration"
+    },
+    {
+      "path": "scripts/run.py",
+      "bytes": 5969,
+      "sha256": "5e791930248a976d508b9bbd5c392c8a382d7a1254754d1a2f2acb17bf2d7bed",
+      "adaptation": "new release documentation, metadata, test, or orchestration"
+    },
+    {
+      "path": "scripts/verify_artifact.py",
+      "bytes": 7160,
+      "sha256": "b3936764b9d7877828730f265c1d8f402a47e4522fb069bfcc040e8d04bc2e7c",
+      "adaptation": "new release documentation, metadata, test, or orchestration"
+    },
+    {
+      "path": "tests/smoke_learning.py",
+      "bytes": 3014,
+      "sha256": "6bc1bef92f6b971a44c1be49a3eaefb0555ba5a9a734d17e266e88a4b15d86cc",
+      "adaptation": "new release documentation, metadata, test, or orchestration"
+    },
+    {
+      "path": "tests/test_artifact.py",
+      "bytes": 990,
+      "sha256": "c2d0ae465c7c835d9939ff14816b4bf9ac618956920c5581ab6c7705db6e1f26",
+      "adaptation": "new release documentation, metadata, test, or orchestration"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "snapshot": "2026-09-15",
+  "paper_title": "Segment-Aligned Motion Learning for Asynchronous Surface-Assisted Multi-AUV Data Collection",
+  "status": "working manuscript; two-AUV recorded evidence; fleet extension pending",
+  "environment": {
+    "usv": 1, "auv": 2, "sensors": 30,
+    "horizontal_area_m": [200, 200], "depth_m": 100,
+    "communication_radius_m": 6, "step_seconds": 1,
+    "sensor_transmit_power_w": 0.03, "acoustic_frequency_khz": 20,
+    "current_disturbance_enabled": false
+  },
+  "training_seeds": [101, 202, 303, 404, 505],
+  "benchmark_training_episodes": 500,
+  "ablation_checkpoint_episode": 400,
+  "steps_per_episode": 500,
+  "paired_test_scenarios": {"first": 9000, "last": 9019},
+  "theory_test_scenarios": {"first": 9000, "last": 9004},
+  "radius_test_scenarios": {"first": 12000, "last": 12019},
+  "radius_values_m": [4, 8, 10],
+  "radius_checkpoint_note": "Legacy protocol labels final_ep500, whereas an old plotting subtitle labels 400 episodes. Supplied row statistics are retained; this package does not claim a verified radius checkpoint budget.",
+  "locked_trajectory": {"training_seed": 101, "scenario_seed": 9013, "service_entries": {"SA-LAC": 24, "Entry-SAC": 19}},
+  "statistics": "mean and sample SD across five training-seed averages; paired t intervals with df=4",
+  "uploads_definition": "service initiations, including transfers unfinished at the horizon",
+  "fleet_extension": {"auv_counts": [3, 4], "training_episodes": 500, "scenario_first": 15000, "scenario_last": 15019, "results_included": false}
+}
