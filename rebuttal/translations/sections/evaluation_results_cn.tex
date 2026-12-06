@@ -1,0 +1,96 @@
+% 由完整的五种子实验单元自动生成的英文结果译文。
+\subsubsection*{完成服务与载荷}
+SA-LAC 同时提高完成服务数和完成批次载荷（表~\ref{tab:completed} 和表~\ref{tab:paired_completion}）。相对于采用相同架构的 Entry-LAC 控制组，完成服务数和完成载荷的平均增益分别为 17.6\% 和 10.9\%；相对于 Entry-SAC，两者分别为 23.1\% 和 14.6\%。对每个入口自举基线，全部五个种子在两项指标上均呈现正差值，且各对应配对 95\% 区间均排除零。因此，增益延伸到了同一评估时域内已完成的数据收集工作：未完成上传不计入完成批次载荷。完整的冻结策略评估包含 90 个作业和 1,800 个回合；四种主要方法在标称条件下的服务发起均值均在舍入精度内复现投稿值。
+\begin{table}[htbp]\centering\small
+\caption{500 个训练回合、$T=500$ 下的标称评估：五种子均值 $\pm$ SD，每个种子 20 个场景。载荷来自计时完成的批次。粗体表示每列的最高均值；配对比较见表~\ref{tab:paired_completion}。}\label{tab:completed}
+\begin{tabular}{@{}lrrr@{}}\toprule
+方法 & 发起服务数 & 完成服务数 & 完成载荷（Mb） \\
+\midrule
+\textbf{SA-LAC} & $\mathbf{22.99\pm1.18}$ & $\mathbf{22.70\pm1.15}$ & $\mathbf{21.81\pm0.97}$ \\
+Entry-LAC & $19.51\pm1.37$ & $19.31\pm1.48$ & $19.67\pm1.04$ \\
+Entry-SAC & $18.69\pm1.14$ & $18.44\pm1.05$ & $19.03\pm1.01$ \\
+Event-SAC & $20.84\pm4.44$ & $20.65\pm4.43$ & $20.38\pm3.56$ \\
+\bottomrule\end{tabular}\end{table}
+\begin{table}[htbp]\centering\small
+\caption{标称环境下 SA-LAC 减去各比较方法：平均差值 [配对 95\% $t$ CI]。}\label{tab:paired_completion}
+\begin{tabular}{@{}lrr@{}}\toprule
+比较方法 & 完成服务数 & 完成载荷（Mb） \\
+\midrule
+Entry-LAC & $3.39\;[0.62,6.16]$ & $2.14\;[0.09,4.19]$ \\
+Entry-SAC & $4.26\;[2.47,6.05]$ & $2.77\;[1.47,4.07]$ \\
+Event-SAC & $2.05\;[-4.01,8.11]$ & $1.43\;[-3.42,6.27]$ \\
+\bottomrule\end{tabular}\end{table}
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth]{experiments/figures/completed_services.pdf}
+\caption{训练 500 个回合后的冻结策略，标称环境，$T=500$。空心圆表示五个训练种子的均值；菱形和误差条表示跨种子均值及 95\% $t$ 区间。这些边际区间与配对比较区间不同。}\label{fig:completed_services}
+\end{figure}
+\clearpage
+\subsubsection*{降低传感器积压与溢出}
+SA-LAC 在提高完成载荷的同时，降低了时域结束时的传感器积压和溢出（表~\ref{tab:ledger} 和表~\ref{tab:secondary}）。相对于 Entry-LAC 和 Entry-SAC，两项降低量的配对区间均排除零。这些互补结果将收集增益与固定时域内更少的排队数据和更低的容量限制损失联系起来。账本分别核算传输中的载荷和未计入批次的清除量，保持缓冲区移除与完成传输之间的区别。全部 1,800 个回合的载荷守恒误差均在 $1.14\times10^{-13}$ Mb 以内，且没有重复的入口记账。表~\ref{tab:secondary} 还报告了效率、均衡性和 NearSep；其配对区间跨越零，因此得到支持的性能主张聚焦于收集与缓冲区表现。
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth]{experiments/figures/payload_accounting.pdf}
+\caption{固定时域结束时的载荷核算。点表示种子均值，误差条表示种子层面的 SD。未计入批次的清除量是原始模拟器中单独的流出项，不作为交付量报告。}\label{fig:payload_accounting}
+\end{figure}
+\begin{table}[htbp]\centering\small
+\caption{标称环境下各载荷核算量的均值，单位为 Mb。清除量表示原始缓冲区中未计入批次的流出项，而非交付量。}\label{tab:ledger}
+\begin{tabular}{@{}lrrrr@{}}\toprule
+方法 & 传感器剩余 & 待完成 & 溢出 & 清除 \\
+\midrule
+SA-LAC & 26.002 & 0.222 & 0.020 & 0.429 \\
+Entry-LAC & 28.154 & 0.122 & 0.091 & 0.389 \\
+Entry-SAC & 28.711 & 0.178 & 0.117 & 0.381 \\
+Event-SAC & 27.461 & 0.144 & 0.099 & 0.403 \\
+\bottomrule\end{tabular}\end{table}
+\begin{table}[htbp]\centering\small
+\caption{次要指标：SA-LAC 减去比较方法，均值 [配对 95\% CI]。对于剩余量、溢出量和 NearSep，负差值有利于 SA-LAC。}\label{tab:secondary}
+\begin{tabular}{@{}lrr@{}}\toprule
+指标 & Entry-LAC & Entry-SAC \\
+\midrule
+传感器剩余量（Mb） & $-2.153\;[-4.104,-0.201]$ & $-2.709\;[-4.125,-1.292]$ \\
+溢出量（Mb） & $-0.071\;[-0.127,-0.015]$ & $-0.097\;[-0.174,-0.021]$ \\
+完成 Mb/kJ & $0.006\;[-0.010,0.023]$ & $0.009\;[-0.007,0.025]$ \\
+Jain & $0.015\;[-0.006,0.037]$ & $0.039\;[-0.004,0.083]$ \\
+NearSep（百分点） & $-0.064\;[-0.871,0.743]$ & $0.244\;[-0.457,0.945]$ \\
+\bottomrule\end{tabular}\end{table}
+\FloatBarrier
+\clearpage
+\subsubsection*{海流扰动下的收集增益}
+在两种非零环量倍率下，相对于两个入口自举基线的完成服务数和完成载荷差值均保持为正，且其单项配对区间均排除零（表~\ref{tab:currents}）。因此，在不重新训练策略的情况下，收集优势在两种测试海流设置下均得以保持。环量增益为 2 时，相对于 Entry-LAC 和 Entry-SAC 的完成载荷增量分别为 3.27 Mb 和 3.78 Mb。这些测试采用与标称评估相同的基于计时器的服务模型，测量运动鲁棒性。
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth]{experiments/figures/current_robustness.pdf}
+\caption{在标称条件下训练的冻结策略，环量倍率为 0、1 和 2；海流速度上限为 0.4 m/s。误差条表示种子均值的 95\% $t$ 区间。保留原始上传计时器，包括海流引起漂移时的计时；该测试是服务抽象范围内的运动压力测试。}\label{fig:current_robustness}
+\end{figure}
+\begin{table}[htbp]\centering\small
+\caption{海流下 SA-LAC 减去比较方法：均值 [配对 95\% CI]。增益用于缩放涡旋环量，不是以 m/s 为单位的速度。}\label{tab:currents}
+\begin{tabular}{@{}llrr@{}}\toprule
+增益 & 比较方法 & 完成服务数 & 完成载荷（Mb） \\
+\midrule
+1 & Entry-LAC & $4.01\;[0.85,7.17]$ & $2.90\;[0.27,5.53]$ \\
+1 & Entry-SAC & $3.88\;[0.63,7.13]$ & $2.64\;[0.39,4.88]$ \\
+1 & Event-SAC & $2.20\;[-4.12,8.52]$ & $1.95\;[-3.51,7.41]$ \\
+2 & Entry-LAC & $4.03\;[0.61,7.45]$ & $3.27\;[0.44,6.09]$ \\
+2 & Entry-SAC & $5.00\;[2.42,7.58]$ & $3.78\;[1.77,5.79]$ \\
+2 & Event-SAC & $2.68\;[-3.18,8.54]$ & $2.36\;[-2.74,7.46]$ \\
+\bottomrule\end{tabular}\end{table}
+\FloatBarrier
+\clearpage
+\subsubsection*{任务对齐与辅助对齐的作用}
+析因设计区分了两种边界操作：Q 对齐从任务目标中移除入口自举，L 对齐使辅助目标与漂移样本采用共同的分段时域。当漂移乘子为零时，固定的辅助 actor 正则化仍然生效。在 400 个训练回合下，相较于单独使用 Q 对齐，同时使用两个掩码的完成计数差为 $0.59\;[-0.92,2.10]$，完成载荷差为 $0.52\;[-0.50,1.55]$ Mb。Q 对齐具有更大的析因效应点估计（表~\ref{tab:factorial}）；两个主效应区间与交互效应区间均包含零。结合表~\ref{tab:paired_completion} 中的 Event-SAC 区间，这些结果尚未确定 L 对齐或辅助分支带来的独立任务性能增量。得到支持的贡献是共同的边界处理及其相对于入口自举控制组的完成收集增益；辅助构造提供一致的代价学习时域。
+\begin{table}[htbp]\centering\small
+\caption{匹配的 400 回合预算下的析因效应：均值 [配对 95\% CI]。}\label{tab:factorial}
+\begin{tabular}{@{}lrr@{}}\toprule
+效应 & 完成服务数 & 完成载荷（Mb） \\
+\midrule
+Q 对齐 & $1.75\;[-0.84,4.34]$ & $1.30\;[-0.49,3.09]$ \\
+L 对齐 & $-0.02\;[-3.47,3.43]$ & $-0.21\;[-2.77,2.35]$ \\
+Q $\times$ L 交互 & $1.22\;[-3.93,6.37]$ & $1.47\;[-2.44,5.37]$ \\
+\bottomrule\end{tabular}\end{table}
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth]{experiments/figures/factorial_effects.pdf}
+\caption{共同的 400 回合预算下的析因效应。点和误差条表示五个种子上的平均效应及配对 95\% $t$ 区间。辅助掩码对比保留固定的辅助 actor 正则化。}\label{fig:factorial_effects}
+\end{figure}
+\FloatBarrier

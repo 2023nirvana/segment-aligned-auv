@@ -1,0 +1,55 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=24mm,headheight=15pt]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{mathptmx,amsmath,amssymb,amsthm,graphicx,booktabs,longtable,tabularx,array}
+\usepackage{microtype,enumitem,xcolor,fancyhdr,hyperref,placeins}
+\hypersetup{colorlinks=true,linkcolor=black,urlcolor=blue,pdftitle={SA-LAC: Supplementary Clarifications and Rebuttal Experiments}}
+\setlength{\parindent}{1.2em}
+\setlength{\parskip}{3pt}
+\setlength{\emergencystretch}{2em}
+\setlist{nosep,leftmargin=*}
+\renewcommand{\arraystretch}{1.15}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small SA-LAC: supplementary clarifications}
+\fancyhead[R]{\small Working draft, 6 December 2026}
+\fancyfoot[C]{\thepage}
+\newtheorem{proposition}{Proposition}[section]
+\newtheorem{lemma}[proposition]{Lemma}
+\newtheorem{corollary}[proposition]{Corollary}
+\newtheorem{remark}[proposition]{Remark}
+\newcommand{\E}{\mathbb E}
+\newcommand{\R}{\mathbb R}
+\newcommand{\ind}{\mathbb I}
+\newcommand{\pending}{\textit{The matched continuation comparison is in progress. Results will be added after all five seeds complete training and paired evaluation.}}
+\renewcommand{\thesection}{S\arabic{section}}
+\renewcommand{\thefigure}{S\arabic{figure}}
+\renewcommand{\thetable}{S\arabic{table}}
+\setcounter{tocdepth}{1}
+\numberwithin{equation}{section}
+\title{Supplementary Clarifications and Rebuttal Experiments\\[4pt]\large Segment-Aligned Motion Learning for Asynchronous\\Surface-Assisted Multi-AUV Data Collection}
+\author{Author working copy}
+\date{6 December 2026}
+\begin{document}
+\maketitle
+\noindent SA-LAC uses each AUV's service-entry event to give task learning, auxiliary cost learning, and drift evaluation a common motion-segment horizon. This supplement provides the full notation and derivations, then evaluates the resulting collection performance using completed services, completed-batch payload, sensor backlogs, and current disturbances.
+
+\paragraph{Evidence at a glance.}
+Across five training seeds, SA-LAC increases mean completed services by 17.6\% and completed-batch payload by 10.9\% over the same-architecture Entry-LAC control. The corresponding gains over Entry-SAC are 23.1\% and 14.6\%. Each of these four paired 95\% intervals excludes zero. Lower sensor backlogs and overflow, together with sustained collection gains under two nonzero current settings, provide complementary evidence for the shared-boundary design. Completion follows the simulator's upload timers; the measurement protocol and paired intervals are given in Secs.~\ref{sec:experiments}--\ref{sec:results}.
+
+Main-paper equation and section numbers refer to the archived submission. The ongoing duration-correct continuation comparison is identified separately in the results. This is an author working copy.
+
+\section*{Reading guide}
+\begin{tabularx}{\textwidth}{@{}lX@{}}
+\toprule
+Review & Location and purpose \\
+\midrule
+7D29 & Full notation and units; interpretation of every coefficient in main Eq.~(2); derivations of main Eqs.~(3)--(7). \\
+460F & Precise relation between initiated and completed services; conditional meaning of the pre-entry bound; metric definitions. \\
+70C6 & Task and auxiliary alignment attribution; terminal versus mission continuation; duration-correct baseline and current-disturbance tests. \\
+A7EC & Completed services, payload accounting, residual buffers and overflow; paired uncertainty for primary and secondary metrics. \\
+\bottomrule
+\end{tabularx}
+\clearpage
+\input{sections/theory}
+\input{sections/experiments}
+\end{document}

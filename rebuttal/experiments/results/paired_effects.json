@@ -1,0 +1,3572 @@
+[
+  {
+    "reference": "SA-LAC",
+    "comparator": "Entry-LAC",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "upload_initiations",
+    "difference_salac_minus_comparator": 1.7600000000000002,
+    "ci95_low": -1.8524207654663738,
+    "ci95_high": 5.372420765466375,
+    "seed_differences": [
+      -0.8999999999999986,
+      6.699999999999999,
+      1.6499999999999986,
+      0.6000000000000014,
+      0.75
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Entry-LAC",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "completed_uploads",
+    "difference_salac_minus_comparator": 1.729999999999999,
+    "ci95_low": -1.9548353514760488,
+    "ci95_high": 5.4148353514760466,
+    "seed_differences": [
+      -0.9000000000000021,
+      6.800000000000001,
+      1.5499999999999972,
+      0.5,
+      0.6999999999999993
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Entry-LAC",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "completed_payload_mb",
+    "difference_salac_minus_comparator": 1.0875759999999999,
+    "ci95_low": -1.1877845208379645,
+    "ci95_high": 3.3629365208379642,
+    "seed_differences": [
+      -0.7195800000000006,
+      4.124400000000001,
+      1.151019999999999,
+      0.21282000000000068,
+      0.6692199999999993
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Entry-LAC",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "timer_accounted_payload_mb",
+    "difference_salac_minus_comparator": 1.127943721132143,
+    "ci95_low": -1.1033576517665247,
+    "ci95_high": 3.3592450940308107,
+    "seed_differences": [
+      -0.6483448897831643,
+      4.1006554427511155,
+      1.2341279934550293,
+      0.2959295383323379,
+      0.6573505209053963
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Entry-LAC",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "entry_credited_mb",
+    "difference_salac_minus_comparator": 1.158740000000001,
+    "ci95_low": -0.9781250525080603,
+    "ci95_high": 3.295605052508062,
+    "seed_differences": [
+      -0.6512999999999991,
+      3.9587000000000003,
+      1.3001000000000005,
+      0.40464000000000055,
+      0.7815600000000025
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Entry-LAC",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "sensor_residual_mb",
+    "difference_salac_minus_comparator": -1.1871000000000003,
+    "ci95_low": -3.246652125714985,
+    "ci95_high": 0.8724521257149844,
+    "seed_differences": [
+      0.5250799999999991,
+      -3.8861600000000003,
+      -1.3888400000000019,
+      -0.44857999999999976,
+      -0.7369999999999983
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Entry-LAC",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "inflight_residual_mb",
+    "difference_salac_minus_comparator": 0.030796278867857747,
+    "ci95_low": -0.10382021573691513,
+    "ci95_high": 0.16541277347263061,
+    "seed_differences": [
+      -0.002955110216837642,
+      -0.14195544275111546,
+      0.06597200654497512,
+      0.10871046166766857,
+      0.12420947909459815
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Entry-LAC",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "overflow_mb",
+    "difference_salac_minus_comparator": -0.006972000000000005,
+    "ci95_low": -0.11416928146261522,
+    "ci95_high": 0.10022528146261521,
+    "seed_differences": [
+      0.09856000000000002,
+      -0.13476000000000005,
+      -0.013480000000000002,
+      0.03816,
+      -0.02334
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Entry-LAC",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "uncredited_cleared_mb",
+    "difference_salac_minus_comparator": 0.017735999999999984,
+    "ci95_low": -0.023277706484237628,
+    "ci95_high": 0.05874970648423759,
+    "seed_differences": [
+      -0.013940000000000008,
+      0.07160000000000016,
+      0.021320000000000006,
+      -0.0027200000000001667,
+      0.012419999999999931
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Entry-LAC",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "duplicate_credit_mb",
+    "difference_salac_minus_comparator": 0.0,
+    "ci95_low": 0.0,
+    "ci95_high": 0.0,
+    "seed_differences": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Entry-LAC",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "energy_kj",
+    "difference_salac_minus_comparator": 4.050499048760545,
+    "ci95_low": -4.369536955944308,
+    "ci95_high": 12.470535053465397,
+    "seed_differences": [
+      6.599367589796245,
+      10.118300142173737,
+      -0.41064868940433996,
+      9.459076764846245,
+      -5.51360056360916
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Entry-LAC",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "completed_payload_mb_per_kj",
+    "difference_salac_minus_comparator": 0.0039469600331317745,
+    "ci95_low": -0.01657941526658517,
+    "ci95_high": 0.02447333533284872,
+    "seed_differences": [
+      -0.01783930818645882,
+      0.02091830510250095,
+      0.010022618444607806,
+      -0.008782271490435867,
+      0.015415456295444802
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Entry-LAC",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "jain_initiations",
+    "difference_salac_minus_comparator": 0.015229078319172595,
+    "ci95_low": -0.029808105276279567,
+    "ci95_high": 0.06026626191462475,
+    "seed_differences": [
+      -0.008089900596214727,
+      0.07804322602779645,
+      -0.00618912245520542,
+      -0.002498664662964001,
+      0.014879853282450672
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Entry-LAC",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "nearsep_percent",
+    "difference_salac_minus_comparator": -0.16800000000000004,
+    "ci95_low": -0.8499776634929826,
+    "ci95_high": 0.5139776634929826,
+    "seed_differences": [
+      0.5599999999999999,
+      -0.6100000000000001,
+      -0.7999999999999999,
+      -0.09999999999999998,
+      0.10999999999999988
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Entry-LAC",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "overflow_node_fraction",
+    "difference_salac_minus_comparator": -0.00010733333333333339,
+    "ci95_low": -0.0016267657297788316,
+    "ci95_high": 0.0014120990631121648,
+    "seed_differences": [
+      0.00139,
+      -0.0019166666666666668,
+      -0.0001833333333333333,
+      0.0005299999999999999,
+      -0.00035666666666666664
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Entry-LAC",
+    "checkpoint": 500,
+    "current_gain": 0.0,
+    "metric": "upload_initiations",
+    "difference_salac_minus_comparator": 3.4799999999999995,
+    "ci95_low": 0.7950900134601304,
+    "ci95_high": 6.164909986539868,
+    "seed_differences": [
+      5.25,
+      2.4499999999999993,
+      2.5,
+      1.0,
+      6.199999999999999
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Entry-LAC",
+    "checkpoint": 500,
+    "current_gain": 0.0,
+    "metric": "completed_uploads",
+    "difference_salac_minus_comparator": 3.3899999999999997,
+    "ci95_low": 0.6231502111836593,
+    "ci95_high": 6.15684978881634,
+    "seed_differences": [
+      5.100000000000001,
+      2.349999999999998,
+      2.3000000000000007,
+      0.8999999999999986,
+      6.300000000000001
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Entry-LAC",
+    "checkpoint": 500,
+    "current_gain": 0.0,
+    "metric": "completed_payload_mb",
+    "difference_salac_minus_comparator": 2.1379600000000005,
+    "ci95_low": 0.08763761108324841,
+    "ci95_high": 4.188282388916752,
+    "seed_differences": [
+      3.32066,
+      1.9690600000000025,
+      1.0483999999999973,
+      0.13998000000000133,
+      4.2117
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Entry-LAC",
+    "checkpoint": 500,
+    "current_gain": 0.0,
+    "metric": "timer_accounted_payload_mb",
+    "difference_salac_minus_comparator": 2.114213594261293,
+    "ci95_low": 0.2742989459075149,
+    "ci95_high": 3.954128242615071,
+    "seed_differences": [
+      3.225676104860508,
+      1.9334424005832318,
+      1.1790054801599688,
+      0.294325580364994,
+      3.9386184053377633
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Entry-LAC",
+    "checkpoint": 500,
+    "current_gain": 0.0,
+    "metric": "entry_credited_mb",
+    "difference_salac_minus_comparator": 2.2149800000000015,
+    "ci95_low": 0.35848874850875023,
+    "ci95_high": 4.0714712514912526,
+    "seed_differences": [
+      3.437800000000003,
+      2.0452999999999975,
+      1.344100000000001,
+      0.3013600000000025,
+      3.946340000000003
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Entry-LAC",
+    "checkpoint": 500,
+    "current_gain": 0.0,
+    "metric": "sensor_residual_mb",
+    "difference_salac_minus_comparator": -2.1526759999999996,
+    "ci95_low": -4.1043676083514224,
+    "ci95_high": -0.20098439164857695,
+    "seed_differences": [
+      -3.4285200000000025,
+      -1.9834999999999994,
+      -1.30058,
+      -0.0930599999999977,
+      -3.9577199999999984
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Entry-LAC",
+    "checkpoint": 500,
+    "current_gain": 0.0,
+    "metric": "inflight_residual_mb",
+    "difference_salac_minus_comparator": 0.1007664057387074,
+    "ci95_low": -0.013885370109814374,
+    "ci95_high": 0.2154181815872292,
+    "seed_differences": [
+      0.2121238951394865,
+      0.11185759941677328,
+      0.1650945198400281,
+      0.007034419635013264,
+      0.0077215946622358755
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Entry-LAC",
+    "checkpoint": 500,
+    "current_gain": 0.0,
+    "metric": "overflow_mb",
+    "difference_salac_minus_comparator": -0.07075200000000001,
+    "ci95_low": -0.1268302684584385,
+    "ci95_high": -0.014673731541561506,
+    "seed_differences": [
+      -0.03197999999999999,
+      -0.09470000000000002,
+      -0.04484000000000003,
+      -0.13898000000000005,
+      -0.04325999999999999
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Entry-LAC",
+    "checkpoint": 500,
+    "current_gain": 0.0,
+    "metric": "uncredited_cleared_mb",
+    "difference_salac_minus_comparator": 0.039580000000000115,
+    "ci95_low": 0.00638473593818345,
+    "ci95_high": 0.07277526406181678,
+    "seed_differences": [
+      0.05316000000000021,
+      0.029639999999999944,
+      0.027420000000000166,
+      0.00925999999999999,
+      0.07842000000000027
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Entry-LAC",
+    "checkpoint": 500,
+    "current_gain": 0.0,
+    "metric": "duplicate_credit_mb",
+    "difference_salac_minus_comparator": 0.0,
+    "ci95_low": 0.0,
+    "ci95_high": 0.0,
+    "seed_differences": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Entry-LAC",
+    "checkpoint": 500,
+    "current_gain": 0.0,
+    "metric": "energy_kj",
+    "difference_salac_minus_comparator": 8.248881396228025,
+    "ci95_low": 6.1736015857581865,
+    "ci95_high": 10.324161206697864,
+    "seed_differences": [
+      8.241950976295684,
+      9.40872245528341,
+      9.467063708848173,
+      5.399961723797006,
+      8.726708116915859
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Entry-LAC",
+    "checkpoint": 500,
+    "current_gain": 0.0,
+    "metric": "completed_payload_mb_per_kj",
+    "difference_salac_minus_comparator": 0.006425305046399488,
+    "ci95_low": -0.010086835694814694,
+    "ci95_high": 0.02293744578761367,
+    "seed_differences": [
+      0.01657977503595648,
+      0.003326760742672741,
+      -0.00461103881771549,
+      -0.006831657064615609,
+      0.02366268533569932
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Entry-LAC",
+    "checkpoint": 500,
+    "current_gain": 0.0,
+    "metric": "jain_initiations",
+    "difference_salac_minus_comparator": 0.015072333508366764,
+    "ci95_low": -0.006479336282482385,
+    "ci95_high": 0.03662400329921591,
+    "seed_differences": [
+      0.03523507408654236,
+      0.0002624878235120143,
+      0.03231242786677968,
+      0.007433965223251127,
+      0.00011771254174863799
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Entry-LAC",
+    "checkpoint": 500,
+    "current_gain": 0.0,
+    "metric": "nearsep_percent",
+    "difference_salac_minus_comparator": -0.06399999999999999,
+    "ci95_low": -0.8713012479009924,
+    "ci95_high": 0.7433012479009925,
+    "seed_differences": [
+      -0.3899999999999999,
+      1.07,
+      -0.12,
+      -0.3600000000000001,
+      -0.52
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Entry-LAC",
+    "checkpoint": 500,
+    "current_gain": 0.0,
+    "metric": "overflow_node_fraction",
+    "difference_salac_minus_comparator": -0.000988,
+    "ci95_low": -0.0017587412500511363,
+    "ci95_high": -0.00021725874994886366,
+    "seed_differences": [
+      -0.00046,
+      -0.00131,
+      -0.0006366666666666666,
+      -0.00193,
+      -0.0006033333333333333
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Entry-LAC",
+    "checkpoint": 500,
+    "current_gain": 1.0,
+    "metric": "upload_initiations",
+    "difference_salac_minus_comparator": 3.9,
+    "ci95_low": 0.6929354821622407,
+    "ci95_high": 7.10706451783776,
+    "seed_differences": [
+      4.800000000000001,
+      3.849999999999998,
+      5.350000000000001,
+      -0.5,
+      6.0
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Entry-LAC",
+    "checkpoint": 500,
+    "current_gain": 1.0,
+    "metric": "completed_uploads",
+    "difference_salac_minus_comparator": 4.01,
+    "ci95_low": 0.8536935360090965,
+    "ci95_high": 7.166306463990903,
+    "seed_differences": [
+      5.050000000000001,
+      3.849999999999998,
+      5.350000000000001,
+      -0.3000000000000007,
+      6.100000000000001
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Entry-LAC",
+    "checkpoint": 500,
+    "current_gain": 1.0,
+    "metric": "completed_payload_mb",
+    "difference_salac_minus_comparator": 2.899636,
+    "ci95_low": 0.27248724061280516,
+    "ci95_high": 5.526784759387195,
+    "seed_differences": [
+      4.1335000000000015,
+      3.532160000000001,
+      3.8074200000000005,
+      -0.8657199999999996,
+      3.890819999999998
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Entry-LAC",
+    "checkpoint": 500,
+    "current_gain": 1.0,
+    "metric": "timer_accounted_payload_mb",
+    "difference_salac_minus_comparator": 2.8141501178418222,
+    "ci95_low": 0.10266795724616795,
+    "ci95_high": 5.5256322784374765,
+    "seed_differences": [
+      4.0266443171563076,
+      3.5321587133174717,
+      3.831162595476748,
+      -1.0794337267755019,
+      3.760218690034087
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Entry-LAC",
+    "checkpoint": 500,
+    "current_gain": 1.0,
+    "metric": "entry_credited_mb",
+    "difference_salac_minus_comparator": 2.7324319999999993,
+    "ci95_low": 0.047540908494154266,
+    "ci95_high": 5.417323091505844,
+    "seed_differences": [
+      3.7901999999999987,
+      3.5579800000000006,
+      3.7516999999999996,
+      -1.1324600000000018,
+      3.6947399999999995
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Entry-LAC",
+    "checkpoint": 500,
+    "current_gain": 1.0,
+    "metric": "sensor_residual_mb",
+    "difference_salac_minus_comparator": -2.688103999999999,
+    "ci95_low": -5.32213256896138,
+    "ci95_high": -0.05407543103861823,
+    "seed_differences": [
+      -3.634219999999999,
+      -3.4992599999999996,
+      -3.762659999999997,
+      1.10304,
+      -3.6474200000000003
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Entry-LAC",
+    "checkpoint": 500,
+    "current_gain": 1.0,
+    "metric": "inflight_residual_mb",
+    "difference_salac_minus_comparator": -0.08171811784182248,
+    "ci95_low": -0.2004853215702672,
+    "ci95_high": 0.03704908588662223,
+    "seed_differences": [
+      -0.2364443171563103,
+      0.02582128668253289,
+      -0.07946259547675033,
+      -0.0530262732245009,
+      -0.06547869003408371
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Entry-LAC",
+    "checkpoint": 500,
+    "current_gain": 1.0,
+    "metric": "overflow_mb",
+    "difference_salac_minus_comparator": -0.07699200000000003,
+    "ci95_low": -0.15680523769260515,
+    "ci95_high": 0.0028212376926050886,
+    "seed_differences": [
+      -0.12942,
+      -0.1305000000000001,
+      -0.09490000000000005,
+      0.023179999999999985,
+      -0.053320000000000006
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Entry-LAC",
+    "checkpoint": 500,
+    "current_gain": 1.0,
+    "metric": "uncredited_cleared_mb",
+    "difference_salac_minus_comparator": 0.03836800000000025,
+    "ci95_low": -0.009665012591963194,
+    "ci95_high": 0.0864010125919637,
+    "seed_differences": [
+      0.048100000000000254,
+      0.053180000000000116,
+      0.05058000000000035,
+      -0.029239999999999877,
+      0.06922000000000039
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Entry-LAC",
+    "checkpoint": 500,
+    "current_gain": 1.0,
+    "metric": "duplicate_credit_mb",
+    "difference_salac_minus_comparator": 0.0,
+    "ci95_low": 0.0,
+    "ci95_high": 0.0,
+    "seed_differences": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Entry-LAC",
+    "checkpoint": 500,
+    "current_gain": 1.0,
+    "metric": "energy_kj",
+    "difference_salac_minus_comparator": 7.047733716677632,
+    "ci95_low": 4.096726024216814,
+    "ci95_high": 9.99874140913845,
+    "seed_differences": [
+      9.480819776723294,
+      8.101883447949248,
+      7.964256481252718,
+      3.2605675222804393,
+      6.431141355182461
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Entry-LAC",
+    "checkpoint": 500,
+    "current_gain": 1.0,
+    "metric": "completed_payload_mb_per_kj",
+    "difference_salac_minus_comparator": 0.014363348906855394,
+    "ci95_low": -0.005247523334559769,
+    "ci95_high": 0.03397422114827056,
+    "seed_differences": [
+      0.02198608846964567,
+      0.018032037418065416,
+      0.022443395606351946,
+      -0.013670757593169047,
+      0.023025980633382986
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Entry-LAC",
+    "checkpoint": 500,
+    "current_gain": 1.0,
+    "metric": "jain_initiations",
+    "difference_salac_minus_comparator": 0.024025836546984914,
+    "ci95_low": -0.0186971685166118,
+    "ci95_high": 0.06674884161058163,
+    "seed_differences": [
+      0.03907179881879741,
+      0.044075048577792986,
+      0.05579838191050979,
+      -0.030169908165986192,
+      0.011353861593810577
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Entry-LAC",
+    "checkpoint": 500,
+    "current_gain": 1.0,
+    "metric": "nearsep_percent",
+    "difference_salac_minus_comparator": -0.034000000000000065,
+    "ci95_low": -0.4428639479992183,
+    "ci95_high": 0.37486394799921813,
+    "seed_differences": [
+      0.1499999999999998,
+      -0.22999999999999998,
+      -0.020000000000000018,
+      -0.46,
+      0.3899999999999999
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Entry-LAC",
+    "checkpoint": 500,
+    "current_gain": 1.0,
+    "metric": "overflow_node_fraction",
+    "difference_salac_minus_comparator": -0.0010913333333333333,
+    "ci95_low": -0.002210081859460712,
+    "ci95_high": 2.7415192794045303e-05,
+    "seed_differences": [
+      -0.0018399999999999998,
+      -0.00181,
+      -0.0013666666666666669,
+      0.0003166666666666666,
+      -0.0007566666666666667
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Entry-LAC",
+    "checkpoint": 500,
+    "current_gain": 2.0,
+    "metric": "upload_initiations",
+    "difference_salac_minus_comparator": 4.040000000000001,
+    "ci95_low": 0.6109497898482106,
+    "ci95_high": 7.469050210151791,
+    "seed_differences": [
+      7.250000000000002,
+      2.0,
+      3.3000000000000007,
+      1.0500000000000007,
+      6.600000000000001
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Entry-LAC",
+    "checkpoint": 500,
+    "current_gain": 2.0,
+    "metric": "completed_uploads",
+    "difference_salac_minus_comparator": 4.029999999999999,
+    "ci95_low": 0.6146903734500335,
+    "ci95_high": 7.445309626549966,
+    "seed_differences": [
+      7.149999999999999,
+      1.8000000000000007,
+      3.400000000000002,
+      1.1499999999999986,
+      6.649999999999999
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Entry-LAC",
+    "checkpoint": 500,
+    "current_gain": 2.0,
+    "metric": "completed_payload_mb",
+    "difference_salac_minus_comparator": 3.2658320000000005,
+    "ci95_low": 0.44273612194565937,
+    "ci95_high": 6.088927878054342,
+    "seed_differences": [
+      6.4877199999999995,
+      1.8437599999999996,
+      2.7283800000000014,
+      0.7387000000000015,
+      4.5306
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Entry-LAC",
+    "checkpoint": 500,
+    "current_gain": 2.0,
+    "metric": "timer_accounted_payload_mb",
+    "difference_salac_minus_comparator": 3.2420852587055693,
+    "ci95_low": 0.35269771708029474,
+    "ci95_high": 6.131472800330844,
+    "seed_differences": [
+      6.582700556619043,
+      1.7487749178841838,
+      2.7758689508114465,
+      0.6674628968476171,
+      4.435618971365557
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Entry-LAC",
+    "checkpoint": 500,
+    "current_gain": 2.0,
+    "metric": "entry_credited_mb",
+    "difference_salac_minus_comparator": 3.2639000000000005,
+    "ci95_low": 0.368764228903931,
+    "ci95_high": 6.15903577109607,
+    "seed_differences": [
+      6.635919999999999,
+      2.0865399999999994,
+      2.623100000000001,
+      0.5670800000000007,
+      4.406860000000002
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Entry-LAC",
+    "checkpoint": 500,
+    "current_gain": 2.0,
+    "metric": "sensor_residual_mb",
+    "difference_salac_minus_comparator": -3.151448000000001,
+    "ci95_low": -5.919992899734593,
+    "ci95_high": -0.38290310026540864,
+    "seed_differences": [
+      -6.351680000000002,
+      -2.005060000000004,
+      -2.4650999999999996,
+      -0.6069800000000001,
+      -4.328420000000001
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Entry-LAC",
+    "checkpoint": 500,
+    "current_gain": 2.0,
+    "metric": "inflight_residual_mb",
+    "difference_salac_minus_comparator": 0.021814741294430607,
+    "ci95_low": -0.21765288601718713,
+    "ci95_high": 0.26128236860604837,
+    "seed_differences": [
+      0.053219443380954114,
+      0.3377650821158109,
+      -0.15276895081144437,
+      -0.10038289684761463,
+      -0.028758971365552985
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Entry-LAC",
+    "checkpoint": 500,
+    "current_gain": 2.0,
+    "metric": "overflow_mb",
+    "difference_salac_minus_comparator": -0.12048000000000003,
+    "ci95_low": -0.26347955274891943,
+    "ci95_high": 0.02251955274891937,
+    "seed_differences": [
+      -0.3026000000000001,
+      -0.06420000000000001,
+      -0.12224000000000002,
+      0.00880000000000001,
+      -0.12216000000000005
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Entry-LAC",
+    "checkpoint": 500,
+    "current_gain": 2.0,
+    "metric": "uncredited_cleared_mb",
+    "difference_salac_minus_comparator": 0.0357240000000002,
+    "ci95_low": 0.005314939389433424,
+    "ci95_high": 0.06613306061056698,
+    "seed_differences": [
+      0.0674000000000004,
+      -0.0013799999999997703,
+      0.03552000000000019,
+      0.03980000000000003,
+      0.037280000000000146
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Entry-LAC",
+    "checkpoint": 500,
+    "current_gain": 2.0,
+    "metric": "duplicate_credit_mb",
+    "difference_salac_minus_comparator": 0.0,
+    "ci95_low": 0.0,
+    "ci95_high": 0.0,
+    "seed_differences": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Entry-LAC",
+    "checkpoint": 500,
+    "current_gain": 2.0,
+    "metric": "energy_kj",
+    "difference_salac_minus_comparator": 6.9663944399881785,
+    "ci95_low": 3.4767347677238463,
+    "ci95_high": 10.456054112252511,
+    "seed_differences": [
+      7.5136793403461155,
+      8.080873447630566,
+      10.261410133392076,
+      2.629049763430828,
+      6.346959515141307
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Entry-LAC",
+    "checkpoint": 500,
+    "current_gain": 2.0,
+    "metric": "completed_payload_mb_per_kj",
+    "difference_salac_minus_comparator": 0.01848754546435436,
+    "ci95_low": -0.0066634714933866065,
+    "ci95_high": 0.04363856242209533,
+    "seed_differences": [
+      0.04862252041076481,
+      0.004460456764642906,
+      0.009455012621817721,
+      0.0002918945653954952,
+      0.029607842959150865
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Entry-LAC",
+    "checkpoint": 500,
+    "current_gain": 2.0,
+    "metric": "jain_initiations",
+    "difference_salac_minus_comparator": 0.03347456767517363,
+    "ci95_low": -0.0155043827015547,
+    "ci95_high": 0.08245351805190196,
+    "seed_differences": [
+      0.07443604952136917,
+      0.04014014114156905,
+      0.05405797853983607,
+      -0.030225710229109803,
+      0.028964379402203644
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Entry-LAC",
+    "checkpoint": 500,
+    "current_gain": 2.0,
+    "metric": "nearsep_percent",
+    "difference_salac_minus_comparator": -0.12400000000000004,
+    "ci95_low": -0.7605026895954169,
+    "ci95_high": 0.5125026895954169,
+    "seed_differences": [
+      0.45999999999999996,
+      0.20999999999999996,
+      -0.65,
+      -0.6700000000000002,
+      0.030000000000000027
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Entry-LAC",
+    "checkpoint": 500,
+    "current_gain": 2.0,
+    "metric": "overflow_node_fraction",
+    "difference_salac_minus_comparator": -0.0017046666666666666,
+    "ci95_low": -0.0037249226325844218,
+    "ci95_high": 0.00031558929925108877,
+    "seed_differences": [
+      -0.00428,
+      -0.0009133333333333332,
+      -0.0017399999999999998,
+      0.00011999999999999988,
+      -0.0017100000000000001
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Entry-SAC",
+    "checkpoint": 500,
+    "current_gain": 0.0,
+    "metric": "upload_initiations",
+    "difference_salac_minus_comparator": 4.299999999999998,
+    "ci95_low": 2.3935301578471,
+    "ci95_high": 6.206469842152896,
+    "seed_differences": [
+      4.849999999999998,
+      2.549999999999997,
+      5.149999999999999,
+      2.849999999999998,
+      6.099999999999998
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Entry-SAC",
+    "checkpoint": 500,
+    "current_gain": 0.0,
+    "metric": "completed_uploads",
+    "difference_salac_minus_comparator": 4.26,
+    "ci95_low": 2.4690314933224657,
+    "ci95_high": 6.050968506677534,
+    "seed_differences": [
+      4.900000000000002,
+      2.6499999999999986,
+      4.949999999999999,
+      2.849999999999998,
+      5.950000000000003
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Entry-SAC",
+    "checkpoint": 500,
+    "current_gain": 0.0,
+    "metric": "completed_payload_mb",
+    "difference_salac_minus_comparator": 2.7723799999999996,
+    "ci95_low": 1.4705436181355223,
+    "ci95_high": 4.074216381864477,
+    "seed_differences": [
+      3.0336200000000026,
+      1.64058,
+      2.6858799999999974,
+      2.1145999999999994,
+      4.387219999999999
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Entry-SAC",
+    "checkpoint": 500,
+    "current_gain": 0.0,
+    "metric": "timer_accounted_payload_mb",
+    "difference_salac_minus_comparator": 2.717764792644286,
+    "ci95_low": 1.367836893366719,
+    "ci95_high": 4.067692691921853,
+    "seed_differences": [
+      2.665560995721318,
+      1.4624834839867056,
+      2.804610730819256,
+      2.233330451017423,
+      4.422838301676727
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Entry-SAC",
+    "checkpoint": 500,
+    "current_gain": 0.0,
+    "metric": "entry_credited_mb",
+    "difference_salac_minus_comparator": 2.761752000000002,
+    "ci95_low": 1.3325196687713488,
+    "ci95_high": 4.190984331228655,
+    "seed_differences": [
+      2.831040000000005,
+      1.4253800000000005,
+      2.9286400000000015,
+      2.112680000000001,
+      4.511020000000002
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Entry-SAC",
+    "checkpoint": 500,
+    "current_gain": 0.0,
+    "metric": "sensor_residual_mb",
+    "difference_salac_minus_comparator": -2.7087239999999992,
+    "ci95_low": -4.12543566533977,
+    "ci95_high": -1.292012334660228,
+    "seed_differences": [
+      -2.8302000000000014,
+      -1.4539799999999978,
+      -2.857099999999999,
+      -1.9539399999999993,
+      -4.4483999999999995
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Entry-SAC",
+    "checkpoint": 500,
+    "current_gain": 0.0,
+    "metric": "inflight_residual_mb",
+    "difference_salac_minus_comparator": 0.04398720735571372,
+    "ci95_low": -0.10397595817636367,
+    "ci95_high": 0.1919503728877911,
+    "seed_differences": [
+      0.1654790042786781,
+      -0.037103483986705155,
+      0.12402926918074082,
+      -0.12065045101741659,
+      0.08818169832327144
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Entry-SAC",
+    "checkpoint": 500,
+    "current_gain": 0.0,
+    "metric": "overflow_mb",
+    "difference_salac_minus_comparator": -0.09725600000000002,
+    "ci95_low": -0.1737189925200085,
+    "ci95_high": -0.020793007479991535,
+    "seed_differences": [
+      -0.03294000000000002,
+      -0.03454000000000001,
+      -0.11326000000000001,
+      -0.17120000000000005,
+      -0.13434000000000001
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Entry-SAC",
+    "checkpoint": 500,
+    "current_gain": 0.0,
+    "metric": "uncredited_cleared_mb",
+    "difference_salac_minus_comparator": 0.04822000000000017,
+    "ci95_low": 0.021442779615394765,
+    "ci95_high": 0.07499722038460557,
+    "seed_differences": [
+      0.04156000000000004,
+      0.018859999999999932,
+      0.05400000000000038,
+      0.04812000000000016,
+      0.07856000000000035
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Entry-SAC",
+    "checkpoint": 500,
+    "current_gain": 0.0,
+    "metric": "duplicate_credit_mb",
+    "difference_salac_minus_comparator": 0.0,
+    "ci95_low": 0.0,
+    "ci95_high": 0.0,
+    "seed_differences": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Entry-SAC",
+    "checkpoint": 500,
+    "current_gain": 0.0,
+    "metric": "energy_kj",
+    "difference_salac_minus_comparator": 10.237374932341186,
+    "ci95_low": 5.90758135628413,
+    "ci95_high": 14.567168508398243,
+    "seed_differences": [
+      5.055857125817923,
+      13.844890767756354,
+      9.745893069908604,
+      13.059280230836066,
+      9.480953467386982
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Entry-SAC",
+    "checkpoint": 500,
+    "current_gain": 0.0,
+    "metric": "completed_payload_mb_per_kj",
+    "difference_salac_minus_comparator": 0.008912924068421674,
+    "ci95_low": -0.006853248674761007,
+    "ci95_high": 0.024679096811604354,
+    "seed_differences": [
+      0.01819994983715925,
+      -0.007379537956672733,
+      0.009080203646886498,
+      0.0007170018966072833,
+      0.02394700291812807
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Entry-SAC",
+    "checkpoint": 500,
+    "current_gain": 0.0,
+    "metric": "jain_initiations",
+    "difference_salac_minus_comparator": 0.03919399670645596,
+    "ci95_low": -0.004458580950656946,
+    "ci95_high": 0.08284657436356886,
+    "seed_differences": [
+      0.028932936990015756,
+      -0.007610098130102605,
+      0.034735512371358745,
+      0.05077832810104288,
+      0.08913330419996501
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Entry-SAC",
+    "checkpoint": 500,
+    "current_gain": 0.0,
+    "metric": "nearsep_percent",
+    "difference_salac_minus_comparator": 0.244,
+    "ci95_low": -0.45672106157372894,
+    "ci95_high": 0.9447210615737289,
+    "seed_differences": [
+      0.15000000000000002,
+      1.15,
+      0.040000000000000036,
+      0.27,
+      -0.39000000000000007
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Entry-SAC",
+    "checkpoint": 500,
+    "current_gain": 0.0,
+    "metric": "overflow_node_fraction",
+    "difference_salac_minus_comparator": -0.0013613333333333333,
+    "ci95_low": -0.0024613204099112164,
+    "ci95_high": -0.00026134625675545,
+    "seed_differences": [
+      -0.00046666666666666666,
+      -0.0004333333333333334,
+      -0.00159,
+      -0.0024366666666666664,
+      -0.00188
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Entry-SAC",
+    "checkpoint": 500,
+    "current_gain": 1.0,
+    "metric": "upload_initiations",
+    "difference_salac_minus_comparator": 3.8199999999999994,
+    "ci95_low": 0.625700208353869,
+    "ci95_high": 7.014299791646129,
+    "seed_differences": [
+      3.6499999999999986,
+      2.099999999999998,
+      7.100000000000001,
+      0.6999999999999993,
+      5.550000000000001
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Entry-SAC",
+    "checkpoint": 500,
+    "current_gain": 1.0,
+    "metric": "completed_uploads",
+    "difference_salac_minus_comparator": 3.88,
+    "ci95_low": 0.6294834890895871,
+    "ci95_high": 7.130516510910413,
+    "seed_differences": [
+      3.8000000000000007,
+      2.1999999999999993,
+      7.150000000000002,
+      0.5999999999999979,
+      5.649999999999999
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Entry-SAC",
+    "checkpoint": 500,
+    "current_gain": 1.0,
+    "metric": "completed_payload_mb",
+    "difference_salac_minus_comparator": 2.6372720000000007,
+    "ci95_low": 0.3903300928694011,
+    "ci95_high": 4.884213907130601,
+    "seed_differences": [
+      2.9460400000000035,
+      1.189420000000002,
+      4.562280000000001,
+      0.38785999999999987,
+      4.1007599999999975
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Entry-SAC",
+    "checkpoint": 500,
+    "current_gain": 1.0,
+    "metric": "timer_accounted_payload_mb",
+    "difference_salac_minus_comparator": 2.5565357366087276,
+    "ci95_low": 0.2946623379836244,
+    "ci95_high": 4.81840913523383,
+    "seed_differences": [
+      2.922296140869321,
+      1.0113293335030562,
+      4.538532680612949,
+      0.3522363295757458,
+      3.9582841984825663
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Entry-SAC",
+    "checkpoint": 500,
+    "current_gain": 1.0,
+    "metric": "entry_credited_mb",
+    "difference_salac_minus_comparator": 2.5340599999999993,
+    "ci95_low": 0.3846431804292241,
+    "ci95_high": 4.6834768195707746,
+    "seed_differences": [
+      2.7172800000000024,
+      1.0411800000000007,
+      4.45806,
+      0.5189999999999984,
+      3.9347799999999964
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Entry-SAC",
+    "checkpoint": 500,
+    "current_gain": 1.0,
+    "metric": "sensor_residual_mb",
+    "difference_salac_minus_comparator": -2.4609119999999995,
+    "ci95_low": -4.574486163382157,
+    "ci95_high": -0.3473378366178421,
+    "seed_differences": [
+      -2.6350599999999993,
+      -1.01764,
+      -4.45506,
+      -0.4801800000000007,
+      -3.716619999999999
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Entry-SAC",
+    "checkpoint": 500,
+    "current_gain": 1.0,
+    "metric": "inflight_residual_mb",
+    "difference_salac_minus_comparator": -0.02247573660872772,
+    "ci95_low": -0.19276408963661962,
+    "ci95_high": 0.14781261641916416,
+    "seed_differences": [
+      -0.20501614086932413,
+      0.029850666496946232,
+      -0.0804726806129554,
+      0.1667636704242596,
+      -0.02350419848256491
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Entry-SAC",
+    "checkpoint": 500,
+    "current_gain": 1.0,
+    "metric": "overflow_mb",
+    "difference_salac_minus_comparator": -0.12025200000000005,
+    "ci95_low": -0.2442934610669641,
+    "ci95_high": 0.0037894610669639978,
+    "seed_differences": [
+      -0.11856000000000007,
+      -0.029900000000000006,
+      -0.11062000000000001,
+      -0.05600000000000005,
+      -0.2861800000000001
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Entry-SAC",
+    "checkpoint": 500,
+    "current_gain": 1.0,
+    "metric": "uncredited_cleared_mb",
+    "difference_salac_minus_comparator": 0.03824800000000021,
+    "ci95_low": -0.005342349429598686,
+    "ci95_high": 0.08183834942959911,
+    "seed_differences": [
+      0.02338000000000018,
+      0.027539999999999787,
+      0.06854000000000049,
+      -0.006919999999999649,
+      0.07870000000000027
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Entry-SAC",
+    "checkpoint": 500,
+    "current_gain": 1.0,
+    "metric": "duplicate_credit_mb",
+    "difference_salac_minus_comparator": 0.0,
+    "ci95_low": 0.0,
+    "ci95_high": 0.0,
+    "seed_differences": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Entry-SAC",
+    "checkpoint": 500,
+    "current_gain": 1.0,
+    "metric": "energy_kj",
+    "difference_salac_minus_comparator": 9.665278529990385,
+    "ci95_low": 5.891162911068944,
+    "ci95_high": 13.439394148911825,
+    "seed_differences": [
+      5.341443897013221,
+      12.81069384013756,
+      7.860596986210709,
+      10.582258590955021,
+      11.731399335635416
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Entry-SAC",
+    "checkpoint": 500,
+    "current_gain": 1.0,
+    "metric": "completed_payload_mb_per_kj",
+    "difference_salac_minus_comparator": 0.007574240533505383,
+    "ci95_low": -0.015193460742684408,
+    "ci95_high": 0.030341941809695176,
+    "seed_differences": [
+      0.01783587079545665,
+      -0.010853930766262232,
+      0.026819334923293137,
+      -0.013266362913349233,
+      0.017336290628388595
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Entry-SAC",
+    "checkpoint": 500,
+    "current_gain": 1.0,
+    "metric": "jain_initiations",
+    "difference_salac_minus_comparator": 0.04987879998924678,
+    "ci95_low": -0.010635925457098433,
+    "ci95_high": 0.110393525435592,
+    "seed_differences": [
+      0.06231424346403536,
+      0.007600360887213609,
+      0.07627774561586631,
+      -0.006948980933001336,
+      0.11015063091211996
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Entry-SAC",
+    "checkpoint": 500,
+    "current_gain": 1.0,
+    "metric": "nearsep_percent",
+    "difference_salac_minus_comparator": 0.06599999999999996,
+    "ci95_low": -0.30448640458149484,
+    "ci95_high": 0.43648640458149474,
+    "seed_differences": [
+      0.2699999999999999,
+      -0.30000000000000004,
+      0.020000000000000018,
+      -0.11000000000000004,
+      0.44999999999999996
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Entry-SAC",
+    "checkpoint": 500,
+    "current_gain": 1.0,
+    "metric": "overflow_node_fraction",
+    "difference_salac_minus_comparator": -0.001676,
+    "ci95_low": -0.0034064933935797825,
+    "ci95_high": 5.449339357978277e-05,
+    "seed_differences": [
+      -0.0016633333333333333,
+      -0.00042333333333333334,
+      -0.0015633333333333335,
+      -0.0007466666666666666,
+      -0.003983333333333333
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Entry-SAC",
+    "checkpoint": 500,
+    "current_gain": 2.0,
+    "metric": "upload_initiations",
+    "difference_salac_minus_comparator": 4.970000000000001,
+    "ci95_low": 2.5540938770578125,
+    "ci95_high": 7.385906122942188,
+    "seed_differences": [
+      5.350000000000001,
+      1.8000000000000007,
+      6.600000000000001,
+      4.650000000000002,
+      6.449999999999999
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Entry-SAC",
+    "checkpoint": 500,
+    "current_gain": 2.0,
+    "metric": "completed_uploads",
+    "difference_salac_minus_comparator": 5.0,
+    "ci95_low": 2.420743765270556,
+    "ci95_high": 7.579256234729444,
+    "seed_differences": [
+      5.399999999999999,
+      1.6000000000000014,
+      6.600000000000001,
+      4.699999999999999,
+      6.699999999999999
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Entry-SAC",
+    "checkpoint": 500,
+    "current_gain": 2.0,
+    "metric": "completed_payload_mb",
+    "difference_salac_minus_comparator": 3.7793719999999995,
+    "ci95_low": 1.7700588476507733,
+    "ci95_high": 5.788685152349226,
+    "seed_differences": [
+      4.161999999999999,
+      1.1542999999999992,
+      4.878820000000001,
+      3.4633399999999988,
+      5.238399999999999
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Entry-SAC",
+    "checkpoint": 500,
+    "current_gain": 2.0,
+    "metric": "timer_accounted_payload_mb",
+    "difference_salac_minus_comparator": 3.722381094258858,
+    "ci95_low": 1.7675335694274419,
+    "ci95_high": 5.677228619090274,
+    "seed_differences": [
+      4.197618035063584,
+      1.1780447906766405,
+      4.926309892332462,
+      3.320864266970915,
+      4.989068486250687
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Entry-SAC",
+    "checkpoint": 500,
+    "current_gain": 2.0,
+    "metric": "entry_credited_mb",
+    "difference_salac_minus_comparator": 3.704156,
+    "ci95_low": 1.9632147979064982,
+    "ci95_high": 5.445097202093502,
+    "seed_differences": [
+      4.063079999999999,
+      1.460519999999999,
+      4.886520000000001,
+      3.328620000000001,
+      4.7820399999999985
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Entry-SAC",
+    "checkpoint": 500,
+    "current_gain": 2.0,
+    "metric": "sensor_residual_mb",
+    "difference_salac_minus_comparator": -3.612452000000001,
+    "ci95_low": -5.266357713814198,
+    "ci95_high": -1.9585462861858045,
+    "seed_differences": [
+      -3.95204,
+      -1.445020000000003,
+      -4.689019999999999,
+      -3.3389799999999994,
+      -4.6372000000000035
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Entry-SAC",
+    "checkpoint": 500,
+    "current_gain": 2.0,
+    "metric": "inflight_residual_mb",
+    "difference_salac_minus_comparator": -0.018225094258859785,
+    "ci95_low": -0.2511290726938286,
+    "ci95_high": 0.21467888417610903,
+    "seed_differences": [
+      -0.1345380350635871,
+      0.282475209323353,
+      -0.03978989233246272,
+      0.007755733029081752,
+      -0.20702848625068387
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Entry-SAC",
+    "checkpoint": 500,
+    "current_gain": 2.0,
+    "metric": "overflow_mb",
+    "difference_salac_minus_comparator": -0.15199600000000005,
+    "ci95_low": -0.2900970687759893,
+    "ci95_high": -0.01389493122401081,
+    "seed_differences": [
+      -0.18142000000000005,
+      -0.02164,
+      -0.2857000000000002,
+      -0.05434,
+      -0.21688000000000004
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Entry-SAC",
+    "checkpoint": 500,
+    "current_gain": 2.0,
+    "metric": "uncredited_cleared_mb",
+    "difference_salac_minus_comparator": 0.03906400000000018,
+    "ci95_low": 0.008455633016630798,
+    "ci95_high": 0.06967236698336957,
+    "seed_differences": [
+      0.030580000000000218,
+      0.013380000000000059,
+      0.06974000000000025,
+      0.021420000000000217,
+      0.06020000000000017
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Entry-SAC",
+    "checkpoint": 500,
+    "current_gain": 2.0,
+    "metric": "duplicate_credit_mb",
+    "difference_salac_minus_comparator": 0.0,
+    "ci95_low": 0.0,
+    "ci95_high": 0.0,
+    "seed_differences": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Entry-SAC",
+    "checkpoint": 500,
+    "current_gain": 2.0,
+    "metric": "energy_kj",
+    "difference_salac_minus_comparator": 9.421111770766405,
+    "ci95_low": 5.367430479715909,
+    "ci95_high": 13.4747930618169,
+    "seed_differences": [
+      4.14810826495237,
+      11.015170909192037,
+      10.322727707500462,
+      12.76147066368182,
+      8.858081308505334
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Entry-SAC",
+    "checkpoint": 500,
+    "current_gain": 2.0,
+    "metric": "completed_payload_mb_per_kj",
+    "difference_salac_minus_comparator": 0.019504284080110772,
+    "ci95_low": -0.001331604380144874,
+    "ci95_high": 0.04034017254036642,
+    "seed_differences": [
+      0.030911053654203463,
+      -0.006592728073931325,
+      0.029568679931617298,
+      0.011737605528083284,
+      0.031896809360581146
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Entry-SAC",
+    "checkpoint": 500,
+    "current_gain": 2.0,
+    "metric": "jain_initiations",
+    "difference_salac_minus_comparator": 0.04236498654063432,
+    "ci95_low": -0.008511112294334787,
+    "ci95_high": 0.09324108537560344,
+    "seed_differences": [
+      0.04642574520549558,
+      -0.00902265971143612,
+      0.05416488072385828,
+      0.019582118544361538,
+      0.10067484794089232
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Entry-SAC",
+    "checkpoint": 500,
+    "current_gain": 2.0,
+    "metric": "nearsep_percent",
+    "difference_salac_minus_comparator": 0.07799999999999996,
+    "ci95_low": -0.6348167970193785,
+    "ci95_high": 0.7908167970193785,
+    "seed_differences": [
+      0.45999999999999996,
+      0.65,
+      -0.6900000000000001,
+      0.32999999999999996,
+      -0.3600000000000001
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Entry-SAC",
+    "checkpoint": 500,
+    "current_gain": 2.0,
+    "metric": "overflow_node_fraction",
+    "difference_salac_minus_comparator": -0.0021379999999999997,
+    "ci95_low": -0.004067485304799112,
+    "ci95_high": -0.000208514695200887,
+    "seed_differences": [
+      -0.0025366666666666667,
+      -0.00030999999999999995,
+      -0.004003333333333333,
+      -0.0007833333333333335,
+      -0.0030566666666666667
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Event-SAC",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "upload_initiations",
+    "difference_salac_minus_comparator": 0.36000000000000015,
+    "ci95_low": -2.1137642885333947,
+    "ci95_high": 2.8337642885333953,
+    "seed_differences": [
+      -2.5,
+      -0.6999999999999993,
+      1.5999999999999979,
+      0.8500000000000014,
+      2.5500000000000007
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Event-SAC",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "completed_uploads",
+    "difference_salac_minus_comparator": 0.45,
+    "ci95_low": -1.9576758213370427,
+    "ci95_high": 2.857675821337043,
+    "seed_differences": [
+      -2.4499999999999993,
+      -0.3000000000000007,
+      1.5999999999999979,
+      0.8000000000000007,
+      2.6000000000000014
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Event-SAC",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "completed_payload_mb",
+    "difference_salac_minus_comparator": 0.31711600000000006,
+    "ci95_low": -1.3037621372899237,
+    "ci95_high": 1.9379941372899236,
+    "seed_differences": [
+      -1.5809399999999982,
+      -0.45364000000000004,
+      1.1604199999999985,
+      0.8818200000000012,
+      1.5779199999999989
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Event-SAC",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "timer_accounted_payload_mb",
+    "difference_salac_minus_comparator": 0.22450648425895708,
+    "ci95_low": -1.3802956661924286,
+    "ci95_high": 1.8293086347103427,
+    "seed_differences": [
+      -1.5690690740221775,
+      -0.6673492371421474,
+      1.2197808636862568,
+      0.7155973734032521,
+      1.4235724953696014
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Event-SAC",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "entry_credited_mb",
+    "difference_salac_minus_comparator": 0.19288000000000025,
+    "ci95_low": -1.533486052740084,
+    "ci95_high": 1.9192460527400843,
+    "seed_differences": [
+      -1.5710599999999957,
+      -1.0341400000000007,
+      1.16554,
+      0.9445799999999984,
+      1.4594799999999992
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Event-SAC",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "sensor_residual_mb",
+    "difference_salac_minus_comparator": -0.23198000000000008,
+    "ci95_low": -1.8931107835469834,
+    "ci95_high": 1.4291507835469832,
+    "seed_differences": [
+      1.43656,
+      0.9906199999999998,
+      -1.2251200000000004,
+      -0.96556,
+      -1.3963999999999999
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Event-SAC",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "inflight_residual_mb",
+    "difference_salac_minus_comparator": -0.031626484258957366,
+    "ci95_low": -0.29952302261599445,
+    "ci95_high": 0.23627005409807972,
+    "seed_differences": [
+      -0.001990925977824437,
+      -0.3667907628578556,
+      -0.05424086368625361,
+      0.22898262659674717,
+      0.035907504630399656
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Event-SAC",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "overflow_mb",
+    "difference_salac_minus_comparator": 0.023096,
+    "ci95_low": -0.05129877980662493,
+    "ci95_high": 0.09749077980662493,
+    "seed_differences": [
+      0.10644000000000002,
+      0.05914000000000002,
+      0.004259999999999999,
+      -0.008420000000000025,
+      -0.045940000000000016
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Event-SAC",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "uncredited_cleared_mb",
+    "difference_salac_minus_comparator": -0.0014679999999999914,
+    "ci95_low": -0.029037429399566255,
+    "ci95_high": 0.026101429399566275,
+    "seed_differences": [
+      -0.03117999999999993,
+      -0.01756000000000013,
+      0.018639999999999934,
+      0.004460000000000075,
+      0.018300000000000094
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Event-SAC",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "duplicate_credit_mb",
+    "difference_salac_minus_comparator": 0.0,
+    "ci95_low": 0.0,
+    "ci95_high": 0.0,
+    "seed_differences": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Event-SAC",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "energy_kj",
+    "difference_salac_minus_comparator": 1.2847206989190654,
+    "ci95_low": -3.419061463148951,
+    "ci95_high": 5.988502860987081,
+    "seed_differences": [
+      -0.007726981341619421,
+      2.24510062242139,
+      -2.28790157476881,
+      7.3858519167430785,
+      -0.9117204884587125
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Event-SAC",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "completed_payload_mb_per_kj",
+    "difference_salac_minus_comparator": 0.0014776639616517484,
+    "ci95_low": -0.014272783928371464,
+    "ci95_high": 0.01722811185167496,
+    "seed_differences": [
+      -0.01422502850833618,
+      -0.00788088247997168,
+      0.013170538949227428,
+      0.0017044796832947628,
+      0.01461921216404441
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Event-SAC",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "jain_initiations",
+    "difference_salac_minus_comparator": -0.0007457336988770269,
+    "ci95_low": -0.026811398162308576,
+    "ci95_high": 0.02531993076455452,
+    "seed_differences": [
+      -0.017523746799365192,
+      -0.027273655612995995,
+      0.004138098368877796,
+      0.02125202804898796,
+      0.015678607500110298
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Event-SAC",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "nearsep_percent",
+    "difference_salac_minus_comparator": 0.029999999999999936,
+    "ci95_low": -0.27904715100961885,
+    "ci95_high": 0.3390471510096187,
+    "seed_differences": [
+      -0.13000000000000012,
+      0.43999999999999995,
+      -0.16000000000000003,
+      0.08999999999999997,
+      -0.09000000000000008
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Event-SAC",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "overflow_node_fraction",
+    "difference_salac_minus_comparator": 0.000328,
+    "ci95_low": -0.0007162148972534475,
+    "ci95_high": 0.0013722148972534474,
+    "seed_differences": [
+      0.0014933333333333333,
+      0.0008333333333333333,
+      7.000000000000001e-05,
+      -0.00010333333333333342,
+      -0.0006533333333333332
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Event-SAC",
+    "checkpoint": 500,
+    "current_gain": 0.0,
+    "metric": "upload_initiations",
+    "difference_salac_minus_comparator": 2.149999999999999,
+    "ci95_low": -3.953444819309967,
+    "ci95_high": 8.253444819309966,
+    "seed_differences": [
+      10.549999999999999,
+      2.1999999999999993,
+      -0.10000000000000142,
+      -1.9000000000000021,
+      0.0
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Event-SAC",
+    "checkpoint": 500,
+    "current_gain": 0.0,
+    "metric": "completed_uploads",
+    "difference_salac_minus_comparator": 2.0500000000000007,
+    "ci95_low": -4.007328995727259,
+    "ci95_high": 8.107328995727261,
+    "seed_differences": [
+      10.400000000000002,
+      2.049999999999997,
+      -0.1999999999999993,
+      -1.9499999999999993,
+      -0.04999999999999716
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Event-SAC",
+    "checkpoint": 500,
+    "current_gain": 0.0,
+    "metric": "completed_payload_mb",
+    "difference_salac_minus_comparator": 1.4276399999999998,
+    "ci95_low": -3.4184699294678684,
+    "ci95_high": 6.2737499294678685,
+    "seed_differences": [
+      8.157760000000001,
+      1.2722200000000008,
+      -0.3205800000000032,
+      -1.6596200000000003,
+      -0.3115799999999993
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Event-SAC",
+    "checkpoint": 500,
+    "current_gain": 0.0,
+    "metric": "timer_accounted_payload_mb",
+    "difference_salac_minus_comparator": 1.4513857833083985,
+    "ci95_low": -3.3738932522448586,
+    "ci95_high": 6.276664818861656,
+    "seed_differences": [
+      8.157760575246014,
+      1.3197112402228015,
+      -0.18997503628533252,
+      -1.5408900894844813,
+      -0.489677773157009
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Event-SAC",
+    "checkpoint": 500,
+    "current_gain": 0.0,
+    "metric": "entry_credited_mb",
+    "difference_salac_minus_comparator": 1.5295440000000013,
+    "ci95_low": -3.310992339237461,
+    "ci95_high": 6.370080339237464,
+    "seed_differences": [
+      8.241840000000003,
+      1.4313800000000008,
+      -0.1563200000000009,
+      -1.5429999999999993,
+      -0.32617999999999725
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Event-SAC",
+    "checkpoint": 500,
+    "current_gain": 0.0,
+    "metric": "sensor_residual_mb",
+    "difference_salac_minus_comparator": -1.4592239999999996,
+    "ci95_low": -6.184614769473084,
+    "ci95_high": 3.2661667694730845,
+    "seed_differences": [
+      -7.992420000000003,
+      -1.4217999999999975,
+      0.22382000000000346,
+      1.593399999999999,
+      0.30087999999999937
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Event-SAC",
+    "checkpoint": 500,
+    "current_gain": 0.0,
+    "metric": "inflight_residual_mb",
+    "difference_salac_minus_comparator": 0.07815821669160017,
+    "ci95_low": -0.0024648022969062378,
+    "ci95_high": 0.15878123568010657,
+    "seed_differences": [
+      0.084079424753982,
+      0.11166875977719844,
+      0.033655036285333756,
+      -0.002109910515519342,
+      0.163497773157006
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Event-SAC",
+    "checkpoint": 500,
+    "current_gain": 0.0,
+    "metric": "overflow_mb",
+    "difference_salac_minus_comparator": -0.07925600000000003,
+    "ci95_low": -0.29939187079590734,
+    "ci95_high": 0.14087987079590725,
+    "seed_differences": [
+      -0.3931800000000002,
+      -0.020119999999999992,
+      -0.031099999999999992,
+      0.021259999999999998,
+      0.026860000000000033
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Event-SAC",
+    "checkpoint": 500,
+    "current_gain": 0.0,
+    "metric": "uncredited_cleared_mb",
+    "difference_salac_minus_comparator": 0.025400000000000044,
+    "ci95_low": -0.05630052302522051,
+    "ci95_high": 0.1071005230252206,
+    "seed_differences": [
+      0.1398400000000004,
+      0.018120000000000136,
+      -0.0003600000000000825,
+      -0.025100000000000122,
+      -0.005500000000000116
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Event-SAC",
+    "checkpoint": 500,
+    "current_gain": 0.0,
+    "metric": "duplicate_credit_mb",
+    "difference_salac_minus_comparator": 0.0,
+    "ci95_low": 0.0,
+    "ci95_high": 0.0,
+    "seed_differences": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Event-SAC",
+    "checkpoint": 500,
+    "current_gain": 0.0,
+    "metric": "energy_kj",
+    "difference_salac_minus_comparator": 3.7209611784698327,
+    "ci95_low": -3.3128461789381136,
+    "ci95_high": 10.75476853587778,
+    "seed_differences": [
+      5.011788616084246,
+      10.556493168152343,
+      6.58267413805109,
+      -4.161787873530912,
+      0.6156378435923955
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Event-SAC",
+    "checkpoint": 500,
+    "current_gain": 0.0,
+    "metric": "completed_payload_mb_per_kj",
+    "difference_salac_minus_comparator": 0.006975666802829622,
+    "ci95_low": -0.03299871257830558,
+    "ci95_high": 0.046950046183964825,
+    "seed_differences": [
+      0.06422576732126101,
+      -0.005188617577152943,
+      -0.012792609086931722,
+      -0.007810147951389096,
+      -0.0035560586916391357
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Event-SAC",
+    "checkpoint": 500,
+    "current_gain": 0.0,
+    "metric": "jain_initiations",
+    "difference_salac_minus_comparator": 0.050062610845172474,
+    "ci95_low": -0.1102099794439895,
+    "ci95_high": 0.21033520113433443,
+    "seed_differences": [
+      0.28024331273666936,
+      -0.00041351263582267705,
+      0.0052102111722045485,
+      -0.015112358599236875,
+      -0.019614598447951992
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Event-SAC",
+    "checkpoint": 500,
+    "current_gain": 0.0,
+    "metric": "nearsep_percent",
+    "difference_salac_minus_comparator": -0.322,
+    "ci95_low": -1.3721203969902491,
+    "ci95_high": 0.728120396990249,
+    "seed_differences": [
+      -0.73,
+      1.0,
+      0.039999999999999925,
+      -0.99,
+      -0.9299999999999999
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Event-SAC",
+    "checkpoint": 500,
+    "current_gain": 0.0,
+    "metric": "overflow_node_fraction",
+    "difference_salac_minus_comparator": -0.001088,
+    "ci95_low": -0.0041317383694050285,
+    "ci95_high": 0.001955738369405029,
+    "seed_differences": [
+      -0.0054266666666666664,
+      -0.00026,
+      -0.00044333333333333334,
+      0.00030000000000000003,
+      0.00039
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Event-SAC",
+    "checkpoint": 500,
+    "current_gain": 1.0,
+    "metric": "upload_initiations",
+    "difference_salac_minus_comparator": 2.1199999999999988,
+    "ci95_low": -4.20435557518541,
+    "ci95_high": 8.444355575185407,
+    "seed_differences": [
+      10.399999999999999,
+      2.3999999999999986,
+      0.75,
+      -3.400000000000002,
+      0.4499999999999993
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Event-SAC",
+    "checkpoint": 500,
+    "current_gain": 1.0,
+    "metric": "completed_uploads",
+    "difference_salac_minus_comparator": 2.2,
+    "ci95_low": -4.1192341943499535,
+    "ci95_high": 8.519234194349954,
+    "seed_differences": [
+      10.400000000000002,
+      2.6499999999999986,
+      0.9500000000000028,
+      -3.400000000000002,
+      0.3999999999999986
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Event-SAC",
+    "checkpoint": 500,
+    "current_gain": 1.0,
+    "metric": "completed_payload_mb",
+    "difference_salac_minus_comparator": 1.9486280000000005,
+    "ci95_low": -3.5133577963080924,
+    "ci95_high": 7.410613796308093,
+    "seed_differences": [
+      9.3222,
+      1.8353400000000022,
+      0.8196200000000005,
+      -2.3312600000000003,
+      0.09723999999999933
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Event-SAC",
+    "checkpoint": 500,
+    "current_gain": 1.0,
+    "metric": "timer_accounted_payload_mb",
+    "difference_salac_minus_comparator": 1.991369532294104,
+    "ci95_low": -3.4714936751928094,
+    "ci95_high": 7.454232739781018,
+    "seed_differences": [
+      9.405312756831885,
+      1.8472127489433952,
+      0.6415263491062042,
+      -2.212533317273479,
+      0.27532912386251596
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Event-SAC",
+    "checkpoint": 500,
+    "current_gain": 1.0,
+    "metric": "entry_credited_mb",
+    "difference_salac_minus_comparator": 1.8448240000000002,
+    "ci95_low": -3.6091125767025014,
+    "ci95_high": 7.2987605767025014,
+    "seed_differences": [
+      9.29668,
+      1.539240000000003,
+      0.5052799999999991,
+      -2.2621199999999995,
+      0.14503999999999806
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Event-SAC",
+    "checkpoint": 500,
+    "current_gain": 1.0,
+    "metric": "sensor_residual_mb",
+    "difference_salac_minus_comparator": -1.712864000000001,
+    "ci95_low": -6.774847673837849,
+    "ci95_high": 3.3491196738378473,
+    "seed_differences": [
+      -8.575980000000001,
+      -1.5453600000000023,
+      -0.5626800000000003,
+      2.211179999999999,
+      -0.09148000000000067
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Event-SAC",
+    "checkpoint": 500,
+    "current_gain": 1.0,
+    "metric": "inflight_residual_mb",
+    "difference_salac_minus_comparator": -0.14654553229410294,
+    "ci95_low": -0.26639583892668456,
+    "ci95_high": -0.026695225661521327,
+    "seed_differences": [
+      -0.10863275683188685,
+      -0.3079727489433899,
+      -0.13624634910620767,
+      -0.04958668272651537,
+      -0.13028912386251496
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Event-SAC",
+    "checkpoint": 500,
+    "current_gain": 1.0,
+    "metric": "overflow_mb",
+    "difference_salac_minus_comparator": -0.16473200000000005,
+    "ci95_low": -0.6134806645520968,
+    "ci95_high": 0.28401666455209673,
+    "seed_differences": [
+      -0.8053600000000002,
+      -0.07556000000000002,
+      -0.0005800000000000002,
+      0.0618,
+      -0.003959999999999999
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Event-SAC",
+    "checkpoint": 500,
+    "current_gain": 1.0,
+    "metric": "uncredited_cleared_mb",
+    "difference_salac_minus_comparator": 0.02163200000000025,
+    "ci95_low": -0.05809898724020934,
+    "ci95_high": 0.10136298724020984,
+    "seed_differences": [
+      0.12210000000000065,
+      0.02294000000000007,
+      0.021780000000000188,
+      -0.0538599999999998,
+      -0.00479999999999986
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Event-SAC",
+    "checkpoint": 500,
+    "current_gain": 1.0,
+    "metric": "duplicate_credit_mb",
+    "difference_salac_minus_comparator": 0.0,
+    "ci95_low": 0.0,
+    "ci95_high": 0.0,
+    "seed_differences": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Event-SAC",
+    "checkpoint": 500,
+    "current_gain": 1.0,
+    "metric": "energy_kj",
+    "difference_salac_minus_comparator": 2.7640419232251956,
+    "ci95_low": -3.135850797258227,
+    "ci95_high": 8.663934643708618,
+    "seed_differences": [
+      4.902001385988115,
+      9.029802855708766,
+      3.260650594322982,
+      -3.5062453910929605,
+      0.1340001711990766
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Event-SAC",
+    "checkpoint": 500,
+    "current_gain": 1.0,
+    "metric": "completed_payload_mb_per_kj",
+    "difference_salac_minus_comparator": 0.01269898864309027,
+    "ci95_low": -0.03181144011101744,
+    "ci95_high": 0.05720941739719798,
+    "seed_differences": [
+      0.07547547121544088,
+      0.0019293402490994926,
+      0.0009828856107223227,
+      -0.015641934038875455,
+      0.0007491801790641128
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Event-SAC",
+    "checkpoint": 500,
+    "current_gain": 1.0,
+    "metric": "jain_initiations",
+    "difference_salac_minus_comparator": 0.05081770851495408,
+    "ci95_low": -0.10789346607490065,
+    "ci95_high": 0.20952888310480883,
+    "seed_differences": [
+      0.2750246026535381,
+      0.032053919271046616,
+      -0.008682374105512647,
+      -0.03862257940367253,
+      -0.005685025840629132
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Event-SAC",
+    "checkpoint": 500,
+    "current_gain": 1.0,
+    "metric": "nearsep_percent",
+    "difference_salac_minus_comparator": -0.007999999999999997,
+    "ci95_low": -0.5490436000619853,
+    "ci95_high": 0.5330436000619853,
+    "seed_differences": [
+      -0.28,
+      -0.16000000000000003,
+      0.4700000000000001,
+      -0.49999999999999994,
+      0.42999999999999994
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Event-SAC",
+    "checkpoint": 500,
+    "current_gain": 1.0,
+    "metric": "overflow_node_fraction",
+    "difference_salac_minus_comparator": -0.002314,
+    "ci95_low": -0.008627204072597318,
+    "ci95_high": 0.003999204072597318,
+    "seed_differences": [
+      -0.01133,
+      -0.0010366666666666666,
+      -6.666666666666668e-06,
+      0.0008566666666666666,
+      -5.333333333333334e-05
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Event-SAC",
+    "checkpoint": 500,
+    "current_gain": 2.0,
+    "metric": "upload_initiations",
+    "difference_salac_minus_comparator": 2.670000000000001,
+    "ci95_low": -3.216391024473788,
+    "ci95_high": 8.55639102447379,
+    "seed_differences": [
+      10.900000000000002,
+      1.8999999999999986,
+      0.3000000000000007,
+      -1.0999999999999979,
+      1.3500000000000014
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Event-SAC",
+    "checkpoint": 500,
+    "current_gain": 2.0,
+    "metric": "completed_uploads",
+    "difference_salac_minus_comparator": 2.6800000000000006,
+    "ci95_low": -3.176687032546792,
+    "ci95_high": 8.536687032546794,
+    "seed_differences": [
+      10.899999999999999,
+      1.6500000000000021,
+      0.3500000000000014,
+      -1.0,
+      1.5
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Event-SAC",
+    "checkpoint": 500,
+    "current_gain": 2.0,
+    "metric": "completed_payload_mb",
+    "difference_salac_minus_comparator": 2.3613079999999984,
+    "ci95_low": -2.7410298341458397,
+    "ci95_high": 7.4636458341458365,
+    "seed_differences": [
+      9.580239999999998,
+      1.54692,
+      0.08101999999999876,
+      -0.43016000000000076,
+      1.0285199999999968
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Event-SAC",
+    "checkpoint": 500,
+    "current_gain": 2.0,
+    "metric": "timer_accounted_payload_mb",
+    "difference_salac_minus_comparator": 2.3826780367041023,
+    "ci95_low": -2.813890909005157,
+    "ci95_high": 7.579246982413362,
+    "seed_differences": [
+      9.734586453061143,
+      1.5944093677179865,
+      0.17600074804928667,
+      -0.5132710692525606,
+      0.9216646839446554
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Event-SAC",
+    "checkpoint": 500,
+    "current_gain": 2.0,
+    "metric": "entry_credited_mb",
+    "difference_salac_minus_comparator": 2.3326919999999993,
+    "ci95_low": -2.781388712470703,
+    "ci95_high": 7.446772712470702,
+    "seed_differences": [
+      9.511039999999998,
+      1.8923999999999985,
+      0.0810600000000008,
+      -0.6174199999999992,
+      0.7963799999999992
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Event-SAC",
+    "checkpoint": 500,
+    "current_gain": 2.0,
+    "metric": "sensor_residual_mb",
+    "difference_salac_minus_comparator": -2.1303400000000012,
+    "ci95_low": -6.740104969500314,
+    "ci95_high": 2.479424969500312,
+    "seed_differences": [
+      -8.593620000000001,
+      -1.747720000000001,
+      -0.10986000000000118,
+      0.5658799999999999,
+      -0.7663800000000016
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Event-SAC",
+    "checkpoint": 500,
+    "current_gain": 2.0,
+    "metric": "inflight_residual_mb",
+    "difference_salac_minus_comparator": -0.04998603670410059,
+    "ci95_low": -0.29973912769870764,
+    "ci95_high": 0.19976705429050648,
+    "seed_differences": [
+      -0.22354645306114113,
+      0.2979906322820138,
+      -0.09494074804928351,
+      -0.10414893074743838,
+      -0.1252846839446537
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Event-SAC",
+    "checkpoint": 500,
+    "current_gain": 2.0,
+    "metric": "overflow_mb",
+    "difference_salac_minus_comparator": -0.216208,
+    "ci95_low": -0.7775749190261707,
+    "ci95_high": 0.34515891902617074,
+    "seed_differences": [
+      -1.02116,
+      -0.07654000000000002,
+      -0.03058000000000001,
+      0.04180000000000002,
+      0.00544
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Event-SAC",
+    "checkpoint": 500,
+    "current_gain": 2.0,
+    "metric": "uncredited_cleared_mb",
+    "difference_salac_minus_comparator": 0.01958800000000015,
+    "ci95_low": -0.03590131420575797,
+    "ci95_high": 0.07507731420575828,
+    "seed_differences": [
+      0.09544000000000052,
+      0.009740000000000193,
+      0.01690000000000008,
+      -0.020020000000000038,
+      -0.0041200000000000125
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Event-SAC",
+    "checkpoint": 500,
+    "current_gain": 2.0,
+    "metric": "duplicate_credit_mb",
+    "difference_salac_minus_comparator": 0.0,
+    "ci95_low": 0.0,
+    "ci95_high": 0.0,
+    "seed_differences": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Event-SAC",
+    "checkpoint": 500,
+    "current_gain": 2.0,
+    "metric": "energy_kj",
+    "difference_salac_minus_comparator": 2.61985768463835,
+    "ci95_low": -2.910681926368274,
+    "ci95_high": 8.150397295644975,
+    "seed_differences": [
+      4.578818707083855,
+      7.860608683547767,
+      4.203029351202559,
+      -3.639515511189913,
+      0.09634719254748347
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Event-SAC",
+    "checkpoint": 500,
+    "current_gain": 2.0,
+    "metric": "completed_payload_mb_per_kj",
+    "difference_salac_minus_comparator": 0.017221137020028678,
+    "ci95_low": -0.027474653892344242,
+    "ci95_high": 0.0619169279324016,
+    "seed_differences": [
+      0.08097760402944143,
+      0.002086725020710112,
+      -0.006168599671737829,
+      0.0011630450006183402,
+      0.008046910721111328
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Event-SAC",
+    "checkpoint": 500,
+    "current_gain": 2.0,
+    "metric": "jain_initiations",
+    "difference_salac_minus_comparator": 0.05154659837972919,
+    "ci95_low": -0.10155116018619958,
+    "ci95_high": 0.20464435694565797,
+    "seed_differences": [
+      0.2683751149754112,
+      0.01732512172886247,
+      -0.0039144650880655885,
+      -0.03911266404042257,
+      0.015059884322860428
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Event-SAC",
+    "checkpoint": 500,
+    "current_gain": 2.0,
+    "metric": "nearsep_percent",
+    "difference_salac_minus_comparator": 0.20999999999999994,
+    "ci95_low": -0.31525469174525056,
+    "ci95_high": 0.7352546917452505,
+    "seed_differences": [
+      0.32999999999999985,
+      0.8300000000000001,
+      -0.15000000000000002,
+      0.2599999999999999,
+      -0.22000000000000008
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Event-SAC",
+    "checkpoint": 500,
+    "current_gain": 2.0,
+    "metric": "overflow_node_fraction",
+    "difference_salac_minus_comparator": -0.0030206666666666667,
+    "ci95_low": -0.010878604965393281,
+    "ci95_high": 0.004837271632059948,
+    "seed_differences": [
+      -0.014286666666666666,
+      -0.0010766666666666667,
+      -0.00042666666666666667,
+      0.0006066666666666666,
+      7.999999999999999e-05
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "L-only",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "upload_initiations",
+    "difference_salac_minus_comparator": 2.3500000000000005,
+    "ci95_low": -1.3223669020369906,
+    "ci95_high": 6.022366902036992,
+    "seed_differences": [
+      4.800000000000001,
+      1.3500000000000014,
+      0.1999999999999993,
+      -0.6999999999999993,
+      6.100000000000001
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "L-only",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "completed_uploads",
+    "difference_salac_minus_comparator": 2.3599999999999994,
+    "ci95_low": -1.323475305447316,
+    "ci95_high": 6.0434753054473145,
+    "seed_differences": [
+      4.649999999999999,
+      1.5500000000000007,
+      0.14999999999999858,
+      -0.75,
+      6.199999999999999
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "L-only",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "completed_payload_mb",
+    "difference_salac_minus_comparator": 2.0319199999999995,
+    "ci95_low": -1.0338410799720705,
+    "ci95_high": 5.0976810799720695,
+    "seed_differences": [
+      4.08136,
+      0.8607399999999998,
+      0.3220199999999984,
+      -0.3400800000000004,
+      5.2355599999999995
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "L-only",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "timer_accounted_payload_mb",
+    "difference_salac_minus_comparator": 2.012922530708889,
+    "ci95_low": -1.0006345672951715,
+    "ci95_high": 5.026479628712949,
+    "seed_differences": [
+      4.188213745320262,
+      0.6114069616563533,
+      0.40512770904643247,
+      -0.2094791088966801,
+      5.069343346418076
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "L-only",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "entry_credited_mb",
+    "difference_salac_minus_comparator": 2.0270079999999995,
+    "ci95_low": -1.0287252788224803,
+    "ci95_high": 5.082741278822479,
+    "seed_differences": [
+      4.28828,
+      0.5494199999999978,
+      0.43013999999999797,
+      -0.21676000000000073,
+      5.083960000000001
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "L-only",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "sensor_residual_mb",
+    "difference_salac_minus_comparator": -1.9780480000000005,
+    "ci95_low": -4.927711330168669,
+    "ci95_high": 0.9716153301686681,
+    "seed_differences": [
+      -4.305900000000001,
+      -0.56982,
+      -0.43674000000000035,
+      0.22133999999999787,
+      -4.7991199999999985
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "L-only",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "inflight_residual_mb",
+    "difference_salac_minus_comparator": 0.014085469291111392,
+    "ci95_low": -0.05872917676412753,
+    "ci95_high": 0.08690011534635031,
+    "seed_differences": [
+      0.10006625467973987,
+      -0.06198696165635545,
+      0.02501229095356458,
+      -0.00728089110331559,
+      0.014616653581923544
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "L-only",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "overflow_mb",
+    "difference_salac_minus_comparator": -0.07928800000000004,
+    "ci95_low": -0.2790727533133244,
+    "ci95_high": 0.12049675331332431,
+    "seed_differences": [
+      -0.12024000000000007,
+      0.02232000000000002,
+      0.003299999999999999,
+      0.04205999999999999,
+      -0.34388000000000013
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "L-only",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "uncredited_cleared_mb",
+    "difference_salac_minus_comparator": 0.03516800000000005,
+    "ci95_low": -0.01629131876951797,
+    "ci95_high": 0.08662731876951807,
+    "seed_differences": [
+      0.07388000000000028,
+      0.015139999999999876,
+      0.007979999999999987,
+      -0.006380000000000108,
+      0.08522000000000024
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "L-only",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "duplicate_credit_mb",
+    "difference_salac_minus_comparator": 0.0,
+    "ci95_low": 0.0,
+    "ci95_high": 0.0,
+    "seed_differences": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "L-only",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "energy_kj",
+    "difference_salac_minus_comparator": 6.186743823724484,
+    "ci95_low": -1.0902428858826996,
+    "ci95_high": 13.463730533331667,
+    "seed_differences": [
+      6.921806476608026,
+      9.188611963235246,
+      -3.7636353110120666,
+      11.475772864116408,
+      7.111163125674807
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "L-only",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "completed_payload_mb_per_kj",
+    "difference_salac_minus_comparator": 0.009456190018343118,
+    "ci95_low": -0.019214331705569243,
+    "ci95_high": 0.03812671174225548,
+    "seed_differences": [
+      0.025280862079796268,
+      -0.007212073654221024,
+      0.0083072106024768,
+      -0.01784160691263828,
+      0.03874655797630183
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "L-only",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "jain_initiations",
+    "difference_salac_minus_comparator": 0.05036150238829531,
+    "ci95_low": -0.03957470575869256,
+    "ci95_high": 0.14029771053528317,
+    "seed_differences": [
+      0.10636107350553958,
+      -0.00883615292597173,
+      0.00014776710589414765,
+      0.004965281906944008,
+      0.14916954234907054
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "L-only",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "nearsep_percent",
+    "difference_salac_minus_comparator": 0.09199999999999997,
+    "ci95_low": -0.15654999584092294,
+    "ci95_high": 0.3405499958409229,
+    "seed_differences": [
+      0.24,
+      0.010000000000000009,
+      -0.19000000000000006,
+      0.07999999999999996,
+      0.31999999999999995
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "L-only",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "overflow_node_fraction",
+    "difference_salac_minus_comparator": -0.0011213333333333333,
+    "ci95_low": -0.003947405933661824,
+    "ci95_high": 0.0017047392669951578,
+    "seed_differences": [
+      -0.0017033333333333332,
+      0.00030999999999999995,
+      5.333333333333335e-05,
+      0.0005966666666666666,
+      -0.004863333333333333
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Post-upload",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "upload_initiations",
+    "difference_salac_minus_comparator": 22.91,
+    "ci95_low": 21.820090569089253,
+    "ci95_high": 23.999909430910748,
+    "seed_differences": [
+      21.55,
+      22.8,
+      23.9,
+      22.900000000000002,
+      23.4
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Post-upload",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "completed_uploads",
+    "difference_salac_minus_comparator": 22.65,
+    "ci95_low": 21.552513708721833,
+    "ci95_high": 23.747486291278165,
+    "seed_differences": [
+      21.25,
+      22.7,
+      23.599999999999998,
+      22.55,
+      23.15
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Post-upload",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "completed_payload_mb",
+    "difference_salac_minus_comparator": 21.957556,
+    "ci95_low": 21.228889346209293,
+    "ci95_high": 22.686222653790708,
+    "seed_differences": [
+      21.07028,
+      21.91064,
+      22.67688,
+      21.91074,
+      22.21924
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Post-upload",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "timer_accounted_payload_mb",
+    "difference_salac_minus_comparator": 22.128525350962207,
+    "ci95_low": 21.40261171651531,
+    "ci95_high": 22.854438985409104,
+    "seed_differences": [
+      21.295862006106468,
+      21.970006089431486,
+      22.914337107360776,
+      22.16006946746937,
+      22.302352084442933
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Post-upload",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "entry_credited_mb",
+    "difference_salac_minus_comparator": 22.351828,
+    "ci95_low": 21.61711988284477,
+    "ci95_high": 23.086536117155234,
+    "seed_differences": [
+      21.53328,
+      22.06026,
+      23.10818,
+      22.45516,
+      22.60226
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Post-upload",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "sensor_residual_mb",
+    "difference_salac_minus_comparator": -18.540012,
+    "ci95_low": -19.215337599988697,
+    "ci95_high": -17.864686400011305,
+    "seed_differences": [
+      -17.85212,
+      -18.27848,
+      -19.33086,
+      -18.5766,
+      -18.662
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Post-upload",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "inflight_residual_mb",
+    "difference_salac_minus_comparator": 0.2233026490377931,
+    "ci95_low": 0.11614669693481014,
+    "ci95_high": 0.3304586011407761,
+    "seed_differences": [
+      0.23741799389353146,
+      0.09025391056851442,
+      0.19384289263922586,
+      0.29509053253063106,
+      0.2999079155570627
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Post-upload",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "overflow_mb",
+    "difference_salac_minus_comparator": -4.228168,
+    "ci95_low": -4.315980585870786,
+    "ci95_high": -4.140355414129214,
+    "seed_differences": [
+      -4.1332,
+      -4.22054,
+      -4.19846,
+      -4.268879999999999,
+      -4.3197600000000005
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Post-upload",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "uncredited_cleared_mb",
+    "difference_salac_minus_comparator": 0.42576400000000103,
+    "ci95_low": 0.41227705502611306,
+    "ci95_high": 0.439250944973889,
+    "seed_differences": [
+      0.41050000000000103,
+      0.42546000000000095,
+      0.4410200000000011,
+      0.424180000000001,
+      0.427660000000001
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Post-upload",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "duplicate_credit_mb",
+    "difference_salac_minus_comparator": 0.0,
+    "ci95_low": 0.0,
+    "ci95_high": 0.0,
+    "seed_differences": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Post-upload",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "energy_kj",
+    "difference_salac_minus_comparator": 33.931652253066524,
+    "ci95_low": 19.557660919457074,
+    "ci95_high": 48.30564358667597,
+    "seed_differences": [
+      31.740965886540053,
+      43.03659695721559,
+      17.51631022526705,
+      46.86002063206047,
+      30.50436756424945
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Post-upload",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "completed_payload_mb_per_kj",
+    "difference_salac_minus_comparator": 0.1835458067831651,
+    "ci95_low": 0.17415219177962143,
+    "ci95_high": 0.19293942178670875,
+    "seed_differences": [
+      0.17849711137095298,
+      0.18039095795099028,
+      0.19098571393158875,
+      0.17562547138580628,
+      0.1922297792764872
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Post-upload",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "jain_initiations",
+    "difference_salac_minus_comparator": 0.9023802369273659,
+    "ci95_low": 0.8572392207331092,
+    "ci95_high": 0.9475212531216226,
+    "seed_differences": [
+      0.8755424498402199,
+      0.8654445271569017,
+      0.8889003201985067,
+      0.9367318510808436,
+      0.9452820363603576
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Post-upload",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "nearsep_percent",
+    "difference_salac_minus_comparator": 0.358,
+    "ci95_low": -0.7806268738558123,
+    "ci95_high": 1.4966268738558122,
+    "seed_differences": [
+      0.87,
+      0.71,
+      -1.25,
+      0.49,
+      0.97
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Post-upload",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "overflow_node_fraction",
+    "difference_salac_minus_comparator": -0.058978666666666665,
+    "ci95_low": -0.060239353478907215,
+    "ci95_high": -0.057717979854426116,
+    "seed_differences": [
+      -0.057563333333333334,
+      -0.058916666666666666,
+      -0.05859,
+      -0.05957666666666667,
+      -0.06024666666666667
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Q-only",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "upload_initiations",
+    "difference_salac_minus_comparator": 0.6100000000000001,
+    "ci95_low": -0.9577698269232209,
+    "ci95_high": 2.177769826923221,
+    "seed_differences": [
+      -0.25,
+      0.4499999999999993,
+      2.75,
+      0.5,
+      -0.3999999999999986
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Q-only",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "completed_uploads",
+    "difference_salac_minus_comparator": 0.5899999999999992,
+    "ci95_low": -0.9214422460804121,
+    "ci95_high": 2.1014422460804107,
+    "seed_differences": [
+      -0.3500000000000014,
+      0.6499999999999986,
+      2.599999999999998,
+      0.4499999999999993,
+      -0.3999999999999986
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Q-only",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "completed_payload_mb",
+    "difference_salac_minus_comparator": 0.5215440000000008,
+    "ci95_low": -0.5049994630387967,
+    "ci95_high": 1.5480874630387982,
+    "seed_differences": [
+      -0.0025799999999982504,
+      0.6924600000000005,
+      1.8836399999999998,
+      0.1986200000000018,
+      -0.1644199999999998
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Q-only",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "timer_accounted_payload_mb",
+    "difference_salac_minus_comparator": 0.5286667858375438,
+    "ci95_low": -0.5381381105310523,
+    "ci95_high": 1.5954716822061399,
+    "seed_differences": [
+      0.15176494212532177,
+      0.5381094286435797,
+      1.9904971736586745,
+      0.17487268051329963,
+      -0.21191029575315667
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Q-only",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "entry_credited_mb",
+    "difference_salac_minus_comparator": 0.5788600000000003,
+    "ci95_low": -0.5075223524083402,
+    "ci95_high": 1.6652423524083408,
+    "seed_differences": [
+      0.18472000000000222,
+      0.366699999999998,
+      2.113139999999998,
+      0.31126000000000076,
+      -0.0815199999999976
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Q-only",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "sensor_residual_mb",
+    "difference_salac_minus_comparator": -0.6068800000000003,
+    "ci95_low": -1.70954126544791,
+    "ci95_high": 0.49578126544790946,
+    "seed_differences": [
+      -0.29642000000000124,
+      -0.36796000000000006,
+      -2.155820000000002,
+      -0.3332599999999992,
+      0.11906000000000105
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Q-only",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "inflight_residual_mb",
+    "difference_salac_minus_comparator": 0.05019321416245431,
+    "ci95_low": -0.1123116545271945,
+    "ci95_high": 0.21269808285210312,
+    "seed_differences": [
+      0.03295505787467795,
+      -0.17140942864358052,
+      0.12264282634131911,
+      0.136387319486703,
+      0.130390295753152
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Q-only",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "overflow_mb",
+    "difference_salac_minus_comparator": -8.800000000000683e-05,
+    "ci95_low": -0.06639332393554087,
+    "ci95_high": 0.06621732393554086,
+    "seed_differences": [
+      0.056139999999999995,
+      0.03492000000000002,
+      -0.06570000000000001,
+      0.02163999999999999,
+      -0.04744000000000003
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Q-only",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "uncredited_cleared_mb",
+    "difference_salac_minus_comparator": 0.003283999999999987,
+    "ci95_low": -0.017517792292014358,
+    "ci95_high": 0.024085792292014335,
+    "seed_differences": [
+      -0.008080000000000032,
+      0.0025799999999999157,
+      0.032260000000000066,
+      -0.007460000000000022,
+      -0.0028799999999999937
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Q-only",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "duplicate_credit_mb",
+    "difference_salac_minus_comparator": 0.0,
+    "ci95_low": 0.0,
+    "ci95_high": 0.0,
+    "seed_differences": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Q-only",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "energy_kj",
+    "difference_salac_minus_comparator": -0.09823395115585072,
+    "ci95_low": -5.164011957315585,
+    "ci95_high": 4.967544055003884,
+    "seed_differences": [
+      -0.09132854794430045,
+      -1.8667087543616674,
+      -4.687055466523162,
+      6.410989445885505,
+      -0.2570664328356287
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Q-only",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "completed_payload_mb_per_kj",
+    "difference_salac_minus_comparator": 0.005041971564239811,
+    "ci95_low": -0.008188925141935866,
+    "ci95_high": 0.018272868270415486,
+    "seed_differences": [
+      -0.0006917539001012885,
+      0.008217718982022532,
+      0.022331709334293376,
+      -0.0036976058075628704,
+      -0.0009502107874526933
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Q-only",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "jain_initiations",
+    "difference_salac_minus_comparator": 0.0037799985901669775,
+    "ci95_low": -0.008682018686202529,
+    "ci95_high": 0.016242015866536483,
+    "seed_differences": [
+      0.014962501632973635,
+      -0.011406670327254065,
+      0.010399621528599967,
+      0.0024175726079210813,
+      0.002526967508594269
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Q-only",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "nearsep_percent",
+    "difference_salac_minus_comparator": 0.17199999999999996,
+    "ci95_low": -0.1668400724376363,
+    "ci95_high": 0.5108400724376362,
+    "seed_differences": [
+      0.24,
+      0.22999999999999998,
+      -0.18000000000000005,
+      0.019999999999999907,
+      0.5499999999999999
+    ]
+  },
+  {
+    "reference": "SA-LAC",
+    "comparator": "Q-only",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "overflow_node_fraction",
+    "difference_salac_minus_comparator": 1.0666666666666659e-05,
+    "ci95_low": -0.0009208222755406521,
+    "ci95_high": 0.0009421556088739854,
+    "seed_differences": [
+      0.00079,
+      0.0005033333333333333,
+      -0.0009133333333333333,
+      0.00033,
+      -0.0006566666666666667
+    ]
+  }
+]

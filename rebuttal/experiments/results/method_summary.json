@@ -1,0 +1,2702 @@
+[
+  {
+    "method": "Entry-LAC",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "upload_initiations",
+    "mean": 21.35,
+    "sd": 2.7973201461398722,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Entry-LAC",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "completed_uploads",
+    "mean": 21.12,
+    "sd": 2.781096905898823,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Entry-LAC",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "completed_payload_mb",
+    "mean": 20.992208,
+    "sd": 1.7094311518513996,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Entry-LAC",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "timer_accounted_payload_mb",
+    "mean": 21.122809629830062,
+    "sd": 1.7374801570561138,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Entry-LAC",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "entry_credited_mb",
+    "mean": 21.315316,
+    "sd": 1.717803404665389,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Entry-LAC",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "sensor_residual_mb",
+    "mean": 26.855780000000003,
+    "sd": 1.6715544466154857,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Entry-LAC",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "inflight_residual_mb",
+    "mean": 0.19250637016993535,
+    "sd": 0.04573110284456474,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Entry-LAC",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "overflow_mb",
+    "mean": 0.05644800000000002,
+    "sd": 0.0788571297981356,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Entry-LAC",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "uncredited_cleared_mb",
+    "mean": 0.410884000000001,
+    "sd": 0.030214064274771243,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Entry-LAC",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "duplicate_credit_mb",
+    "mean": 0.0,
+    "sd": 0.0,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Entry-LAC",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "energy_kj",
+    "mean": 116.19245461829063,
+    "sd": 4.654794442172646,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Entry-LAC",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "completed_payload_mb_per_kj",
+    "mean": 0.181072978406521,
+    "sd": 0.013247756996112008,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Entry-LAC",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "jain_initiations",
+    "mean": 0.9671511586081933,
+    "sd": 0.04493134993643413,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Entry-LAC",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "nearsep_percent",
+    "mean": 1.048,
+    "sd": 0.4711899829155964,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Entry-LAC",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "overflow_node_fraction",
+    "mean": 0.0008073333333333333,
+    "sd": 0.0011178287485617423,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Entry-LAC",
+    "checkpoint": 500,
+    "current_gain": 0.0,
+    "metric": "upload_initiations",
+    "mean": 19.509999999999998,
+    "sd": 1.3735901863365216,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Entry-LAC",
+    "checkpoint": 500,
+    "current_gain": 0.0,
+    "metric": "completed_uploads",
+    "mean": 19.31,
+    "sd": 1.4779208368515544,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Entry-LAC",
+    "checkpoint": 500,
+    "current_gain": 0.0,
+    "metric": "completed_payload_mb",
+    "mean": 19.667596,
+    "sd": 1.0425257819737603,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Entry-LAC",
+    "checkpoint": 500,
+    "current_gain": 0.0,
+    "metric": "timer_accounted_payload_mb",
+    "mean": 19.85993791020228,
+    "sd": 0.9311831176764456,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Entry-LAC",
+    "checkpoint": 500,
+    "current_gain": 0.0,
+    "metric": "entry_credited_mb",
+    "mean": 19.981612,
+    "sd": 0.8727418669457772,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Entry-LAC",
+    "checkpoint": 500,
+    "current_gain": 0.0,
+    "metric": "sensor_residual_mb",
+    "mean": 28.154484,
+    "sd": 0.876426125854312,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Entry-LAC",
+    "checkpoint": 500,
+    "current_gain": 0.0,
+    "metric": "inflight_residual_mb",
+    "mean": 0.12167408979771747,
+    "sd": 0.0831388580043476,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Entry-LAC",
+    "checkpoint": 500,
+    "current_gain": 0.0,
+    "metric": "overflow_mb",
+    "mean": 0.09083200000000002,
+    "sd": 0.046120658278042834,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Entry-LAC",
+    "checkpoint": 500,
+    "current_gain": 0.0,
+    "metric": "uncredited_cleared_mb",
+    "mean": 0.3892680000000009,
+    "sd": 0.01724641759902628,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Entry-LAC",
+    "checkpoint": 500,
+    "current_gain": 0.0,
+    "metric": "duplicate_credit_mb",
+    "mean": 0.0,
+    "sd": 0.0,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Entry-LAC",
+    "checkpoint": 500,
+    "current_gain": 0.0,
+    "metric": "energy_kj",
+    "mean": 113.20494219499896,
+    "sd": 2.9312476087207617,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Entry-LAC",
+    "checkpoint": 500,
+    "current_gain": 0.0,
+    "metric": "completed_payload_mb_per_kj",
+    "mean": 0.17396641437414614,
+    "sd": 0.008329952906126882,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Entry-LAC",
+    "checkpoint": 500,
+    "current_gain": 0.0,
+    "metric": "jain_initiations",
+    "mean": 0.9635038720570047,
+    "sd": 0.010217038086692573,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Entry-LAC",
+    "checkpoint": 500,
+    "current_gain": 0.0,
+    "metric": "nearsep_percent",
+    "mean": 1.068,
+    "sd": 0.29072323608545636,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Entry-LAC",
+    "checkpoint": 500,
+    "current_gain": 0.0,
+    "metric": "overflow_node_fraction",
+    "mean": 0.001278,
+    "sd": 0.0006341249438749784,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Entry-LAC",
+    "checkpoint": 500,
+    "current_gain": 1.0,
+    "metric": "upload_initiations",
+    "mean": 18.68,
+    "sd": 1.1950941385514362,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Entry-LAC",
+    "checkpoint": 500,
+    "current_gain": 1.0,
+    "metric": "completed_uploads",
+    "mean": 18.35,
+    "sd": 1.1911129249571597,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Entry-LAC",
+    "checkpoint": 500,
+    "current_gain": 1.0,
+    "metric": "completed_payload_mb",
+    "mean": 19.101876,
+    "sd": 0.9702884221096326,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Entry-LAC",
+    "checkpoint": 500,
+    "current_gain": 1.0,
+    "metric": "timer_accounted_payload_mb",
+    "mean": 19.374953331467296,
+    "sd": 0.9970504914478429,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Entry-LAC",
+    "checkpoint": 500,
+    "current_gain": 1.0,
+    "metric": "entry_credited_mb",
+    "mean": 19.601536,
+    "sd": 1.0194595132127615,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Entry-LAC",
+    "checkpoint": 500,
+    "current_gain": 1.0,
+    "metric": "sensor_residual_mb",
+    "mean": 28.631520000000002,
+    "sd": 0.9854074033616759,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Entry-LAC",
+    "checkpoint": 500,
+    "current_gain": 1.0,
+    "metric": "inflight_residual_mb",
+    "mean": 0.22658266853270326,
+    "sd": 0.05526075941799615,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Entry-LAC",
+    "checkpoint": 500,
+    "current_gain": 1.0,
+    "metric": "overflow_mb",
+    "mean": 0.09191600000000004,
+    "sd": 0.0422755612617976,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Entry-LAC",
+    "checkpoint": 500,
+    "current_gain": 1.0,
+    "metric": "uncredited_cleared_mb",
+    "mean": 0.2928120000000008,
+    "sd": 0.01952684101435772,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Entry-LAC",
+    "checkpoint": 500,
+    "current_gain": 1.0,
+    "metric": "duplicate_credit_mb",
+    "mean": 0.0,
+    "sd": 0.0,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Entry-LAC",
+    "checkpoint": 500,
+    "current_gain": 1.0,
+    "metric": "energy_kj",
+    "mean": 113.64721587464206,
+    "sd": 3.4379505667870522,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Entry-LAC",
+    "checkpoint": 500,
+    "current_gain": 1.0,
+    "metric": "completed_payload_mb_per_kj",
+    "mean": 0.16853565066878126,
+    "sd": 0.007826443869065317,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Entry-LAC",
+    "checkpoint": 500,
+    "current_gain": 1.0,
+    "metric": "jain_initiations",
+    "mean": 0.9523075134968949,
+    "sd": 0.021901375760129047,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Entry-LAC",
+    "checkpoint": 500,
+    "current_gain": 1.0,
+    "metric": "nearsep_percent",
+    "mean": 0.866,
+    "sd": 0.19462785001124586,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Entry-LAC",
+    "checkpoint": 500,
+    "current_gain": 1.0,
+    "metric": "overflow_node_fraction",
+    "mean": 0.001302,
+    "sd": 0.0005941455115448478,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Entry-LAC",
+    "checkpoint": 500,
+    "current_gain": 2.0,
+    "metric": "upload_initiations",
+    "mean": 18.009999999999998,
+    "sd": 2.0562101059959805,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Entry-LAC",
+    "checkpoint": 500,
+    "current_gain": 2.0,
+    "metric": "completed_uploads",
+    "mean": 17.81,
+    "sd": 2.0007498594277098,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Entry-LAC",
+    "checkpoint": 500,
+    "current_gain": 2.0,
+    "metric": "completed_payload_mb",
+    "mean": 18.473931999999998,
+    "sd": 1.8582941066795644,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Entry-LAC",
+    "checkpoint": 500,
+    "current_gain": 2.0,
+    "metric": "timer_accounted_payload_mb",
+    "mean": 18.630654769594365,
+    "sd": 1.882539642538093,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Entry-LAC",
+    "checkpoint": 500,
+    "current_gain": 2.0,
+    "metric": "entry_credited_mb",
+    "mean": 18.777715999999998,
+    "sd": 1.939215731908134,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Entry-LAC",
+    "checkpoint": 500,
+    "current_gain": 2.0,
+    "metric": "sensor_residual_mb",
+    "mean": 29.465040000000002,
+    "sd": 1.8490299817471865,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Entry-LAC",
+    "checkpoint": 500,
+    "current_gain": 2.0,
+    "metric": "inflight_residual_mb",
+    "mean": 0.14706123040563548,
+    "sd": 0.09360954332636647,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Entry-LAC",
+    "checkpoint": 500,
+    "current_gain": 2.0,
+    "metric": "overflow_mb",
+    "mean": 0.13747600000000004,
+    "sd": 0.09968844205824469,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Entry-LAC",
+    "checkpoint": 500,
+    "current_gain": 2.0,
+    "metric": "uncredited_cleared_mb",
+    "mean": 0.22620400000000074,
+    "sd": 0.026884655102864956,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Entry-LAC",
+    "checkpoint": 500,
+    "current_gain": 2.0,
+    "metric": "duplicate_credit_mb",
+    "mean": 0.0,
+    "sd": 0.0,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Entry-LAC",
+    "checkpoint": 500,
+    "current_gain": 2.0,
+    "metric": "energy_kj",
+    "mean": 113.28187678762343,
+    "sd": 3.95731077405786,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Entry-LAC",
+    "checkpoint": 500,
+    "current_gain": 2.0,
+    "metric": "completed_payload_mb_per_kj",
+    "mean": 0.16308521111518198,
+    "sd": 0.013333251233772877,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Entry-LAC",
+    "checkpoint": 500,
+    "current_gain": 2.0,
+    "metric": "jain_initiations",
+    "mean": 0.9419961643578528,
+    "sd": 0.028672110218756867,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Entry-LAC",
+    "checkpoint": 500,
+    "current_gain": 2.0,
+    "metric": "nearsep_percent",
+    "mean": 1.122,
+    "sd": 0.344049415055454,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Entry-LAC",
+    "checkpoint": 500,
+    "current_gain": 2.0,
+    "metric": "overflow_node_fraction",
+    "mean": 0.0019446666666666666,
+    "sd": 0.001411458268757686,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Entry-SAC",
+    "checkpoint": 500,
+    "current_gain": 0.0,
+    "metric": "upload_initiations",
+    "mean": 18.69,
+    "sd": 1.136001760562016,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Entry-SAC",
+    "checkpoint": 500,
+    "current_gain": 0.0,
+    "metric": "completed_uploads",
+    "mean": 18.44,
+    "sd": 1.0538026380684384,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Entry-SAC",
+    "checkpoint": 500,
+    "current_gain": 0.0,
+    "metric": "completed_payload_mb",
+    "mean": 19.033176,
+    "sd": 1.0086484081581648,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Entry-SAC",
+    "checkpoint": 500,
+    "current_gain": 0.0,
+    "metric": "timer_accounted_payload_mb",
+    "mean": 19.25638671181929,
+    "sd": 1.1207352580626004,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Entry-SAC",
+    "checkpoint": 500,
+    "current_gain": 0.0,
+    "metric": "entry_credited_mb",
+    "mean": 19.434839999999998,
+    "sd": 1.1151945054563346,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Entry-SAC",
+    "checkpoint": 500,
+    "current_gain": 0.0,
+    "metric": "sensor_residual_mb",
+    "mean": 28.710532,
+    "sd": 1.0658698766359804,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Entry-SAC",
+    "checkpoint": 500,
+    "current_gain": 0.0,
+    "metric": "inflight_residual_mb",
+    "mean": 0.17845328818071116,
+    "sd": 0.0585434218083924,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Entry-SAC",
+    "checkpoint": 500,
+    "current_gain": 0.0,
+    "metric": "overflow_mb",
+    "mean": 0.11733600000000004,
+    "sd": 0.06567920279662355,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Entry-SAC",
+    "checkpoint": 500,
+    "current_gain": 0.0,
+    "metric": "uncredited_cleared_mb",
+    "mean": 0.38062800000000085,
+    "sd": 0.02311283452975871,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Entry-SAC",
+    "checkpoint": 500,
+    "current_gain": 0.0,
+    "metric": "duplicate_credit_mb",
+    "mean": 0.0,
+    "sd": 0.0,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Entry-SAC",
+    "checkpoint": 500,
+    "current_gain": 0.0,
+    "metric": "energy_kj",
+    "mean": 111.21644865888581,
+    "sd": 2.6433144123426278,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Entry-SAC",
+    "checkpoint": 500,
+    "current_gain": 0.0,
+    "metric": "completed_payload_mb_per_kj",
+    "mean": 0.17147879535212396,
+    "sd": 0.007347824752405502,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Entry-SAC",
+    "checkpoint": 500,
+    "current_gain": 0.0,
+    "metric": "jain_initiations",
+    "mean": 0.9393822088589154,
+    "sd": 0.040423245610559946,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Entry-SAC",
+    "checkpoint": 500,
+    "current_gain": 0.0,
+    "metric": "nearsep_percent",
+    "mean": 0.76,
+    "sd": 0.07176350047203663,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Entry-SAC",
+    "checkpoint": 500,
+    "current_gain": 0.0,
+    "metric": "overflow_node_fraction",
+    "mean": 0.0016513333333333334,
+    "sd": 0.0009448474303646418,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Entry-SAC",
+    "checkpoint": 500,
+    "current_gain": 1.0,
+    "metric": "upload_initiations",
+    "mean": 18.76,
+    "sd": 1.5856386725859082,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Entry-SAC",
+    "checkpoint": 500,
+    "current_gain": 1.0,
+    "metric": "completed_uploads",
+    "mean": 18.48,
+    "sd": 1.6107451691686057,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Entry-SAC",
+    "checkpoint": 500,
+    "current_gain": 1.0,
+    "metric": "completed_payload_mb",
+    "mean": 19.36424,
+    "sd": 1.1953150367999226,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Entry-SAC",
+    "checkpoint": 500,
+    "current_gain": 1.0,
+    "metric": "timer_accounted_payload_mb",
+    "mean": 19.632567712700393,
+    "sd": 1.2013755326172528,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Entry-SAC",
+    "checkpoint": 500,
+    "current_gain": 1.0,
+    "metric": "entry_credited_mb",
+    "mean": 19.799908,
+    "sd": 1.1679476645466609,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Entry-SAC",
+    "checkpoint": 500,
+    "current_gain": 1.0,
+    "metric": "sensor_residual_mb",
+    "mean": 28.404328,
+    "sd": 1.1375730204782466,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Entry-SAC",
+    "checkpoint": 500,
+    "current_gain": 1.0,
+    "metric": "inflight_residual_mb",
+    "mean": 0.1673402872996085,
+    "sd": 0.07640476583356738,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Entry-SAC",
+    "checkpoint": 500,
+    "current_gain": 1.0,
+    "metric": "overflow_mb",
+    "mean": 0.13517600000000005,
+    "sd": 0.09312182493916239,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Entry-SAC",
+    "checkpoint": 500,
+    "current_gain": 1.0,
+    "metric": "uncredited_cleared_mb",
+    "mean": 0.29293200000000086,
+    "sd": 0.017522029562810484,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Entry-SAC",
+    "checkpoint": 500,
+    "current_gain": 1.0,
+    "metric": "duplicate_credit_mb",
+    "mean": 0.0,
+    "sd": 0.0,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Entry-SAC",
+    "checkpoint": 500,
+    "current_gain": 1.0,
+    "metric": "energy_kj",
+    "mean": 111.0296710613293,
+    "sd": 1.8524792616442805,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Entry-SAC",
+    "checkpoint": 500,
+    "current_gain": 1.0,
+    "metric": "completed_payload_mb_per_kj",
+    "mean": 0.17532475904213127,
+    "sd": 0.012130324482529771,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Entry-SAC",
+    "checkpoint": 500,
+    "current_gain": 1.0,
+    "metric": "jain_initiations",
+    "mean": 0.926454550054633,
+    "sd": 0.037306222352479886,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Entry-SAC",
+    "checkpoint": 500,
+    "current_gain": 1.0,
+    "metric": "nearsep_percent",
+    "mean": 0.766,
+    "sd": 0.19882152800941855,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Entry-SAC",
+    "checkpoint": 500,
+    "current_gain": 1.0,
+    "metric": "overflow_node_fraction",
+    "mean": 0.0018866666666666667,
+    "sd": 0.0012943101980935207,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Entry-SAC",
+    "checkpoint": 500,
+    "current_gain": 2.0,
+    "metric": "upload_initiations",
+    "mean": 17.08,
+    "sd": 1.5845346319976727,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Entry-SAC",
+    "checkpoint": 500,
+    "current_gain": 2.0,
+    "metric": "completed_uploads",
+    "mean": 16.84,
+    "sd": 1.5997656078313474,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Entry-SAC",
+    "checkpoint": 500,
+    "current_gain": 2.0,
+    "metric": "completed_payload_mb",
+    "mean": 17.960392,
+    "sd": 1.3570052525027312,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Entry-SAC",
+    "checkpoint": 500,
+    "current_gain": 2.0,
+    "metric": "timer_accounted_payload_mb",
+    "mean": 18.150358934041076,
+    "sd": 1.3072800618598797,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Entry-SAC",
+    "checkpoint": 500,
+    "current_gain": 2.0,
+    "metric": "entry_credited_mb",
+    "mean": 18.33746,
+    "sd": 1.297900407581414,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Entry-SAC",
+    "checkpoint": 500,
+    "current_gain": 2.0,
+    "metric": "sensor_residual_mb",
+    "mean": 29.926044,
+    "sd": 1.2226041056204573,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Entry-SAC",
+    "checkpoint": 500,
+    "current_gain": 2.0,
+    "metric": "inflight_residual_mb",
+    "mean": 0.1871010659589259,
+    "sd": 0.08070630916553095,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Entry-SAC",
+    "checkpoint": 500,
+    "current_gain": 2.0,
+    "metric": "overflow_mb",
+    "mean": 0.16899200000000006,
+    "sd": 0.09986854619949172,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Entry-SAC",
+    "checkpoint": 500,
+    "current_gain": 2.0,
+    "metric": "uncredited_cleared_mb",
+    "mean": 0.22286400000000076,
+    "sd": 0.019474575220014455,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Entry-SAC",
+    "checkpoint": 500,
+    "current_gain": 2.0,
+    "metric": "duplicate_credit_mb",
+    "mean": 0.0,
+    "sd": 0.0,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Entry-SAC",
+    "checkpoint": 500,
+    "current_gain": 2.0,
+    "metric": "energy_kj",
+    "mean": 110.8271594568452,
+    "sd": 2.9220648110866287,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Entry-SAC",
+    "checkpoint": 500,
+    "current_gain": 2.0,
+    "metric": "completed_payload_mb_per_kj",
+    "mean": 0.16206847249942558,
+    "sd": 0.011829985249287764,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Entry-SAC",
+    "checkpoint": 500,
+    "current_gain": 2.0,
+    "metric": "jain_initiations",
+    "mean": 0.9331057454923922,
+    "sd": 0.030817966757015345,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Entry-SAC",
+    "checkpoint": 500,
+    "current_gain": 2.0,
+    "metric": "nearsep_percent",
+    "mean": 0.92,
+    "sd": 0.28530685235374215,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Entry-SAC",
+    "checkpoint": 500,
+    "current_gain": 2.0,
+    "metric": "overflow_node_fraction",
+    "mean": 0.002378,
+    "sd": 0.0013969741109507601,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Event-SAC",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "upload_initiations",
+    "mean": 22.75,
+    "sd": 1.3052777482206614,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Event-SAC",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "completed_uploads",
+    "mean": 22.4,
+    "sd": 1.254491929029438,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Event-SAC",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "completed_payload_mb",
+    "mean": 21.762668,
+    "sd": 0.887902549337482,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Event-SAC",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "timer_accounted_payload_mb",
+    "mean": 22.02624686670325,
+    "sd": 0.8620279319169116,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Event-SAC",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "entry_credited_mb",
+    "mean": 22.281176,
+    "sd": 0.9348457308454681,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Event-SAC",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "sensor_residual_mb",
+    "mean": 25.900660000000002,
+    "sd": 0.9067107324830777,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Event-SAC",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "inflight_residual_mb",
+    "mean": 0.2549291332967505,
+    "sd": 0.1386309595231119,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Event-SAC",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "overflow_mb",
+    "mean": 0.026380000000000008,
+    "sd": 0.030503389975542073,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Event-SAC",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "uncredited_cleared_mb",
+    "mean": 0.430088000000001,
+    "sd": 0.015199240770512242,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Event-SAC",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "duplicate_credit_mb",
+    "mean": 0.0,
+    "sd": 0.0,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Event-SAC",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "energy_kj",
+    "mean": 118.95823296813211,
+    "sd": 1.8041773444051894,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Event-SAC",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "completed_payload_mb_per_kj",
+    "mean": 0.18354227447800103,
+    "sd": 0.008245863919129409,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Event-SAC",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "jain_initiations",
+    "mean": 0.983125970626243,
+    "sd": 0.011372013568645907,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Event-SAC",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "nearsep_percent",
+    "mean": 0.85,
+    "sd": 0.31670175244226234,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Event-SAC",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "overflow_node_fraction",
+    "mean": 0.000372,
+    "sd": 0.00042175295559788973,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Event-SAC",
+    "checkpoint": 500,
+    "current_gain": 0.0,
+    "metric": "upload_initiations",
+    "mean": 20.84,
+    "sd": 4.439932431918305,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Event-SAC",
+    "checkpoint": 500,
+    "current_gain": 0.0,
+    "metric": "completed_uploads",
+    "mean": 20.65,
+    "sd": 4.432268042436061,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Event-SAC",
+    "checkpoint": 500,
+    "current_gain": 0.0,
+    "metric": "completed_payload_mb",
+    "mean": 20.377916,
+    "sd": 3.5571009969186993,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Event-SAC",
+    "checkpoint": 500,
+    "current_gain": 0.0,
+    "metric": "timer_accounted_payload_mb",
+    "mean": 20.522765721155174,
+    "sd": 3.5612906809855254,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Event-SAC",
+    "checkpoint": 500,
+    "current_gain": 0.0,
+    "metric": "entry_credited_mb",
+    "mean": 20.667048,
+    "sd": 3.534265226114192,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Event-SAC",
+    "checkpoint": 500,
+    "current_gain": 0.0,
+    "metric": "sensor_residual_mb",
+    "mean": 27.461032000000003,
+    "sd": 3.4211122522536446,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Event-SAC",
+    "checkpoint": 500,
+    "current_gain": 0.0,
+    "metric": "inflight_residual_mb",
+    "mean": 0.1442822788448247,
+    "sd": 0.05566343960865962,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Event-SAC",
+    "checkpoint": 500,
+    "current_gain": 0.0,
+    "metric": "overflow_mb",
+    "mean": 0.09933600000000005,
+    "sd": 0.18060491377589935,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Event-SAC",
+    "checkpoint": 500,
+    "current_gain": 0.0,
+    "metric": "uncredited_cleared_mb",
+    "mean": 0.403448000000001,
+    "sd": 0.061941767168850026,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Event-SAC",
+    "checkpoint": 500,
+    "current_gain": 0.0,
+    "metric": "duplicate_credit_mb",
+    "mean": 0.0,
+    "sd": 0.0,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Event-SAC",
+    "checkpoint": 500,
+    "current_gain": 0.0,
+    "metric": "energy_kj",
+    "mean": 117.73286241275716,
+    "sd": 4.561985950255802,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Event-SAC",
+    "checkpoint": 500,
+    "current_gain": 0.0,
+    "metric": "completed_payload_mb_per_kj",
+    "mean": 0.173416052617716,
+    "sd": 0.027050770907168422,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Event-SAC",
+    "checkpoint": 500,
+    "current_gain": 0.0,
+    "metric": "jain_initiations",
+    "mean": 0.928513594720199,
+    "sd": 0.12357059562236877,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Event-SAC",
+    "checkpoint": 500,
+    "current_gain": 0.0,
+    "metric": "nearsep_percent",
+    "mean": 1.326,
+    "sd": 0.5548242965119679,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Event-SAC",
+    "checkpoint": 500,
+    "current_gain": 0.0,
+    "metric": "overflow_node_fraction",
+    "mean": 0.001378,
+    "sd": 0.002495256165874224,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Event-SAC",
+    "checkpoint": 500,
+    "current_gain": 1.0,
+    "metric": "upload_initiations",
+    "mean": 20.46,
+    "sd": 4.81707899042563,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Event-SAC",
+    "checkpoint": 500,
+    "current_gain": 1.0,
+    "metric": "completed_uploads",
+    "mean": 20.16,
+    "sd": 4.722605213227124,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Event-SAC",
+    "checkpoint": 500,
+    "current_gain": 1.0,
+    "metric": "completed_payload_mb",
+    "mean": 20.052884,
+    "sd": 4.025680663872881,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Event-SAC",
+    "checkpoint": 500,
+    "current_gain": 1.0,
+    "metric": "timer_accounted_payload_mb",
+    "mean": 20.197733917015015,
+    "sd": 4.069013840099375,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Event-SAC",
+    "checkpoint": 500,
+    "current_gain": 1.0,
+    "metric": "entry_credited_mb",
+    "mean": 20.489144,
+    "sd": 4.1478447940683605,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Event-SAC",
+    "checkpoint": 500,
+    "current_gain": 1.0,
+    "metric": "sensor_residual_mb",
+    "mean": 27.656280000000002,
+    "sd": 3.841206747885357,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Event-SAC",
+    "checkpoint": 500,
+    "current_gain": 1.0,
+    "metric": "inflight_residual_mb",
+    "mean": 0.2914100829849837,
+    "sd": 0.12194529276078968,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Event-SAC",
+    "checkpoint": 500,
+    "current_gain": 1.0,
+    "metric": "overflow_mb",
+    "mean": 0.17965600000000004,
+    "sd": 0.3521588747710329,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Event-SAC",
+    "checkpoint": 500,
+    "current_gain": 1.0,
+    "metric": "uncredited_cleared_mb",
+    "mean": 0.3095480000000008,
+    "sd": 0.06197442472504304,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Event-SAC",
+    "checkpoint": 500,
+    "current_gain": 1.0,
+    "metric": "duplicate_credit_mb",
+    "mean": 0.0,
+    "sd": 0.0,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Event-SAC",
+    "checkpoint": 500,
+    "current_gain": 1.0,
+    "metric": "energy_kj",
+    "mean": 117.93090766809449,
+    "sd": 4.578403663932702,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Event-SAC",
+    "checkpoint": 500,
+    "current_gain": 1.0,
+    "metric": "completed_payload_mb_per_kj",
+    "mean": 0.1702000109325464,
+    "sd": 0.03114322546361492,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Event-SAC",
+    "checkpoint": 500,
+    "current_gain": 1.0,
+    "metric": "jain_initiations",
+    "mean": 0.9255156415289257,
+    "sd": 0.12069930898791324,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Event-SAC",
+    "checkpoint": 500,
+    "current_gain": 1.0,
+    "metric": "nearsep_percent",
+    "mean": 0.84,
+    "sd": 0.3432928778754374,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Event-SAC",
+    "checkpoint": 500,
+    "current_gain": 1.0,
+    "metric": "overflow_node_fraction",
+    "mean": 0.002524666666666667,
+    "sd": 0.004958609011944109,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Event-SAC",
+    "checkpoint": 500,
+    "current_gain": 2.0,
+    "metric": "upload_initiations",
+    "mean": 19.38,
+    "sd": 4.550494478625373,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Event-SAC",
+    "checkpoint": 500,
+    "current_gain": 2.0,
+    "metric": "completed_uploads",
+    "mean": 19.16,
+    "sd": 4.531335344023878,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Event-SAC",
+    "checkpoint": 500,
+    "current_gain": 2.0,
+    "metric": "completed_payload_mb",
+    "mean": 19.378456,
+    "sd": 3.9732524016578665,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Event-SAC",
+    "checkpoint": 500,
+    "current_gain": 2.0,
+    "metric": "timer_accounted_payload_mb",
+    "mean": 19.49006199159583,
+    "sd": 4.0131969285104,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Event-SAC",
+    "checkpoint": 500,
+    "current_gain": 2.0,
+    "metric": "entry_credited_mb",
+    "mean": 19.708924,
+    "sd": 3.9643933216420386,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Event-SAC",
+    "checkpoint": 500,
+    "current_gain": 2.0,
+    "metric": "sensor_residual_mb",
+    "mean": 28.443932,
+    "sd": 3.5662640821621725,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Event-SAC",
+    "checkpoint": 500,
+    "current_gain": 2.0,
+    "metric": "inflight_residual_mb",
+    "mean": 0.21886200840416667,
+    "sd": 0.06439216955513917,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Event-SAC",
+    "checkpoint": 500,
+    "current_gain": 2.0,
+    "metric": "overflow_mb",
+    "mean": 0.23320400000000002,
+    "sd": 0.4434986841919602,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Event-SAC",
+    "checkpoint": 500,
+    "current_gain": 2.0,
+    "metric": "uncredited_cleared_mb",
+    "mean": 0.2423400000000008,
+    "sd": 0.04757060436866469,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Event-SAC",
+    "checkpoint": 500,
+    "current_gain": 2.0,
+    "metric": "duplicate_credit_mb",
+    "mean": 0.0,
+    "sd": 0.0,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Event-SAC",
+    "checkpoint": 500,
+    "current_gain": 2.0,
+    "metric": "energy_kj",
+    "mean": 117.62841354297325,
+    "sd": 4.994592141328954,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Event-SAC",
+    "checkpoint": 500,
+    "current_gain": 2.0,
+    "metric": "completed_payload_mb_per_kj",
+    "mean": 0.16435161955950767,
+    "sd": 0.03022942242681483,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Event-SAC",
+    "checkpoint": 500,
+    "current_gain": 2.0,
+    "metric": "jain_initiations",
+    "mean": 0.9239241336532973,
+    "sd": 0.11795983310762855,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Event-SAC",
+    "checkpoint": 500,
+    "current_gain": 2.0,
+    "metric": "nearsep_percent",
+    "mean": 0.788,
+    "sd": 0.2374236719453223,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Event-SAC",
+    "checkpoint": 500,
+    "current_gain": 2.0,
+    "metric": "overflow_node_fraction",
+    "mean": 0.003260666666666667,
+    "sd": 0.006208871520297031,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "L-only",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "upload_initiations",
+    "mean": 20.759999999999998,
+    "sd": 3.3958430470208723,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "L-only",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "completed_uploads",
+    "mean": 20.49,
+    "sd": 3.3788681536869705,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "L-only",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "completed_payload_mb",
+    "mean": 20.047864,
+    "sd": 2.7588542399844185,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "L-only",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "timer_accounted_payload_mb",
+    "mean": 20.23783082025332,
+    "sd": 2.752505188884749,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "L-only",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "entry_credited_mb",
+    "mean": 20.447048000000002,
+    "sd": 2.756070773242226,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "L-only",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "sensor_residual_mb",
+    "mean": 27.646728000000003,
+    "sd": 2.6770725823406427,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "L-only",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "inflight_residual_mb",
+    "mean": 0.20921717974668172,
+    "sd": 0.078273552350707,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "L-only",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "overflow_mb",
+    "mean": 0.12876400000000005,
+    "sd": 0.15731388330341356,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "L-only",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "uncredited_cleared_mb",
+    "mean": 0.39345200000000097,
+    "sd": 0.04817190176856231,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "L-only",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "duplicate_credit_mb",
+    "mean": 0.0,
+    "sd": 0.0,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "L-only",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "energy_kj",
+    "mean": 114.05620984332668,
+    "sd": 5.48483596222592,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "L-only",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "completed_payload_mb_per_kj",
+    "mean": 0.17556374842130965,
+    "sd": 0.01959576196576082,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "L-only",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "jain_initiations",
+    "mean": 0.9320187345390706,
+    "sd": 0.06857124216351947,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "L-only",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "nearsep_percent",
+    "mean": 0.788,
+    "sd": 0.13386560424545207,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "L-only",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "overflow_node_fraction",
+    "mean": 0.0018213333333333332,
+    "sd": 0.0022189406882063742,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Post-upload",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "upload_initiations",
+    "mean": 0.2,
+    "sd": 0.07905694150420949,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Post-upload",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "completed_uploads",
+    "mean": 0.2,
+    "sd": 0.07905694150420949,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Post-upload",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "completed_payload_mb",
+    "mean": 0.122228,
+    "sd": 0.04937838920013491,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Post-upload",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "timer_accounted_payload_mb",
+    "mean": 0.122228,
+    "sd": 0.04937838920013492,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Post-upload",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "entry_credited_mb",
+    "mean": 0.122228,
+    "sd": 0.04937838920013491,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Post-upload",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "sensor_residual_mb",
+    "mean": 44.208692,
+    "sd": 0.0362702236000829,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Post-upload",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "inflight_residual_mb",
+    "mean": 0,
+    "sd": 0.0,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Post-upload",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "overflow_mb",
+    "mean": 4.2776440000000004,
+    "sd": 0.051945716666535746,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Post-upload",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "uncredited_cleared_mb",
+    "mean": 0.0028560000000000026,
+    "sd": 0.0011663961591157606,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Post-upload",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "duplicate_credit_mb",
+    "mean": 0.0,
+    "sd": 0.0,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Post-upload",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "energy_kj",
+    "mean": 86.31130141398465,
+    "sd": 8.960082372733453,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Post-upload",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "completed_payload_mb_per_kj",
+    "mean": 0.0014741316564876722,
+    "sd": 0.0005443811824135354,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Post-upload",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "jain_initiations",
+    "mean": 0.08,
+    "sd": 0.027386127875258306,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Post-upload",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "nearsep_percent",
+    "mean": 0.522,
+    "sd": 0.7290541817999537,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Post-upload",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "overflow_node_fraction",
+    "mean": 0.059678666666666665,
+    "sd": 0.0007300859918910608,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Q-only",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "upload_initiations",
+    "mean": 22.5,
+    "sd": 0.9117291264405232,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Q-only",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "completed_uploads",
+    "mean": 22.26,
+    "sd": 0.8756426211645928,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Q-only",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "completed_payload_mb",
+    "mean": 21.558239999999998,
+    "sd": 0.5792131060326584,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Q-only",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "timer_accounted_payload_mb",
+    "mean": 21.722086565124663,
+    "sd": 0.6019321785065906,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Q-only",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "entry_credited_mb",
+    "mean": 21.895196,
+    "sd": 0.6176574737506205,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Q-only",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "sensor_residual_mb",
+    "mean": 26.275560000000002,
+    "sd": 0.6292754147430213,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Q-only",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "inflight_residual_mb",
+    "mean": 0.1731094348753388,
+    "sd": 0.06969719466028347,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Q-only",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "overflow_mb",
+    "mean": 0.04956400000000002,
+    "sd": 0.020988255763640776,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Q-only",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "uncredited_cleared_mb",
+    "mean": 0.42533600000000105,
+    "sd": 0.008397456757852343,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Q-only",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "duplicate_credit_mb",
+    "mean": 0.0,
+    "sd": 0.0,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Q-only",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "energy_kj",
+    "mean": 120.34118761820702,
+    "sd": 3.3547199590633907,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Q-only",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "completed_payload_mb_per_kj",
+    "mean": 0.17997796687541295,
+    "sd": 0.008881110670143678,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Q-only",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "jain_initiations",
+    "mean": 0.9786002383371989,
+    "sd": 0.011840707221143436,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Q-only",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "nearsep_percent",
+    "mean": 0.708,
+    "sd": 0.04604345773288534,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Q-only",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "overflow_node_fraction",
+    "mean": 0.0006893333333333334,
+    "sd": 0.0003005957048558375,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "SA-LAC",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "upload_initiations",
+    "mean": 23.11,
+    "sd": 0.8940078299433398,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "SA-LAC",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "completed_uploads",
+    "mean": 22.849999999999998,
+    "sd": 0.9020809276334356,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "SA-LAC",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "completed_payload_mb",
+    "mean": 22.079784,
+    "sd": 0.5974880002811767,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "SA-LAC",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "timer_accounted_payload_mb",
+    "mean": 22.250753350962206,
+    "sd": 0.5970017596590201,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "SA-LAC",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "entry_credited_mb",
+    "mean": 22.474056,
+    "sd": 0.5984591279945518,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "SA-LAC",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "sensor_residual_mb",
+    "mean": 25.668680000000002,
+    "sd": 0.5720173864490488,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "SA-LAC",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "inflight_residual_mb",
+    "mean": 0.2233026490377931,
+    "sd": 0.08630028112728756,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "SA-LAC",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "overflow_mb",
+    "mean": 0.049476000000000006,
+    "sd": 0.040520803052259476,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "SA-LAC",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "uncredited_cleared_mb",
+    "mean": 0.428620000000001,
+    "sd": 0.011501773776248609,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "SA-LAC",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "duplicate_credit_mb",
+    "mean": 0.0,
+    "sd": 0.0,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "SA-LAC",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "energy_kj",
+    "mean": 120.24295366705117,
+    "sd": 4.5513843076356295,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "SA-LAC",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "completed_payload_mb_per_kj",
+    "mean": 0.18501993843965278,
+    "sd": 0.007491249783814944,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "SA-LAC",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "jain_initiations",
+    "mean": 0.9823802369273659,
+    "sd": 0.011847764112808818,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "SA-LAC",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "nearsep_percent",
+    "mean": 0.88,
+    "sd": 0.24289915602982237,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "SA-LAC",
+    "checkpoint": 400,
+    "current_gain": 0.0,
+    "metric": "overflow_node_fraction",
+    "mean": 0.0007,
+    "sd": 0.0005715135849459554,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "SA-LAC",
+    "checkpoint": 500,
+    "current_gain": 0.0,
+    "metric": "upload_initiations",
+    "mean": 22.99,
+    "sd": 1.181841782981123,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "SA-LAC",
+    "checkpoint": 500,
+    "current_gain": 0.0,
+    "metric": "completed_uploads",
+    "mean": 22.7,
+    "sd": 1.1548809462451104,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "SA-LAC",
+    "checkpoint": 500,
+    "current_gain": 0.0,
+    "metric": "completed_payload_mb",
+    "mean": 21.805556,
+    "sd": 0.9685481700359563,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "SA-LAC",
+    "checkpoint": 500,
+    "current_gain": 0.0,
+    "metric": "timer_accounted_payload_mb",
+    "mean": 21.974151504463574,
+    "sd": 0.9052884448299351,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "SA-LAC",
+    "checkpoint": 500,
+    "current_gain": 0.0,
+    "metric": "entry_credited_mb",
+    "mean": 22.196592000000003,
+    "sd": 0.9701318231663165,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "SA-LAC",
+    "checkpoint": 500,
+    "current_gain": 0.0,
+    "metric": "sensor_residual_mb",
+    "mean": 26.001808,
+    "sd": 1.0045291169100081,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "SA-LAC",
+    "checkpoint": 500,
+    "current_gain": 0.0,
+    "metric": "inflight_residual_mb",
+    "mean": 0.2224404955364249,
+    "sd": 0.06990288211711053,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "SA-LAC",
+    "checkpoint": 500,
+    "current_gain": 0.0,
+    "metric": "overflow_mb",
+    "mean": 0.02008000000000001,
+    "sd": 0.013992740975234277,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "SA-LAC",
+    "checkpoint": 500,
+    "current_gain": 0.0,
+    "metric": "uncredited_cleared_mb",
+    "mean": 0.428848000000001,
+    "sd": 0.016494463313488014,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "SA-LAC",
+    "checkpoint": 500,
+    "current_gain": 0.0,
+    "metric": "duplicate_credit_mb",
+    "mean": 0.0,
+    "sd": 0.0,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "SA-LAC",
+    "checkpoint": 500,
+    "current_gain": 0.0,
+    "metric": "energy_kj",
+    "mean": 121.45382359122699,
+    "sd": 3.4708659378909266,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "SA-LAC",
+    "checkpoint": 500,
+    "current_gain": 0.0,
+    "metric": "completed_payload_mb_per_kj",
+    "mean": 0.18039171942054563,
+    "sd": 0.00867533234044812,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "SA-LAC",
+    "checkpoint": 500,
+    "current_gain": 0.0,
+    "metric": "jain_initiations",
+    "mean": 0.9785762055653714,
+    "sd": 0.008482007323120192,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "SA-LAC",
+    "checkpoint": 500,
+    "current_gain": 0.0,
+    "metric": "nearsep_percent",
+    "mean": 1.004,
+    "sd": 0.5306882323926168,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "SA-LAC",
+    "checkpoint": 500,
+    "current_gain": 0.0,
+    "metric": "overflow_node_fraction",
+    "mean": 0.00029,
+    "sd": 0.0001999583289921511,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "SA-LAC",
+    "checkpoint": 500,
+    "current_gain": 1.0,
+    "metric": "upload_initiations",
+    "mean": 22.58,
+    "sd": 1.5872932936291273,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "SA-LAC",
+    "checkpoint": 500,
+    "current_gain": 1.0,
+    "metric": "completed_uploads",
+    "mean": 22.36,
+    "sd": 1.5828771272590942,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "SA-LAC",
+    "checkpoint": 500,
+    "current_gain": 1.0,
+    "metric": "completed_payload_mb",
+    "mean": 22.001512,
+    "sd": 1.2360207594211348,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "SA-LAC",
+    "checkpoint": 500,
+    "current_gain": 1.0,
+    "metric": "timer_accounted_payload_mb",
+    "mean": 22.18910344930912,
+    "sd": 1.2627617965061917,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "SA-LAC",
+    "checkpoint": 500,
+    "current_gain": 1.0,
+    "metric": "entry_credited_mb",
+    "mean": 22.333968,
+    "sd": 1.2306453716322994,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "SA-LAC",
+    "checkpoint": 500,
+    "current_gain": 1.0,
+    "metric": "sensor_residual_mb",
+    "mean": 25.943416000000003,
+    "sd": 1.2198188223994568,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "SA-LAC",
+    "checkpoint": 500,
+    "current_gain": 1.0,
+    "metric": "inflight_residual_mb",
+    "mean": 0.14486455069088078,
+    "sd": 0.07644602530993376,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "SA-LAC",
+    "checkpoint": 500,
+    "current_gain": 1.0,
+    "metric": "overflow_mb",
+    "mean": 0.014924,
+    "sd": 0.028048402450050518,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "SA-LAC",
+    "checkpoint": 500,
+    "current_gain": 1.0,
+    "metric": "uncredited_cleared_mb",
+    "mean": 0.3311800000000011,
+    "sd": 0.02401793912890949,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "SA-LAC",
+    "checkpoint": 500,
+    "current_gain": 1.0,
+    "metric": "duplicate_credit_mb",
+    "mean": 0.0,
+    "sd": 0.0,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "SA-LAC",
+    "checkpoint": 500,
+    "current_gain": 1.0,
+    "metric": "energy_kj",
+    "mean": 120.69494959131968,
+    "sd": 2.6697273615869492,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "SA-LAC",
+    "checkpoint": 500,
+    "current_gain": 1.0,
+    "metric": "completed_payload_mb_per_kj",
+    "mean": 0.18289899957563666,
+    "sd": 0.009604001652204153,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "SA-LAC",
+    "checkpoint": 500,
+    "current_gain": 1.0,
+    "metric": "jain_initiations",
+    "mean": 0.9763333500438798,
+    "sd": 0.017632728705326232,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "SA-LAC",
+    "checkpoint": 500,
+    "current_gain": 1.0,
+    "metric": "nearsep_percent",
+    "mean": 0.832,
+    "sd": 0.3911777089763679,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "SA-LAC",
+    "checkpoint": 500,
+    "current_gain": 1.0,
+    "metric": "overflow_node_fraction",
+    "mean": 0.00021066666666666665,
+    "sd": 0.0003891829047290404,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "SA-LAC",
+    "checkpoint": 500,
+    "current_gain": 2.0,
+    "metric": "upload_initiations",
+    "mean": 22.05,
+    "sd": 0.8595056718835544,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "SA-LAC",
+    "checkpoint": 500,
+    "current_gain": 2.0,
+    "metric": "completed_uploads",
+    "mean": 21.84,
+    "sd": 0.9065042746727668,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "SA-LAC",
+    "checkpoint": 500,
+    "current_gain": 2.0,
+    "metric": "completed_payload_mb",
+    "mean": 21.739764,
+    "sd": 0.6153621602601179,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "SA-LAC",
+    "checkpoint": 500,
+    "current_gain": 2.0,
+    "metric": "timer_accounted_payload_mb",
+    "mean": 21.872740028299933,
+    "sd": 0.6088522683575845,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "SA-LAC",
+    "checkpoint": 500,
+    "current_gain": 2.0,
+    "metric": "entry_credited_mb",
+    "mean": 22.041616,
+    "sd": 0.5828909658589676,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "SA-LAC",
+    "checkpoint": 500,
+    "current_gain": 2.0,
+    "metric": "sensor_residual_mb",
+    "mean": 26.313592,
+    "sd": 0.5479939531783182,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "SA-LAC",
+    "checkpoint": 500,
+    "current_gain": 2.0,
+    "metric": "inflight_residual_mb",
+    "mean": 0.16887597170006607,
+    "sd": 0.153115234646136,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "SA-LAC",
+    "checkpoint": 500,
+    "current_gain": 2.0,
+    "metric": "overflow_mb",
+    "mean": 0.016996000000000004,
+    "sd": 0.02607975229943721,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "SA-LAC",
+    "checkpoint": 500,
+    "current_gain": 2.0,
+    "metric": "uncredited_cleared_mb",
+    "mean": 0.26192800000000094,
+    "sd": 0.007529656034640631,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "SA-LAC",
+    "checkpoint": 500,
+    "current_gain": 2.0,
+    "metric": "duplicate_credit_mb",
+    "mean": 0.0,
+    "sd": 0.0,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "SA-LAC",
+    "checkpoint": 500,
+    "current_gain": 2.0,
+    "metric": "energy_kj",
+    "mean": 120.24827122761161,
+    "sd": 3.4339032233078086,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "SA-LAC",
+    "checkpoint": 500,
+    "current_gain": 2.0,
+    "metric": "completed_payload_mb_per_kj",
+    "mean": 0.18157275657953634,
+    "sd": 0.007327181950550277,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "SA-LAC",
+    "checkpoint": 500,
+    "current_gain": 2.0,
+    "metric": "jain_initiations",
+    "mean": 0.9754707320330265,
+    "sd": 0.017698423691289333,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "SA-LAC",
+    "checkpoint": 500,
+    "current_gain": 2.0,
+    "metric": "nearsep_percent",
+    "mean": 0.998,
+    "sd": 0.36355192201389885,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "SA-LAC",
+    "checkpoint": 500,
+    "current_gain": 2.0,
+    "metric": "overflow_node_fraction",
+    "mean": 0.00023999999999999998,
+    "sd": 0.0003676426404963264,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  }
+]

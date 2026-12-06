@@ -1,5 +1,18 @@
 # Segment-Aligned AUV (SA-LAC)
 
+## Supplementary
+
+**6 December 2026:** [Supplementary PDF](rebuttal/supplementary.pdf) ·
+[中文译稿](rebuttal/supplementary_CN.pdf) ·
+[Results, figures, proofs and reproducibility](rebuttal/README.md)
+
+The completed additional evaluation reports finished services and payload,
+buffer accounting, current disturbances and alignment ablations. The new
+duration-correct post-upload continuation comparison is still training;
+its status is distinguished from the completed evidence.
+
+---
+
 **Service-boundary alignment for asynchronous, surface-assisted multi-AUV data collection.**
 
 Companion code and compact recorded evidence for the working manuscript

@@ -1,0 +1,73 @@
+\section{Supplementary evaluation protocol}
+\label{sec:experiments}
+The supplementary evaluation tests the practical value of boundary alignment through completed services and payload within a fixed mission horizon. Frozen-policy evaluation measures these outcomes together with queue residuals, overflow, and current robustness. Matched factorial controls distinguish task and auxiliary boundary alignment, while a separate duration-correct continuation comparison tests the choice of learning horizon. Each comparison therefore addresses a specific mechanism or operational outcome.
+
+\subsection{Frozen-checkpoint evaluation and completion accounting}
+The primary analysis reuses the five training seeds, 101, 202, 303, 404, and 505, and 20 paired scenarios per seed with a 500-step horizon. The submitted 500-episode checkpoints support the main-method comparisons; the 400-episode checkpoints support the matched factorial analysis in main Table~3. Checkpoint hashes, configuration, scenario identifiers, and per-episode records accompany the results. Each comparison uses a common training budget.
+
+Inference devices follow the archived evaluator for each submitted method, since small CPU/CUDA action differences can accumulate into different service events over a rollout. Same-device regression checks verify that the passive ledger reproduces the original evaluator. Separate device-portability runs serve as audit records. The new duration-correct baseline and its matched segment control share an evaluation device.
+
+The original simulator records an entry batch and sets an upload timer from the acoustic rate at entry. Accordingly, \emph{timer-completed services} count entry batches whose upload timer has expired within the evaluation horizon, and \emph{completed-batch payload} credits the uniquely assigned payload of those batches. A separate \emph{timer-accounted payload} measure accumulates the entry rate over elapsed uploading steps, capped by the remaining uniquely assigned payload. Both payload measures follow the simulator's service model; packet acknowledgments are outside this model.
+
+The instrumentation also records residual sensor payload, untransferred entry payload, overflow losses, and the amount cleared by the legacy environment during service without a new counted entry. This last term captures buffer clearing on uploading steps as well as at entry, making the conservation check complete and keeping uniquely assigned batch payload distinct from other removals. The ledger preserves the original policy inputs, transitions, target choices, and random draws.
+
+\begin{longtable}{@{}p{0.26\textwidth}p{0.67\textwidth}@{}}
+\toprule Metric & Definition and interpretation \\
+\midrule\endhead
+Initiations & Entry events counted under the submitted evaluator's moving/uploading state machine. \\
+Timer-completed services & Initiated transfers whose timers finish by step 500. \\
+Completed-batch payload (Mb) & Sum of uniquely assigned entry payloads for timer-completed services. \\
+Timer-accounted payload (Mb) & Completed payload plus capped entry-rate accumulation for the currently uploading batches. \\
+Residual sensor payload (Mb) & Sum of all sensor buffers at the final evaluation step, using the original 2 Mb per full buffer conversion. \\
+Pending entry payload (Mb) & Remaining portion of active entry batches at the horizon. \\
+Overflow payload (Mb) & Generated payload clipped by sensor capacity, distinguished from the fraction of overflowing sensors. \\
+Uncredited clearing (Mb) & Buffer removals not allocated to a new entry batch; shown explicitly in the conservation check. \\
+Completed Mb/kJ & Completed-batch payload divided by fleet propulsion energy; the efficiency endpoint in the supplementary comparison. \\
+Timer-accounted Mb/kJ & Timer-accounted payload divided by fleet propulsion energy; kept distinct from completed Mb/kJ and the submitted entry-credit Mb/kJ. \\
+NearSep and Jain & Original empirical separation and initiation-balance metrics. \\
+\bottomrule
+\end{longtable}
+
+\subsection{Paired analysis and prespecified comparisons}
+For each metric, we first average the 20 scenarios within each training seed. Let $d_s$ be the difference between the proposed method and its comparator for seed $s$, $s=1,\ldots,5$. We report
+\begin{equation}
+\bar d=\frac{1}{5}\sum_{s=1}^{5}d_s,\qquad
+\bar d\ \pm\ t_{0.975,4}\frac{s_d}{\sqrt{5}},
+\end{equation}
+where $s_d$ is the sample standard deviation of the five differences. The training seed is the unit of replication; its 20 scenarios estimate that trained policy's mean outcome. Mean and seed-level SD are shown alongside paired intervals. All checkpoints are fixed before these additional test outcomes are measured.
+
+The primary comparisons are SA-LAC versus Entry-LAC and Entry-SAC on completed-service count and completed-batch payload. Event-SAC tests the incremental contribution of the entire auxiliary branch beyond task alignment. The factorial comparisons isolate boundary masks within the shared architecture. Nominal conditions are primary; current-disturbance tests assess robustness. The reported 95\% intervals are individual paired intervals, without multiplicity adjustment across the comparison family; observed mean differences and intervals excluding zero are identified separately.
+
+\subsection{Lyapunov attribution}
+At 400 matched training episodes, we evaluate all four $(b_Q,b_L)$ combinations, with Event-SAC as a separate architecture control. For seed-level outcome $Y_{q,l}$, the factorial effects are
+\begin{align}
+\delta_Q&=\tfrac12\big[(Y_{1,0}-Y_{0,0})+(Y_{1,1}-Y_{0,1})\big],\\
+\delta_L&=\tfrac12\big[(Y_{0,1}-Y_{0,0})+(Y_{1,1}-Y_{1,0})\big],\\
+\delta_{QL}&=Y_{1,1}-Y_{1,0}-Y_{0,1}+Y_{0,0}.
+\end{align}
+Their paired uncertainty is computed across training seeds. Fixed auxiliary actor regularization remains in all four factorial cells, so the auxiliary-mask contrast isolates boundary treatment within that architecture. Event-SAC instead removes the auxiliary branch, providing the complementary architecture comparison.
+
+Diagnostics record the multiplier, auxiliary-value contribution, and boundary continuation magnitudes. Fixed auxiliary-value regularization remains active when the drift multiplier is zero. Attribution of any earlier drift-penalty benefit requires logged training trajectories or a controlled training comparison. The submitted Table~3 measures the distinct boundary-value corrections; paired outcome intervals assess their incremental performance contribution.
+
+\subsection{Current-disturbance robustness}
+Current-enabled tests use frozen nominally trained policies and identical paired scenario seeds. The sweep uses field gains 0, 1, and 2, with the environment's configured current cap of 0.4 m/s; observed magnitudes identify the actual perturbation. The initial geometry and buffers are sampled under the nominal initialization before enabling the existing sampled field. An uploading vehicle can be advected while its timer continues to run, so these tests assess motion robustness under the existing service abstraction. Packet-level reliability under changing acoustic contact is outside this evaluation.
+
+\clearpage
+\section{Results}
+\label{sec:results}
+\subsection{Completed frozen-policy evaluation}
+\input{sections/evaluation_results}
+
+\subsection{Relation to the submitted initiation result}
+The submitted paired initiation gains are 3.48 with 95\% CI $[0.80,6.16]$ against Entry-LAC and 4.30 with CI $[2.39,6.21]$ against Entry-SAC. The completed frozen-policy evaluation extends these same policies to finished services, uniquely assigned batch payload, and queue accounting. The count identity in Eq.~\eqref{eq:sup_count_identity} connects the two service endpoints, and the measured paired intervals quantify the completed-outcome gains directly.
+
+\clearpage
+\subsection{New matched training comparison}
+\IfFileExists{sections/training_results.tex}{\input{sections/training_results}}{\textit{Matched duration-correct continuation and segment-control training is in progress. Results will be added at the common completed-episode budget.}}
+
+\subsubsection*{Training protocol and historical checkpoints}
+The additional duration-correct baseline collects a macro-transition from the arrival action to the first post-upload motion observation. Its task target uses the elapsed discount and the corresponding reward convention derived above; its auxiliary critic remains segment aligned. A matched segment-learning control uses the same new trainer, seeds, architecture, number of nominal environment steps, and optimizer schedule. This directly compares segment learning with a mission-level continuation objective that accounts for service duration and target reassignment. Entry-LAC provides the separate old-target entry-continuation comparison.
+
+If a training rollout ends during upload, the pending baseline transition is resolved through a service tail. Tail steps and any other vehicle's actions during that tail are logged; no tail motion sample is retained and no optimizer update is performed during the tail. The segment control has no pending continuation and needs no tail. The comparison holds nominal environment budgets and optimizer schedules fixed and reports actual simulator steps and update counts: tail simulation changes subsequent random-number consumption, while replay availability can affect the number of eligible updates. It therefore compares complete decision-horizon protocols rather than identical trajectories. Evaluation always ends at the original 500-step horizon; completed services after that point receive no evaluation credit. Full optimizer, replay, and random-number states are saved so that an interrupted run can resume.
+
+For traceability, the archived 400-episode post-upload run averages 0.20 completed services and 0.122 Mb per episode. Its trainer discarded pending service macro-transitions at the rollout limit, so these historical checkpoints are excluded from evidence about a correctly implemented continuation learner. The corrected baseline and segment control will be reported after both five-seed sets finish at the common episode budget.

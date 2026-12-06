@@ -1,0 +1,490 @@
+% Supplementary clarification of the submitted manuscript, not replacement text.
+% Requires amsmath, amssymb, booktabs, longtable, array, and hyperref.
+\section{Event semantics, notation, and coefficient choices}
+\label{sec:sup_notation}
+
+The submitted paper studies motion learning between communication services.
+Its contribution is to use the same per-vehicle service-entry event to define
+the horizons of the task critic, auxiliary cost critic, and sampled drift.
+The collection mission, learned networks, and replay memories continue across
+these events. This supplement expands the definitions in Secs.~2.1--2.3,
+the proofs of Eqs.~(3), (4), and (7), and the evaluation semantics requested
+by the reviewers. Equation numbers without the prefix S refer to the
+submitted paper; supplementary equations carry the prefix S.
+
+\subsection{Clock, observations, and the service boundary}
+
+The environment advances in steps of $\Delta t=1$ s. AUV $i$ begins motion
+segment $k$ at step $\tau_{i,k}$, towards fixed target $\boldsymbol p_{i,k}$.
+Its action at $t$ produces a new position at $t+1$. The flag $g_{i,t}=1$
+marks the first such transition into the target's communication region.
+The arrival-action index is
+$b_{i,k}=\inf\{t\geq\tau_{i,k}:g_{i,t}=1\}$, and the number of motion
+transitions, including this arrival transition, is
+$n_{i,k}=b_{i,k}-\tau_{i,k}+1$. The entry observation stored in replay
+still refers to the old target. Upload then occupies $h_{i,k}$ environment
+steps; the next motion decision occurs at $b_{i,k}+1+h_{i,k}$, after target
+reassignment. Other AUVs continue their own motion or service during this
+interval. Thus $b_{i,k}$ and $h_{i,k}$ need not agree across vehicles.
+
+The per-AUV observation comprises normalized relative AUV positions, target
+error, its position estimate, boundary status, and overflow ratio. It does
+not contain every queue or service timer. The notation $s_{i,t}$ therefore
+denotes the policy's observation, not a claim that this vector is a fully
+observed Markov state. Return decompositions below hold along trajectories;
+an exact conditional value can be defined on history. The implemented
+observation-based critic approximates that conditional value.
+
+\begingroup
+\small
+\renewcommand{\arraystretch}{1.13}
+\begin{longtable}{@{}p{0.25\linewidth}p{0.70\linewidth}@{}}
+\caption{Notation in the submitted methodology. Physical quantities use the
+units indicated; reward and auxiliary cost are numerical learning scores.}
+\label{tab:sup_notation}\\
+\toprule Symbol & Definition and role \\
+\midrule
+\endfirsthead
+\toprule Symbol & Definition and role (continued) \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+$\mathcal I,\mathcal J$ & Sets of AUVs and sensor devices. $i,\ell$ index AUVs; $k$ indexes one AUV's motion segments. \\
+$t,T,\Delta t$ & Environment-step index, evaluation horizon in steps, and seconds per step. \\
+$\boldsymbol q_{i,t},\boldsymbol p_{i,k}$ & AUV horizontal position and fixed segment target, in m. \\
+$s_{i,t},s'_{i,t}$ & Current policy observation and post-action observation. At entry, $s'_{i,t}$ retains the old target reference. \\
+$a_{i,t},\pi_i,\pi_\theta$ & Normalized speed/heading action in $[-1,1]^2$, and stochastic motion policy. $\theta$ denotes its parameters. \\
+$R_{\rm dc},g_{i,t}$ & Communication-region radius (6 m) and first-entry indicator. The implementation uses a strict distance comparison; the proofs use the resulting weak inequality. \\
+$\tau_{i,k},b_{i,k},n_{i,k}$ & Segment start, arrival-action index, and inclusive motion-transition count. \\
+$h_{i,k},d^{\rm seg}_{i,t}$ & Subsequent upload-step count and segment-end flag $d^{\rm seg}_{i,t}=g_{i,t}$. \\
+$r_{i,t},c_{i,t},\gamma$ & Motion reward, nonnegative auxiliary cost, and per-environment-step discount, $\gamma=0.99$. \\
+$J^{\rm seg}_{r,i},\mathbb E$ & Expected discounted motion-segment reward and expectation over policy/environment/scheduler randomness. \\
+$d^+_{i,t},d^+_{i\ell,t}$ & Post-motion distances to the old target and another AUV, in m. The superscript $+$ specifies post-motion evaluation. \\
+$d^{\rm nn,+}_{i,t}$ & Minimum post-motion distance to another AUV, in m. The submitted fleet has two AUVs. \\
+$P_{i,t},\boldsymbol v_{i,t}$ & Propulsion power in W and physical horizontal velocity in m/s. Energy over one step is $P_{i,t}\Delta t$. \\
+$I^{\rm bdry}_{i,t},N_t^{\rm over}$ & Workspace-violation indicator and number of sensor buffers reaching capacity at that step. \\
+$\psi_{\rm sep},\mathbb I,(x)_+$ & Piecewise separation penalty, indicator, and positive part $\max(x,0)$. \\
+$\boldsymbol q_k^{\rm ent},\boldsymbol e_k^-,\boldsymbol e_{k+1}^+$ & Stationary entry position and errors relative to old and new targets. These superscripts indicate a reference reset, not physical motion. \\
+$D_k$ & Distance between consecutive targets, $\|\boldsymbol p_{k+1}-\boldsymbol p_k\|$, in m. \\
+$G_k^{\rm seg},G_k^{\rm ent}$ & Common-prefix segment return and the corresponding return with an added entry-observation bootstrap. \\
+$b_Q,b_L$ & Binary switches controlling task alignment and auxiliary alignment. They are unrelated to the arrival index $b_{i,k}$. \\
+$m_t^Q,m_t^L$ & Boundary masks $b_Qd_t^{\rm seg}$ and $b_Ld_t^{\rm seg}$. SA-LAC uses $b_Q=b_L=1$. \\
+$Q_{\omega_j},\widetilde V,y_Q$ & Twin task critics ($j=1,2$), sampled entropy-adjusted continuation, and task regression target. Here $j$ is a critic index, not a sensor index. \\
+$L_\phi,f_\phi,y_L$ & Nonnegative auxiliary critic $L_\phi=\|f_\phi\|_2^2$, its underlying network, and auxiliary regression target. \\
+$\bar\omega_j,\bar\phi$ & Parameters of slowly updated target networks. \\
+$\alpha_H,\mathcal L_\pi$ & Entropy temperature and actor loss. $\log\pi$ refers to the policy density of normalized actions. \\
+$\kappa_L,\kappa_a,d_a$ & Auxiliary-value and action regularization weights, and action dimension $d_a=2$. \\
+$\mu,\eta,\ell_\mu$ & Nonnegative drift multiplier, cost coefficient in drift, and multiplier-update step size. \\
+$\Delta_t,\Delta_t^\mu,\operatorname{sg}$ & Actor drift residual, stored-current-action residual for the multiplier, and stop-gradient operator. \\
+$\Pi_{[0,5]},\operatorname{clip}_{[0,50]}$ & Multiplier projection and numerical clipping of auxiliary regression targets. \\
+$\mathcal D_i,B$ & AUV replay memory and minibatch size; $B$ here is not a sensor's buffer occupancy. \\
+$n,\mathcal F_n,A_n,Z_n$ & Local segment index, history filtration, pre-entry survival indicator, and killed auxiliary process $Z_n=A_nL_n$. \\
+$m_1,m_2,m_c,\varepsilon,\rho$ & Positive critic-comparison/cost constants, nonnegative expected-drift slack, and contraction factor in Proposition~1. \\
+\end{longtable}
+\endgroup
+
+\subsection{Reward and auxiliary-cost coefficients in Eq.~(2)}
+
+Equation~(2) specifies a fixed reward and cost design used by the controlled
+comparisons. Its coefficients are design hyperparameters, not constants
+derived from the boundary-alignment theorem. They determine how the learner
+trades target approach, propulsion, workspace violations, overflow, and
+proximity. The alignment comparisons hold them fixed; consequently the
+reported boundary comparison does not rely on assigning SA-LAC a different
+reward. The following decomposition makes their roles explicit.
+
+The boundary identities do not depend on these particular reward weights:
+Eq.~(3) uses geometry, and Eq.~(4) cancels an identical reward prefix for
+any integrable reward sequence. Replacing the cost's distance scale by
+any $d_0>0$ gives the corresponding lower-bound coefficient $m_c=d_0^{-2}$.
+The conditional proof then applies with that coefficient, provided its
+critic-comparison and drift assumptions hold for the resulting learner.
+This separates the mechanism's mathematical definition from the chosen
+task tradeoffs, whose coefficients are held fixed in the alignment study.
+
+\begin{align}
+r_{i,t}={}&-w_d d^+_{i,t}
+-\sum_{\ell\ne i}\psi_{\rm sep}(d^+_{i\ell,t})
+-w_b I^{\rm bdry}_{i,t}+w_g g_{i,t}
+-w_P P_{i,t}-w_o N_t^{\rm over},\label{eq:sup_reward}\\
+c_{i,t}={}&(d^+_{i,t}/d_0)^2
++w_v\mathbb I\{d^+_{i,t}>d_v\}\|\boldsymbol v_{i,t}\|^2
++w_s\left[(d_s-d^{\rm nn,+}_{i,t})_+/d_s\right]^2.
+\label{eq:sup_cost}
+\end{align}
+
+\begingroup
+\small
+\renewcommand{\arraystretch}{1.14}
+\begin{longtable}{@{}p{0.20\linewidth}p{0.17\linewidth}p{0.55\linewidth}@{}}
+\caption{Complete numerical interpretation of submitted Eq.~(2).}
+\label{tab:sup_coefficients}\\
+\toprule Quantity & Value & Interpretation \\
+\midrule
+\endfirsthead
+\toprule Quantity & Value & Interpretation (continued) \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+$w_d$ & $0.5$ score/m & Linear target-distance penalty. A 1 m reduction changes this reward term by $0.5$. \\
+$w_b$ & $5$ score & Fixed penalty for a workspace violation. \\
+$w_g$ & $15$ score & First-entry reward on a retained motion transition. This is a reward coefficient, not a distance or payload. \\
+$w_P$ & $0.08$ score/W & Propulsion-power weight. At $\Delta t=1$ s, the numerical power and one-step energy have the same magnitude, but their units remain different. \\
+$w_o$ & $0.1$ score/node & Penalty per overflowing sensor buffer. It uses a count, not the number of lost bytes. \\
+$d_0$ & $100$ m & Target-distance normalization. Thus the distance term is dimensionless and dominates $(10^{-4}\,\mathrm m^{-2})(d^+_{i,t})^2$. \\
+$d_v$ & $15$ m & Distance gate for the velocity term, corresponding to the implementation's approach-subtask threshold. It is independent of the 6 m service radius. \\
+$w_v$ & $0.1\,\mathrm s^2/\mathrm m^2$ & Weight of squared physical speed when the distance gate is active; this gives a dimensionless cost. \\
+$d_s$ & $12$ m & Proximity-cost activation distance. It is distinct from the reward's 15/8 m thresholds and the reported NearSep threshold of 10 m. \\
+$w_s$ & $5$ & Dimensionless multiplier of the squared normalized proximity deficit. \\
+$d_{\rm safe}$ & $15$ m & Distance at which the reward's separation penalty starts. \\
+$d_{\rm crit}$ & $8$ m & Breakpoint between moderate and stronger separation penalties. \\
+$d_{\rm safe}-d_{\rm crit}$ & $7$ m & Normalization interval in $3(15-d)/7$; the number 7 is the difference between the two distance thresholds. \\
+$p_{\rm crit}$ & $3$ score & Separation penalty at $d=8$ m; also the offset of the closer-distance branch. \\
+$p_{\rm close}$ & $8$ score & Additional penalty between $d=8$ and $d=0$ m. This numerical 8 has a different meaning from the 8 m breakpoint. \\
+\end{longtable}
+\endgroup
+
+In dimensionally explicit notation, the separation function is
+\begin{equation}
+\psi_{\rm sep}(d)=
+\begin{cases}
+0,&d\ge d_{\rm safe},\\
+p_{\rm crit}(d_{\rm safe}-d)/(d_{\rm safe}-d_{\rm crit}),
+&d_{\rm crit}<d<d_{\rm safe},\\
+p_{\rm crit}+p_{\rm close}(d_{\rm crit}-d)/d_{\rm crit},
+&0\le d\le d_{\rm crit}.
+\end{cases}
+\label{eq:sup_separation}
+\end{equation}
+Both breakpoints are continuous: the penalty is 0 at 15 m and 3 at 8 m.
+All terms in the auxiliary cost are nonnegative. In particular, for a
+transition that remains in the same motion segment,
+$c_{i,t}\ge 10^{-4}\|\boldsymbol q_{i,t+1}-\boldsymbol p_{i,k}\|^2$
+when positions are expressed in meters. This is the specific property of
+Eq.~(2) used in Proposition~1.
+
+For completeness, the implementation uses $\eta=0.1$, $\kappa_L=0.001$,
+$\kappa_a=0.01$, $\mu_0=0.05$, $\ell_\mu=5\times10^{-5}$, and
+$0\le\mu\le5$ in the reported SA-LAC training configuration. The
+auxiliary regression target is clipped to $[0,50]$ for numerical scale
+control. Squaring the network output ensures $L_\phi\ge0$; clipping a
+regression target does not prove a bound on the network output. The actor
+regularization is enabled after its warm-up schedule, and multiplier
+updates start after 5000 learning updates. These implementation choices
+are separate from the theorem's explicit assumptions.
+
+\section{Boundary identities and their interpretation}
+\label{sec:sup_boundary}
+
+\subsection{Reference-reset inequality: full proof of Eq.~(3)}
+
+Suppress the AUV index and let
+$\boldsymbol\delta_k=\boldsymbol p_{k+1}-\boldsymbol p_k$.
+Stationary upload implies
+$\boldsymbol e_{k+1}^+=\boldsymbol e_k^--\boldsymbol\delta_k$,
+with $\|\boldsymbol e_k^-\|\le R_{\rm dc}$ and
+$\|\boldsymbol\delta_k\|=D_k$. The reverse triangle inequality gives
+\begin{equation}
+\|\boldsymbol e_{k+1}^+\|
+\ge\left|D_k-\|\boldsymbol e_k^-\|\right|
+\ge(D_k-R_{\rm dc})_+.
+\end{equation}
+Expansion and Cauchy--Schwarz yield
+\begin{align}
+\|\boldsymbol e_{k+1}^+\|^2-\|\boldsymbol e_k^-\|^2
+&=D_k^2-2\langle\boldsymbol e_k^-,\boldsymbol\delta_k\rangle\\
+&\ge D_k^2-2R_{\rm dc}D_k
+=D_k(D_k-2R_{\rm dc}).
+\end{align}
+Hence $D_k>2R_{\rm dc}$ guarantees an increase in squared reference error
+at an unchanged physical position. If $D_k\le2R_{\rm dc}$, the bound does
+not require an increase. The result isolates the effect of target
+reassignment from the vehicle's motion.
+
+\subsection{Segment return, entry bootstrap, and correct continuation}
+
+Fix a sampled motion segment of length $n_k$. Let $\widehat r_u$ denote
+the reward with the selected within-motion entropy convention. The same
+convention must be used for both quantities below. Write
+\begin{equation}
+G_k^{\rm seg}=\sum_{u=0}^{n_k-1}\gamma^u\widehat r_{\tau_k+u},
+\qquad
+G_k^{\rm ent}=G_k^{\rm seg}
++\gamma^{n_k}\widetilde V(s_k^{\rm ent}).
+\end{equation}
+Subtracting the common prefix proves Eq.~(4) exactly. The difference is a
+signed continuation term: it can be positive, negative, or zero. Its
+absolute value quantifies the change in the learning target relative to
+the defined segment objective.
+
+For a mission objective, denote the actual next motion observation by
+$s_k^{\rm res}$, after $h_k$ upload steps and target reassignment. Let
+$r_{k,u}^{\rm up}$ be the mission reward on upload step $u=0,\ldots,h_k-1$.
+Forced stationary actions have no motion-policy entropy contribution.
+The corresponding mission return is
+\begin{equation}
+G_k^{\rm mission}=G_k^{\rm seg}
++\sum_{u=0}^{h_k-1}\gamma^{n_k+u}r_{k,u}^{\rm up}
++\gamma^{n_k+h_k}\widetilde V^{\rm mission}(s_k^{\rm res}).
+\label{eq:sup_smdp}
+\end{equation}
+Here the mission value is defined for the mission objective; it need not
+equal a segment critic. At the arrival action itself, the duration-aware
+task target has the form
+\begin{equation}
+y_Q^{\rm post}=r_{b_k}
++\sum_{u=0}^{h_k-1}\gamma^{1+u}r_{k,u}^{\rm up}
++\gamma^{1+h_k}\widetilde V^{\rm mission}(s_k^{\rm res}).
+\label{eq:sup_posttarget}
+\end{equation}
+This expression includes the arrival transition, all elapsed service
+steps, and the post-reassignment reference. At non-entry motion steps it
+reduces to the ordinary one-step task target. If the chosen mission
+objective assigns zero reward during upload, the sum vanishes, but the
+elapsed-time discount and post-upload state remain necessary. An exact
+history-based value can replace $\widetilde V^{\rm mission}(s_k^{\rm res})$
+in the partially observed setting.
+
+Equation~\eqref{eq:sup_smdp} follows by partitioning the discounted reward
+sequence into motion, service, and subsequent mission blocks. It also
+shows why a direct one-step bootstrap from the old-target entry observation
+is generally neither the segment target nor a correct mission target.
+Equality can occur in special cases, such as an exactly vanishing
+continuation. A correctly constructed semi-Markov learner supplies a
+valid mission-level comparator, whose performance relative to segment
+learning is a separate experimental question.
+
+\subsection{Relation to terminal handling and semi-Markov learning}
+
+For the explicitly defined motion-segment objective, entry is an ordinary
+terminal boundary and its continuation is zero. The implementation uses
+standard Bellman masking once this boundary is identified. The substantive
+modeling choice is to distinguish this local boundary from the ongoing
+mission and apply it consistently to all three learning operations.
+The two masks make that choice testable: $b_Q$ controls the task target,
+while $b_L$ controls both the auxiliary target and eligible drift samples.
+The latter pair is changed together to preserve a common auxiliary horizon.
+
+A semi-Markov formulation instead aggregates the intervening upload rewards
+and elapsed duration and bootstraps after target reassignment, as in
+Eq.~\eqref{eq:sup_posttarget}. It provides a valid mission-level control.
+An artificial rollout cutoff is different from either service entry or a
+true mission terminal: a continuing segment keeps its bootstrap at a
+cutoff. If an upload spans a cutoff, a mission-level implementation must
+retain its pending transition across the cutoff or account for the
+censoring explicitly. Declaring that unfinished upload a completed service
+would change the modeled process.
+
+\section{Auxiliary learning and the conditional pre-entry bound}
+\label{sec:sup_lyapunov}
+
+\subsection{Auxiliary regularization and segment consistency}
+
+The post-warm-up actor objective in submitted Eq.~(6) contains two different
+auxiliary contributions:
+\begin{equation}
+\kappa_L\mathbb E[L_\phi(s,a)]
+\quad\text{and}\quad
+\mu\,\mathbb E\big[[\Delta_t]_+\mid m_t^L=0\big].
+\label{eq:sup_twoaux}
+\end{equation}
+If $\mu=0$, the second term vanishes, while the first remains with
+$\kappa_L=0.001$. Holding critic parameters fixed during the actor step,
+its reparameterized contribution is
+\begin{equation}
+\kappa_L\mathbb E\left[
+\nabla_a L_\phi(s,a)\,\nabla_\theta a_\theta(s,\zeta)
+\right],
+\end{equation}
+where $\zeta$ is policy sampling noise. This contribution can be nonzero.
+Auxiliary alignment also changes the regression target at entry from
+$\operatorname{clip}_{[0,50]}(c+\gamma L_{\bar\phi}(s',a'))$ to
+$\operatorname{clip}_{[0,50]}(c)$. The auxiliary critic and its direct actor
+regularization therefore remain active when the drift multiplier is zero.
+
+Two empirical questions should be kept separate. Comparing both masks
+with the task mask alone measures the effect of auxiliary boundary
+treatment while retaining the auxiliary architecture. Comparing SA-LAC
+with Event-SAC removes the auxiliary branch. The submitted factorized
+results identify task alignment as the stronger observed channel and
+auxiliary-target consistency as a distinct mechanism. The paired outcomes
+and uncertainty for both comparisons are reported in Sec.~\ref{sec:results}.
+
+\subsection{Precise assumptions for Proposition~1}
+
+Fix a policy, auxiliary critic, and segment. Put its start at local index
+zero, and let $N=b_k-\tau_k+1$ be its random number of motion transitions,
+possibly infinite. Define $A_n=\mathbb I\{n<N\}$, so $A_0=1$ and
+$A_n$ is zero after the arrival transition. Let $\mathcal F_n$ contain
+the trajectory history through the state and action at local index $n$.
+The event of no previous entry is measurable with respect to this history.
+The transition cost $c_n$ may depend on the resulting next state, and is
+therefore not required to be $\mathcal F_n$-measurable.
+
+Before entry let $\boldsymbol e_n=\boldsymbol q_{\tau_k+n}-\boldsymbol p_k$
+and $L_n=L_\phi(s_{\tau_k+n},a_{\tau_k+n})$. Set $Z_n=A_nL_n$;
+the process is assigned zero after entry. Assume all expectations below
+exist and, almost surely,
+\begin{align}
+m_1\|\boldsymbol e_n\|^2\le L_n\le m_2\|\boldsymbol e_n\|^2
+&\quad\text{on }\{A_n=1\},\label{eq:sup_comparison}\\
+c_n\ge m_c\|\boldsymbol e_{n+1}\|^2
+&\quad\text{on }\{A_{n+1}=1\},\label{eq:sup_costcomparison}\\
+\mathbb E[Z_{n+1}+\eta A_{n+1}c_n\mid\mathcal F_n]
+&\le Z_n+\varepsilon A_n.\label{eq:sup_driftassumption}
+\end{align}
+Here $m_1,m_2,m_c,\eta>0$ and $\varepsilon\ge0$ are fixed finite
+constants. The error on the right of Eq.~\eqref{eq:sup_costcomparison}
+uses the same target as the segment; the survival indicator excludes any
+new-target reference. The submitted cost supplies $m_c=10^{-4}$ in
+meter-based coordinates. The two-sided critic comparison and expected
+drift inequality are additional assumptions, not consequences of that
+cost definition or of the sampled training penalty.
+
+\subsection{Full proof of submitted Eq.~(7)}
+
+Combining the upper comparison at $n+1$ with the cost lower bound gives
+\begin{equation}
+A_{n+1}c_n\ge\frac{m_c}{m_2}Z_{n+1}.
+\end{equation}
+Insert this pathwise inequality into Eq.~\eqref{eq:sup_driftassumption},
+and set $\rho=(1+\eta m_c/m_2)^{-1}\in(0,1)$. It follows that
+\begin{equation}
+\mathbb E[Z_{n+1}\mid\mathcal F_n]
+\le\rho Z_n+\rho\varepsilon A_n.
+\end{equation}
+The tower property, iteration, and $0\le A_j\le1$ yield
+\begin{align}
+\mathbb E[Z_n\mid\mathcal F_0]
+&\le\rho^nZ_0+
+\rho\varepsilon\sum_{j=0}^{n-1}\rho^{n-1-j}
+\mathbb E[A_j\mid\mathcal F_0]\\
+&\le\rho^nZ_0+
+\frac{\rho\varepsilon(1-\rho^n)}{1-\rho}.
+\end{align}
+Finally $m_1A_n\|\boldsymbol e_n\|^2\le Z_n$ and
+$Z_0=L_0\le m_2\|\boldsymbol e_0\|^2$ imply
+\begin{equation}
+\mathbb E[A_n\|\boldsymbol e_n\|^2\mid\mathcal F_0]
+\le\frac{m_2\rho^n}{m_1}\|\boldsymbol e_0\|^2
++\frac{\rho\varepsilon(1-\rho^n)}{m_1(1-\rho)}.
+\label{eq:sup_bound}
+\end{equation}
+This proves the submitted result. If $\varepsilon=0$, its right-hand side
+decays geometrically. At $n=0$ it reduces to the assumed comparison.
+For positive slack, the residual term converges to
+$\rho\varepsilon/[m_1(1-\rho)]$.
+
+The left-hand side is a survival-weighted expectation. When the survival
+probability is positive, it equals
+\begin{equation}
+\mathbb P(A_n=1\mid\mathcal F_0)
+\mathbb E[\|\boldsymbol e_n\|^2\mid A_n=1,\mathcal F_0].
+\end{equation}
+Equation~\eqref{eq:sup_bound} therefore controls pre-entry target error
+weighted by the probability of remaining in the segment. Its scope is
+the fixed-target segment: it provides no collision or safety guarantee
+across the mission. Collision and NearSep outcomes are measured
+empirically. Verifying Eq.~\eqref{eq:sup_driftassumption} requires the
+stated conditional expectation; a zero learned multiplier or a finite
+fraction of sampled negative residuals alone does not verify it.
+
+\section{Service completion and payload accounting}
+\label{sec:sup_completion}
+
+\subsection{An exact relation between initiated and completed services}
+
+Let $I_i(T)$ count first service entries, $C_i(T)$ count timers that have
+completed by horizon $T$, and $U_i(T)\in\{0,1\}$ indicate an active,
+unfinished upload. Assume the episode begins with no active uploads, an
+AUV has at most one active upload, and services are not cancelled. Each
+entry increments $I_i$ and $U_i$; each completion increments $C_i$ and
+decrements $U_i$. Induction over these events proves
+\begin{equation}
+C(T)=I(T)-U(T),\qquad 0\le U(T)\le |\mathcal I|,
+\label{eq:sup_count_identity}
+\end{equation}
+where capital counts are summed over AUVs. Thus, for two methods evaluated
+with the same fleet size,
+\begin{equation}
+\Delta C(T)=\Delta I(T)-\Delta U(T),\qquad
+\Delta I(T)-|\mathcal I|\le\Delta C(T)
+\le\Delta I(T)+|\mathcal I|.
+\label{eq:sup_count_difference}
+\end{equation}
+The same inequalities hold after averaging over matched rollouts. For the
+submitted two-AUV setting, unfinished services can change the paired
+count difference by at most two per episode. For example, the reported
+mean initiation differences 3.48 and 4.30 imply mean completed-count
+differences at least 1.48 and 2.30 on those same trajectories, under the
+stated counting assumptions. Rounded input values give correspondingly
+rounded bounds. These algebraic bounds connect the reported initiation
+gains to completed counts. Uncertainty in measured completions is assessed
+through paired confidence intervals.
+
+\subsection{Complementary completion and payload measures}
+
+At entry the archived simulator records a payload credit
+$D_e^{\rm cred}=2B_e/B_{\max}$ Mb and starts a timer
+\begin{equation}
+h_e=\max\left(1,
+\left\lceil\frac{D_e^{\rm cred}}{\max(R_e,10^{-6})\Delta t}\right\rceil\right).
+\end{equation}
+Here $B_e$ is the entry buffer reading, $B_{\max}=5000$ simulator units,
+and $R_e$ is the acoustic rate in Mb/s with $\Delta t=1$ s. This
+credit is not itself a delivery acknowledgment. Let $D_e$ instead denote
+the uniquely assigned payload actually removed from the corresponding
+sensor buffer at this entry. For $m_e(T)$ subsequent upload steps elapsed
+by $T$, a passive timer-based delivery ledger assigns
+\begin{align}
+D^{\rm timer}(T)&=\sum_e\min\{D_e,m_e(T)R_e^{\rm timer}\Delta t\},\\
+D^{\rm complete}(T)&=\sum_eD_e\mathbb I\{m_e(T)\ge h_e\},
+\end{align}
+where $R_e^{\rm timer}=\max(R_e,10^{-6})$ follows the timer's rate floor.
+The first counts the modeled progress of both finished and unfinished
+batches; the second counts payload from fully finished batches. Both are
+derived from the simulator's timer/rate model, not packet-level reception
+or acknowledgment measurements. Reporting both makes this distinction
+visible. Different batch sizes mean that a larger $C(T)$ alone does not
+prove a larger $D^{\rm complete}(T)$ or $D^{\rm timer}(T)$.
+
+\subsection{A conservation check for the archived environment}
+
+The archived environment clears a target sensor's buffer on each step
+that an AUV is within range, including stationary upload steps. The
+evaluation counts a new service only on first entry. A passive ledger
+must therefore retain an explicit counter for bytes cleared without a
+new service initiation. If two AUVs reference the same sensor in one
+step, entry credits must also be distinguished from unique removed
+payload; the same bytes cannot be assigned to two physical batches.
+
+Let $B_0$ be initial sensor payload, $A(T)$ newly generated payload,
+$O(T)$ overflow loss, $B^{\rm sensor}(T)$ residual sensor payload,
+$W(T)$ payload cleared without entry-batch ownership, and
+$B^{\rm inflight}(T)$ the untransmitted part of uniquely owned batches.
+With all quantities converted using $2/5000$ Mb per simulator unit, the
+ledger must satisfy
+\begin{equation}
+B_0+A(T)=O(T)+B^{\rm sensor}(T)+W(T)
++D^{\rm timer}(T)+B^{\rm inflight}(T).
+\label{eq:sup_ledger}
+\end{equation}
+To prove this identity, add arrivals to the sensor buffers, remove overflow
+to $O$, assign uniquely removed entry payload to the in-flight ledger,
+assign all other clearing to $W$, and move each timer-accounted increment
+from in-flight payload to $D^{\rm timer}$. Each operation preserves the
+sum, so induction proves Eq.~\eqref{eq:sup_ledger}. Duplicate accounting
+credits, when present, are recorded separately and do not enter this
+physical ledger. The instrumentation can preserve archived trajectories
+while exposing these quantities. A corrected buffer-service model would
+be a separately labeled environment study.
+
+The resulting evaluation combines
+completed uploads, completed-batch payload, timer-accounted payload,
+residual sensor and in-flight buffers, overflow, and the clearing/credit
+audit alongside initiation counts. Paired seed-level differences answer
+whether the original task gain persists for completed outcomes. The
+count identity explains finite-horizon censoring, while the payload
+ledger quantifies the corresponding modeled data transfer.

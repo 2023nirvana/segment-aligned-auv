@@ -1,0 +1,36 @@
+{
+  "submitted_mean_gate": [
+    {
+      "method": "SA-LAC",
+      "submitted_rounded_mean": 23.0,
+      "measured_mean": 22.99,
+      "absolute_difference": 0.010000000000001563,
+      "within_rounding": true
+    },
+    {
+      "method": "Entry-LAC",
+      "submitted_rounded_mean": 19.5,
+      "measured_mean": 19.509999999999998,
+      "absolute_difference": 0.00999999999999801,
+      "within_rounding": true
+    },
+    {
+      "method": "Entry-SAC",
+      "submitted_rounded_mean": 18.7,
+      "measured_mean": 18.69,
+      "absolute_difference": 0.00999999999999801,
+      "within_rounding": true
+    },
+    {
+      "method": "Event-SAC",
+      "submitted_rounded_mean": 20.8,
+      "measured_mean": 20.84,
+      "absolute_difference": 0.03999999999999915,
+      "within_rounding": true
+    }
+  ],
+  "all_main_cells_complete": true,
+  "submitted_mean_gate_passed": true,
+  "max_conservation_error_mb": 1.1368683772161603e-13,
+  "episodes_checked": 1800
+}

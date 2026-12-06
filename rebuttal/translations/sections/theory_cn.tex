@@ -1,0 +1,441 @@
+% 对已投稿稿件的补充说明，不替代原文。
+% 需要 amsmath、amssymb、booktabs、longtable、array 和 hyperref。
+\section{事件语义、符号与系数选择}
+\label{sec:sup_notation}
+
+已投稿论文研究通信服务之间的运动学习。
+其贡献在于使用同一车辆的服务进入事件，统一定义任务评论器、辅助代价评论器
+和采样漂移的时域。数据采集任务、已学习的网络和回放记忆均跨越这些事件持续运行。
+本补充材料展开说明原文第 2.1--2.3 节中的定义、式 (3)、(4) 和 (7) 的证明，
+以及审稿人关注的评估语义。不带前缀 S 的公式编号指已投稿论文中的公式；
+补充公式编号带有前缀 S。
+
+\subsection{时钟、观测与服务边界}
+
+环境以 $\Delta t=1$ s 的步长推进。AUV $i$ 的运动段 $k$ 从第 $\tau_{i,k}$ 步开始，
+朝向固定目标 $\boldsymbol p_{i,k}$。
+其在 $t$ 时刻采取的动作产生 $t+1$ 时刻的新位置。标志 $g_{i,t}=1$
+表示首次进入目标通信区域的状态转移。
+到达动作的索引为
+$b_{i,k}=\inf\{t\geq\tau_{i,k}:g_{i,t}=1\}$，包含该到达转移在内的
+运动转移次数为
+$n_{i,k}=b_{i,k}-\tau_{i,k}+1$。存入回放记忆的进入观测
+仍以旧目标为参照。随后上传占用 $h_{i,k}$ 个环境步；
+目标重新分配后，下一次运动决策发生在 $b_{i,k}+1+h_{i,k}$。
+在此期间，其他 AUV 继续各自的运动或服务。
+因此，不同车辆的 $b_{i,k}$ 和 $h_{i,k}$ 无须一致。
+
+每个 AUV 的观测包括归一化的 AUV 相对位置、目标误差、自身位置估计、
+边界状态和溢出比例。该观测不包含所有队列或服务计时器。
+因此，符号 $s_{i,t}$ 表示策略的观测，而不意味着该向量是完全可观测的
+马尔可夫状态。下文的回报分解沿轨迹成立；精确的条件价值可以在历史上定义。
+实现中的观测评论器近似这一条件价值。
+
+\begingroup
+\small
+\renewcommand{\arraystretch}{1.13}
+\begin{longtable}{@{}p{0.25\linewidth}p{0.70\linewidth}@{}}
+\caption{已投稿方法部分的符号。物理量采用表中所示单位；奖励和辅助代价为数值学习评分。}
+\label{tab:sup_notation}\\
+\toprule 符号 & 定义与作用 \\
+\midrule
+\endfirsthead
+\toprule 符号 & 定义与作用（续） \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+$\mathcal I,\mathcal J$ & AUV 与传感设备的集合。$i,\ell$ 为 AUV 索引；$k$ 为单个 AUV 的运动段索引。 \\
+$t,T,\Delta t$ & 环境步索引、以步数计的评估时域，以及每步的秒数。 \\
+$\boldsymbol q_{i,t},\boldsymbol p_{i,k}$ & AUV 水平位置与固定运动段目标，单位为 m。 \\
+$s_{i,t},s'_{i,t}$ & 当前策略观测与动作后观测。在进入时，$s'_{i,t}$ 保留旧目标参照。 \\
+$a_{i,t},\pi_i,\pi_\theta$ & 位于 $[-1,1]^2$ 中的归一化速度/航向动作，以及随机运动策略。$\theta$ 表示其参数。 \\
+$R_{\rm dc},g_{i,t}$ & 通信区域半径（6 m）与首次进入指示变量。实现中采用严格的距离比较；证明使用由此得到的非严格不等式。 \\
+$\tau_{i,k},b_{i,k},n_{i,k}$ & 运动段起点、到达动作索引，以及包含到达转移的运动转移次数。 \\
+$h_{i,k},d^{\rm seg}_{i,t}$ & 后续上传步数与运动段结束标志 $d^{\rm seg}_{i,t}=g_{i,t}$。 \\
+$r_{i,t},c_{i,t},\gamma$ & 运动奖励、非负辅助代价，以及每个环境步的折扣因子，$\gamma=0.99$。 \\
+$J^{\rm seg}_{r,i},\mathbb E$ & 运动段的期望折扣奖励，以及对策略、环境与调度器随机性求取的期望。 \\
+$d^+_{i,t},d^+_{i\ell,t}$ & 运动后到旧目标和另一 AUV 的距离，单位为 m。上标 $+$ 表示在运动后求值。 \\
+$d^{\rm nn,+}_{i,t}$ & 运动后到其他 AUV 的最小距离，单位为 m。已投稿配置包含两个 AUV。 \\
+$P_{i,t},\boldsymbol v_{i,t}$ & 推进功率（W）与物理水平速度（m/s）。单步能耗为 $P_{i,t}\Delta t$。 \\
+$I^{\rm bdry}_{i,t},N_t^{\rm over}$ & 工作空间越界指示变量，以及该步达到容量上限的传感器缓冲区数量。 \\
+$\psi_{\rm sep},\mathbb I,(x)_+$ & 分段间距惩罚、指示函数，以及正部 $\max(x,0)$。 \\
+$\boldsymbol q_k^{\rm ent},\boldsymbol e_k^-,\boldsymbol e_{k+1}^+$ & 静止的进入位置，以及相对于旧目标和新目标的误差。这些上标表示参照重置，而非物理运动。 \\
+$D_k$ & 相邻目标之间的距离，$\|\boldsymbol p_{k+1}-\boldsymbol p_k\|$，单位为 m。 \\
+$G_k^{\rm seg},G_k^{\rm ent}$ & 具有共同前缀的运动段回报，以及加入进入观测自举项后的对应回报。 \\
+$b_Q,b_L$ & 控制任务对齐和辅助对齐的二值开关，与到达索引 $b_{i,k}$ 无关。 \\
+$m_t^Q,m_t^L$ & 边界掩码 $b_Qd_t^{\rm seg}$ 和 $b_Ld_t^{\rm seg}$。SA-LAC 使用 $b_Q=b_L=1$。 \\
+$Q_{\omega_j},\widetilde V,y_Q$ & 双任务评论器（$j=1,2$）、采样的熵调整延续值，以及任务回归目标。此处 $j$ 为评论器索引，而非传感器索引。 \\
+$L_\phi,f_\phi,y_L$ & 非负辅助评论器 $L_\phi=\|f_\phi\|_2^2$、其底层网络，以及辅助回归目标。 \\
+$\bar\omega_j,\bar\phi$ & 缓慢更新的目标网络参数。 \\
+$\alpha_H,\mathcal L_\pi$ & 熵温度与演员损失。$\log\pi$ 指归一化动作的策略概率密度。 \\
+$\kappa_L,\kappa_a,d_a$ & 辅助价值正则化权重、动作正则化权重，以及动作维度 $d_a=2$。 \\
+$\mu,\eta,\ell_\mu$ & 非负漂移乘子、漂移中的代价系数，以及乘子更新步长。 \\
+$\Delta_t,\Delta_t^\mu,\operatorname{sg}$ & 演员漂移残差、用于乘子更新且采用已存储当前动作的残差，以及停止梯度算子。 \\
+$\Pi_{[0,5]},\operatorname{clip}_{[0,50]}$ & 乘子投影与辅助回归目标的数值裁剪。 \\
+$\mathcal D_i,B$ & AUV 回放记忆与小批量大小；此处 $B$ 不表示传感器的缓冲区占用量。 \\
+$n,\mathcal F_n,A_n,Z_n$ & 运动段局部索引、历史滤过、进入前存活指示变量，以及终止后置零的辅助过程 $Z_n=A_nL_n$。 \\
+$m_1,m_2,m_c,\varepsilon,\rho$ & 命题 1 中的正评论器比较/代价常数、非负期望漂移松弛量，以及收缩因子。 \\
+\end{longtable}
+\endgroup
+
+\subsection{式 (2) 中的奖励与辅助代价系数}
+
+式 (2) 给出了受控比较采用的固定奖励与代价设计。
+其系数是设计超参数，而非从边界对齐定理推导出的常数。
+这些系数决定学习器如何权衡接近目标、推进、工作空间越界、溢出和近距离接近。
+对齐比较将这些系数保持不变，因此所报告的边界比较并不依赖于为 SA-LAC
+设置不同的奖励。以下分解明确给出各系数的作用。
+
+边界恒等式不依赖于这些特定的奖励权重：式 (3) 使用几何关系，
+式 (4) 则对任意可积奖励序列消去相同的奖励前缀。
+将代价中的距离尺度替换为任意 $d_0>0$，可得到对应的下界系数 $m_c=d_0^{-2}$。
+只要所得学习器满足评论器比较和漂移假设，条件性证明就适用于该系数。
+这将机制的数学定义与选定的任务权衡区分开来，而对齐研究中的任务权衡系数保持固定。
+
+\begin{align}
+r_{i,t}={}&-w_d d^+_{i,t}
+-\sum_{\ell\ne i}\psi_{\rm sep}(d^+_{i\ell,t})
+-w_b I^{\rm bdry}_{i,t}+w_g g_{i,t}
+-w_P P_{i,t}-w_o N_t^{\rm over},\label{eq:sup_reward}\\
+c_{i,t}={}&(d^+_{i,t}/d_0)^2
++w_v\mathbb I\{d^+_{i,t}>d_v\}\|\boldsymbol v_{i,t}\|^2
++w_s\left[(d_s-d^{\rm nn,+}_{i,t})_+/d_s\right]^2.
+\label{eq:sup_cost}
+\end{align}
+
+\begingroup
+\small
+\renewcommand{\arraystretch}{1.14}
+\begin{longtable}{@{}p{0.20\linewidth}p{0.17\linewidth}p{0.55\linewidth}@{}}
+\caption{已投稿式 (2) 中全部数值的解释。}
+\label{tab:sup_coefficients}\\
+\toprule 量 & 数值 & 解释 \\
+\midrule
+\endfirsthead
+\toprule 量 & 数值 & 解释（续） \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+$w_d$ & $0.5$ 分/m & 线性目标距离惩罚。距离减小 1 m 时，此奖励项变化 $0.5$。 \\
+$w_b$ & $5$ 分 & 工作空间越界的固定惩罚。 \\
+$w_g$ & $15$ 分 & 保留的运动转移上的首次进入奖励。这是奖励系数，而非距离或载荷。 \\
+$w_P$ & $0.08$ 分/W & 推进功率权重。在 $\Delta t=1$ s 时，功率与单步能耗的数值大小相同，但单位不同。 \\
+$w_o$ & $0.1$ 分/节点 & 每个溢出传感器缓冲区对应的惩罚。该项使用缓冲区数量，而非丢失字节数。 \\
+$d_0$ & $100$ m & 目标距离归一化尺度。因此距离项无量纲，且不小于 $(10^{-4}\,\mathrm m^{-2})(d^+_{i,t})^2$。 \\
+$d_v$ & $15$ m & 速度项的距离门限，对应实现中的接近子任务阈值。它独立于 6 m 的服务半径。 \\
+$w_v$ & $0.1\,\mathrm s^2/\mathrm m^2$ & 距离门控激活时物理速度平方项的权重，使代价无量纲。 \\
+$d_s$ & $12$ m & 近距离代价的激活距离。它不同于奖励中的 15/8 m 阈值和报告的 10 m NearSep 阈值。 \\
+$w_s$ & $5$ & 归一化间距不足量平方项的无量纲乘子。 \\
+$d_{\rm safe}$ & $15$ m & 奖励中间距惩罚开始生效的距离。 \\
+$d_{\rm crit}$ & $8$ m & 中等间距惩罚与较强间距惩罚之间的分界点。 \\
+$d_{\rm safe}-d_{\rm crit}$ & $7$ m & $3(15-d)/7$ 中的归一化区间；数值 7 为两个距离阈值之差。 \\
+$p_{\rm crit}$ & $3$ 分 & $d=8$ m 时的间距惩罚，同时也是更近距离分支的偏移量。 \\
+$p_{\rm close}$ & $8$ 分 & 从 $d=8$ 到 $d=0$ m 的附加惩罚。此数值 8 与 8 m 分界点的含义不同。 \\
+\end{longtable}
+\endgroup
+
+采用量纲明确的记法，间距函数为
+\begin{equation}
+\psi_{\rm sep}(d)=
+\begin{cases}
+0,&d\ge d_{\rm safe},\\
+p_{\rm crit}(d_{\rm safe}-d)/(d_{\rm safe}-d_{\rm crit}),
+&d_{\rm crit}<d<d_{\rm safe},\\
+p_{\rm crit}+p_{\rm close}(d_{\rm crit}-d)/d_{\rm crit},
+&0\le d\le d_{\rm crit}.
+\end{cases}
+\label{eq:sup_separation}
+\end{equation}
+两个分界点处均连续：15 m 处的惩罚为 0，8 m 处的惩罚为 3。
+辅助代价中的所有项均非负。特别地，对于仍处于同一运动段内的转移，
+当位置以米表示时，有
+$c_{i,t}\ge 10^{-4}\|\boldsymbol q_{i,t+1}-\boldsymbol p_{i,k}\|^2$。
+这是命题 1 使用的式 (2) 的具体性质。
+
+为完整起见，所报告的 SA-LAC 训练配置采用 $\eta=0.1$、$\kappa_L=0.001$、
+$\kappa_a=0.01$、$\mu_0=0.05$、$\ell_\mu=5\times10^{-5}$，
+以及 $0\le\mu\le5$。辅助回归目标被裁剪至 $[0,50]$，以控制数值尺度。
+对网络输出取平方确保 $L_\phi\ge0$；回归目标的裁剪并不能证明网络输出有界。
+演员正则化在其预热调度后启用，乘子更新在 5000 次学习更新后开始。
+这些实现选择与定理的明确假设相互区分。
+
+\section{边界恒等式及其解释}
+\label{sec:sup_boundary}
+
+\subsection{参照重置不等式：式 (3) 的完整证明}
+
+省略 AUV 索引，并令
+$\boldsymbol\delta_k=\boldsymbol p_{k+1}-\boldsymbol p_k$。
+静止上传意味着
+$\boldsymbol e_{k+1}^+=\boldsymbol e_k^--\boldsymbol\delta_k$，
+其中 $\|\boldsymbol e_k^-\|\le R_{\rm dc}$ 且
+$\|\boldsymbol\delta_k\|=D_k$。由反三角不等式可得
+\begin{equation}
+\|\boldsymbol e_{k+1}^+\|
+\ge\left|D_k-\|\boldsymbol e_k^-\|\right|
+\ge(D_k-R_{\rm dc})_+.
+\end{equation}
+展开并使用柯西--施瓦茨不等式可得
+\begin{align}
+\|\boldsymbol e_{k+1}^+\|^2-\|\boldsymbol e_k^-\|^2
+&=D_k^2-2\langle\boldsymbol e_k^-,\boldsymbol\delta_k\rangle\\
+&\ge D_k^2-2R_{\rm dc}D_k
+=D_k(D_k-2R_{\rm dc}).
+\end{align}
+因此，$D_k>2R_{\rm dc}$ 保证在物理位置不变时，参照误差的平方增大。
+若 $D_k\le2R_{\rm dc}$，该界不要求误差增大。
+这一结果将目标重新分配的作用与车辆运动区分开来。
+
+\subsection{运动段回报、进入自举与正确的延续}
+
+固定一个长度为 $n_k$ 的采样运动段。令 $\widehat r_u$ 表示采用选定
+运动内熵约定的奖励。以下两个量必须使用相同约定。记
+\begin{equation}
+G_k^{\rm seg}=\sum_{u=0}^{n_k-1}\gamma^u\widehat r_{\tau_k+u},
+\qquad
+G_k^{\rm ent}=G_k^{\rm seg}
++\gamma^{n_k}\widetilde V(s_k^{\rm ent}).
+\end{equation}
+消去共同前缀即严格证明式 (4)。差值是一个带符号的延续项：
+它可以为正、为负或为零。其绝对值量化了相对于所定义运动段目标的学习目标变化。
+
+对于任务整体目标，以 $s_k^{\rm res}$ 表示经过 $h_k$ 个上传步和目标重新分配后，
+实际的下一次运动观测。令 $r_{k,u}^{\rm up}$ 为上传步 $u=0,\ldots,h_k-1$
+上的任务奖励。强制静止动作不产生运动策略熵贡献。
+相应的任务回报为
+\begin{equation}
+G_k^{\rm mission}=G_k^{\rm seg}
++\sum_{u=0}^{h_k-1}\gamma^{n_k+u}r_{k,u}^{\rm up}
++\gamma^{n_k+h_k}\widetilde V^{\rm mission}(s_k^{\rm res}).
+\label{eq:sup_smdp}
+\end{equation}
+此处任务价值按任务整体目标定义，无须与运动段评论器相等。
+在到达动作本身，计及时长的任务目标具有以下形式：
+\begin{equation}
+y_Q^{\rm post}=r_{b_k}
++\sum_{u=0}^{h_k-1}\gamma^{1+u}r_{k,u}^{\rm up}
++\gamma^{1+h_k}\widetilde V^{\rm mission}(s_k^{\rm res}).
+\label{eq:sup_posttarget}
+\end{equation}
+该表达式包含到达转移、全部经历的服务步，以及重新分配后的目标参照。
+在非进入的运动步上，它退化为普通的单步任务目标。
+若选定的任务整体目标在上传期间赋予零奖励，则求和项消失，
+但仍需保留经过时长的折扣和上传后的状态。在部分可观测情形下，
+可用基于历史的精确价值替换 $\widetilde V^{\rm mission}(s_k^{\rm res})$。
+
+式~\eqref{eq:sup_smdp} 由将折扣奖励序列划分为运动、服务和后续任务三部分得到。
+它也说明，直接从旧目标的进入观测进行单步自举，通常既不对应运动段目标，
+也不对应正确的任务整体目标。在延续值恰好为零等特殊情形下，两者可以相等。
+正确构造的半马尔可夫学习器提供了有效的任务层面对照，
+其相对于运动段学习的性能属于独立的实验问题。
+
+\subsection{与终止处理及半马尔可夫学习的关系}
+
+对于明确定义的运动段目标，进入事件是普通的终止边界，延续值为零。
+识别出这一边界后，实现采用标准贝尔曼掩码。
+实质性的建模选择是将此局部边界与持续运行的任务区分开来，
+并将其一致地应用于三种学习操作。
+两个掩码使该选择可被检验：$b_Q$ 控制任务目标，
+$b_L$ 同时控制辅助目标与符合条件的漂移样本。
+后两者一并改变，以保持共同的辅助时域。
+
+半马尔可夫表述则汇总期间的上传奖励与经过时长，并在目标重新分配后自举，
+如式~\eqref{eq:sup_posttarget} 所示。它提供有效的任务层面对照。
+人为设置的轨迹截断不同于服务进入或真正的任务终止：
+仍在进行的运动段在截断处保留自举。
+若上传跨越截断点，任务层面的实现必须跨截断点保留尚未完成的转移，
+或明确处理这一删失。将未完成的上传计为已完成服务，会改变所建模的过程。
+
+\section{辅助学习与条件性的进入前界}
+\label{sec:sup_lyapunov}
+
+\subsection{辅助正则化与运动段一致性}
+
+已投稿式 (6) 中预热后的演员目标包含两个不同的辅助贡献：
+\begin{equation}
+\kappa_L\mathbb E[L_\phi(s,a)]
+\quad\text{and}\quad
+\mu\,\mathbb E\big[[\Delta_t]_+\mid m_t^L=0\big].
+\label{eq:sup_twoaux}
+\end{equation}
+若 $\mu=0$，第二项消失，而第一项以 $\kappa_L=0.001$ 的权重保留。
+在演员更新期间固定评论器参数，其重参数化梯度贡献为
+\begin{equation}
+\kappa_L\mathbb E\left[
+\nabla_a L_\phi(s,a)\,\nabla_\theta a_\theta(s,\zeta)
+\right],
+\end{equation}
+其中 $\zeta$ 为策略采样噪声。该贡献可以非零。
+辅助对齐还将进入时的回归目标从
+$\operatorname{clip}_{[0,50]}(c+\gamma L_{\bar\phi}(s',a'))$ 改为
+$\operatorname{clip}_{[0,50]}(c)$。
+因此，当漂移乘子为零时，辅助评论器及其直接演员正则化仍然有效。
+
+需要区分两个实验问题。同时启用两个掩码与仅启用任务掩码的比较，
+在保留辅助结构的条件下衡量辅助边界处理的作用。
+SA-LAC 与 Event-SAC 的比较则移除了辅助分支。
+已投稿的因子化结果表明，任务对齐是观测到的更强作用通道，
+而辅助目标一致性是一种独立机制。
+两项比较的配对结果与不确定性见第~\ref{sec:results}~节。
+
+\subsection{命题 1 的精确假设}
+
+固定策略、辅助评论器与运动段。将该段起点设为局部索引零，
+令 $N=b_k-\tau_k+1$ 为其随机运动转移次数，允许为无穷。
+定义 $A_n=\mathbb I\{n<N\}$，因此 $A_0=1$，
+且到达转移后 $A_n$ 为零。令 $\mathcal F_n$ 包含截至局部索引 $n$
+的状态和动作的轨迹历史。此前未进入的事件相对于该历史可测。
+转移代价 $c_n$ 可以依赖产生的下一状态，因此无须具有 $\mathcal F_n$-可测性。
+
+进入前，令 $\boldsymbol e_n=\boldsymbol q_{\tau_k+n}-\boldsymbol p_k$
+以及 $L_n=L_\phi(s_{\tau_k+n},a_{\tau_k+n})$。
+设 $Z_n=A_nL_n$；该过程在进入后被赋值为零。
+假设以下所有期望存在，且几乎必然满足
+\begin{align}
+m_1\|\boldsymbol e_n\|^2\le L_n\le m_2\|\boldsymbol e_n\|^2
+&\quad\text{on }\{A_n=1\},\label{eq:sup_comparison}\\
+c_n\ge m_c\|\boldsymbol e_{n+1}\|^2
+&\quad\text{on }\{A_{n+1}=1\},\label{eq:sup_costcomparison}\\
+\mathbb E[Z_{n+1}+\eta A_{n+1}c_n\mid\mathcal F_n]
+&\le Z_n+\varepsilon A_n.\label{eq:sup_driftassumption}
+\end{align}
+其中 $m_1,m_2,m_c,\eta>0$ 和 $\varepsilon\ge0$ 为固定的有限常数。
+式~\eqref{eq:sup_costcomparison} 右侧的误差使用与运动段相同的目标；
+存活指示变量排除了任何新目标参照。
+已投稿的代价在以米为单位的坐标下提供 $m_c=10^{-4}$。
+评论器的双侧比较与期望漂移不等式是额外假设，
+并非该代价定义或采样训练惩罚的推论。
+
+\subsection{已投稿式 (7) 的完整证明}
+
+将 $n+1$ 时刻的比较上界与代价下界结合，可得
+\begin{equation}
+A_{n+1}c_n\ge\frac{m_c}{m_2}Z_{n+1}.
+\end{equation}
+将这一逐轨迹不等式代入式~\eqref{eq:sup_driftassumption}，
+并设 $\rho=(1+\eta m_c/m_2)^{-1}\in(0,1)$，则有
+\begin{equation}
+\mathbb E[Z_{n+1}\mid\mathcal F_n]
+\le\rho Z_n+\rho\varepsilon A_n.
+\end{equation}
+由塔式法则、迭代以及 $0\le A_j\le1$ 得到
+\begin{align}
+\mathbb E[Z_n\mid\mathcal F_0]
+&\le\rho^nZ_0+
+\rho\varepsilon\sum_{j=0}^{n-1}\rho^{n-1-j}
+\mathbb E[A_j\mid\mathcal F_0]\\
+&\le\rho^nZ_0+
+\frac{\rho\varepsilon(1-\rho^n)}{1-\rho}.
+\end{align}
+最后，由 $m_1A_n\|\boldsymbol e_n\|^2\le Z_n$ 和
+$Z_0=L_0\le m_2\|\boldsymbol e_0\|^2$ 得到
+\begin{equation}
+\mathbb E[A_n\|\boldsymbol e_n\|^2\mid\mathcal F_0]
+\le\frac{m_2\rho^n}{m_1}\|\boldsymbol e_0\|^2
++\frac{\rho\varepsilon(1-\rho^n)}{m_1(1-\rho)}.
+\label{eq:sup_bound}
+\end{equation}
+这就证明了已投稿结果。若 $\varepsilon=0$，右侧按几何速度衰减。
+在 $n=0$ 时，该式退化为假设中的比较关系。
+对于正松弛量，残差项收敛至
+$\rho\varepsilon/[m_1(1-\rho)]$。
+
+左侧是存活概率加权的期望。当存活概率为正时，它等于
+\begin{equation}
+\mathbb P(A_n=1\mid\mathcal F_0)
+\mathbb E[\|\boldsymbol e_n\|^2\mid A_n=1,\mathcal F_0].
+\end{equation}
+因此，式~\eqref{eq:sup_bound} 控制的是由仍处于该运动段内的概率加权的进入前目标误差。
+其适用范围是固定目标的运动段，并不提供跨整个任务的碰撞或安全保证。
+碰撞与 NearSep 结果通过实验测量。
+验证式~\eqref{eq:sup_driftassumption} 需要满足所述条件期望；
+仅凭学习到的零乘子，或有限比例的负采样残差，都不能完成该验证。
+
+\section{服务完成与载荷记账}
+\label{sec:sup_completion}
+
+\subsection{已发起与已完成服务之间的精确关系}
+
+令 $I_i(T)$ 统计首次服务进入次数，$C_i(T)$ 统计截至时域 $T$ 已完成的计时器数量，
+$U_i(T)\in\{0,1\}$ 指示是否存在进行中且尚未完成的上传。
+假设回合开始时没有进行中的上传，每个 AUV 最多有一个进行中的上传，且服务不被取消。
+每次进入使 $I_i$ 和 $U_i$ 加一；每次完成使 $C_i$ 加一、$U_i$ 减一。
+对这些事件归纳可得
+\begin{equation}
+C(T)=I(T)-U(T),\qquad 0\le U(T)\le |\mathcal I|,
+\label{eq:sup_count_identity}
+\end{equation}
+其中大写计数对所有 AUV 求和。因此，对于以相同车队规模评估的两种方法，
+有
+\begin{equation}
+\Delta C(T)=\Delta I(T)-\Delta U(T),\qquad
+\Delta I(T)-|\mathcal I|\le\Delta C(T)
+\le\Delta I(T)+|\mathcal I|.
+\label{eq:sup_count_difference}
+\end{equation}
+对匹配轨迹取平均后，相同不等式仍然成立。
+对于已投稿的双 AUV 配置，未完成服务最多使每回合的配对计数差改变两次。
+例如，在上述计数假设下，所报告的平均发起次数差 3.48 和 4.30
+意味着相同轨迹上的平均完成次数差至少为 1.48 和 2.30。
+输入数值经四舍五入时，所得界也相应经过四舍五入。
+这些代数界将报告的发起次数增益与完成次数联系起来。
+实测完成次数的不确定性通过配对置信区间评估。
+
+\subsection{互补的完成次数与载荷指标}
+
+在进入时，归档模拟器记录一个载荷记账量
+$D_e^{\rm cred}=2B_e/B_{\max}$ Mb，并启动计时器
+\begin{equation}
+h_e=\max\left(1,
+\left\lceil\frac{D_e^{\rm cred}}{\max(R_e,10^{-6})\Delta t}\right\rceil\right).
+\end{equation}
+其中 $B_e$ 为进入时的缓冲区读数，$B_{\max}=5000$ 个模拟器单位，
+$R_e$ 为声学传输速率，单位为 Mb/s，且 $\Delta t=1$ s。
+这一记账量本身并非交付确认。
+另以 $D_e$ 表示在此次进入时从对应传感器缓冲区实际移除、且唯一归属的载荷。
+设后续上传已进行 $m_e(T)$ 步（截至 $T$），被动的计时器交付账本定义
+\begin{align}
+D^{\rm timer}(T)&=\sum_e\min\{D_e,m_e(T)R_e^{\rm timer}\Delta t\},\\
+D^{\rm complete}(T)&=\sum_eD_e\mathbb I\{m_e(T)\ge h_e\},
+\end{align}
+其中 $R_e^{\rm timer}=\max(R_e,10^{-6})$ 遵循计时器的速率下限。
+第一项统计已完成与未完成批次的模型化传输进度；
+第二项统计完全完成批次的载荷。
+两者均由模拟器的计时器/速率模型导出，而非分组级接收或确认测量。
+同时报告两者可明确这一差别。
+由于批次大小不同，单凭更大的 $C(T)$ 并不能证明
+$D^{\rm complete}(T)$ 或 $D^{\rm timer}(T)$ 更大。
+
+\subsection{归档环境的守恒检查}
+
+归档环境在 AUV 处于通信范围内的每一步清空目标传感器缓冲区，
+包括静止上传步。评估仅在首次进入时计一次新服务。
+因此，被动账本必须显式保留一个计数器，记录未发起新服务而被清除的字节。
+若两个 AUV 在同一步指向同一传感器，还必须区分入口记账量与唯一移除载荷；
+同一批字节不能同时归属于两个物理批次。
+
+令 $B_0$ 为传感器初始载荷，$A(T)$ 为新生成载荷，
+$O(T)$ 为溢出损失，$B^{\rm sensor}(T)$ 为传感器剩余载荷，
+$W(T)$ 为未归属于进入批次却被清除的载荷，
+$B^{\rm inflight}(T)$ 为唯一归属批次中尚未传输的部分。
+所有量均按每个模拟器单位对应 $2/5000$ Mb 换算后，账本必须满足
+\begin{equation}
+B_0+A(T)=O(T)+B^{\rm sensor}(T)+W(T)
++D^{\rm timer}(T)+B^{\rm inflight}(T).
+\label{eq:sup_ledger}
+\end{equation}
+该恒等式可按以下方式证明：将新生成载荷加入传感器缓冲区，
+将溢出部分转入 $O$，将进入时唯一移除的载荷分配至在途账本，
+将其余清除量分配至 $W$，并将计时器计入的每个传输增量
+从在途载荷转移至 $D^{\rm timer}$。
+每项操作均保持总量不变，因此通过归纳可证明式~\eqref{eq:sup_ledger}。
+如存在重复记账量，则将其单独记录，不纳入该物理账本。
+测量记录可以在保持归档轨迹不变的同时呈现这些量。
+修正缓冲区服务模型则属于需单独标注的环境研究。
+
+由此，评估将已完成上传次数、已完成批次载荷、计时器计入载荷、
+传感器剩余载荷与在途缓冲量、溢出量，以及清除/记账审计与发起次数一并报告。
+按种子计算的配对差值回答原始任务增益是否延续到已完成结果。
+计数恒等式解释有限时域的删失，载荷账本则量化相应的模型化数据传输。
