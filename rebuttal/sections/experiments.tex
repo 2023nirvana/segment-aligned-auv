@@ -62,7 +62,7 @@ Current-enabled tests use frozen nominally trained policies and identical paired
 The submitted paired initiation gains are 3.48 with 95\% CI $[0.80,6.16]$ against Entry-LAC and 4.30 with CI $[2.39,6.21]$ against Entry-SAC. The completed frozen-policy evaluation extends these same policies to finished services, uniquely assigned batch payload, and queue accounting. The count identity in Eq.~\eqref{eq:sup_count_identity} connects the two service endpoints, and the measured paired intervals quantify the completed-outcome gains directly.
 
 \clearpage
-\subsection{Completed matched training comparison}
+\subsection{Continuation diagnostic under the inherited motion reward}
 \input{sections/training_results}
 
 \subsubsection*{Training protocol and historical checkpoints}
@@ -73,3 +73,5 @@ If a training rollout ends during upload, its pending continuation transition is
 Learner, optimizer, replay, and random-number states were preserved across interruptions. Both seed-505 branches resumed after episodes 10 and 250, but the checkpoints omit persistent environment state, including the USV initialization and clock state retained across resets. These resumptions therefore do not establish bitwise equivalence to uninterrupted training.
 
 For traceability, the archived 400-episode post-upload run averages 0.20 completed services and 0.122 Mb per episode. Its trainer discarded pending service macro-transitions at the rollout limit, so these historical checkpoints are excluded from evidence about a correctly implemented continuation learner. The completed fresh comparison above uses uncensored macro-transitions. Its fixed-budget outcome does not establish general superiority over semi-Markov methods, convergence of either learner, or an independent Lyapunov performance gain.
+
+\input{sections/reward_audit}

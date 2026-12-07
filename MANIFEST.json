@@ -32,14 +32,14 @@
     },
     {
       "path": "README.md",
-      "bytes": 9019,
-      "sha256": "201678fd92557f493313ab4f2ce5404a728116572a6a8bf6b2403ee51792ae69",
+      "bytes": 9842,
+      "sha256": "add4f134d4cb5ba81fc44c723132a76b4f1e5ceaf1e433c7c7fc441a770b63b7",
       "adaptation": "new release documentation, metadata, test, or orchestration"
     },
     {
       "path": "README_CN.md",
-      "bytes": 2672,
-      "sha256": "e51c31be3e14f85c5564f531e7ff06f57eb551db60494a55345e6d16af0cc266",
+      "bytes": 3427,
+      "sha256": "9043b7d2cab2ba8aea0d35db534b255d1ffb9c52d6b85a17d9cc05e6a0744fa3",
       "adaptation": "new release documentation, metadata, test, or orchestration"
     },
     {

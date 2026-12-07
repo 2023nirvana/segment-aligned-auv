@@ -1,7 +1,7 @@
 % Generated from all five seeds and all three current conditions.
 Both controls completed five training seeds at 500 episodes. Evaluation covers three current conditions and 600 episodes. The retrained SA-LAC and duration-correct post-upload control share the trainer, architecture, and auxiliary-learning settings. In the nominal environment, segment learning completes 20.46 services and 19.959 Mb on average, compared with 0.12 services and 0.084 Mb for continuation (Table~\ref{tab:fresh_nominal}). Every training seed favors segment learning on both outcomes. The paired count gain is $20.34\;[16.05,24.63]$; the payload gain is $19.87\;[16.06,23.69]$ Mb.
 
-This supports segment learning at the tested 500-episode budget. The continuation control produces few completed services even with correct service duration and post-upload states, so an incorrect entry bootstrap alone cannot explain this comparison. The experiment compares learning horizons under the specified task reward and training budget, rather than ranking all SMDP learners.
+These values describe the horizon comparison under the inherited motion reward. The reward audit in Sec.~\ref{sec:reward_audit} shows that the continuing reward can favor policies completing fewer services. The gap is therefore not used as evidence of boundary superiority or of a competitive SMDP learner's performance.
 \begin{table}[htbp]\centering\small
 \caption{Same-trainer nominal comparison: five-seed mean $\pm$ SD; 20 scenarios per seed.}\label{tab:fresh_nominal}
 \begin{tabular}{@{}lrr@{}}\toprule

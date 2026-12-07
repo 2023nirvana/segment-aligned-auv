@@ -10,8 +10,20 @@ All additional evaluation is complete: 120 jobs and 2,400 episodes, covering
 finished services and payload, buffer accounting, current disturbances and
 alignment ablations. This includes 30 jobs and 600 episodes for the fresh
 segment/post-upload comparison, following ten completed 500-episode training
-runs. The supplement reports this comparison separately from the archived
-policies and interprets it within the tested training budget.
+runs. Supplement S6.3 preserves the nominal 20.46 versus 0.12 completed-service
+result as a diagnostic under the inherited motion reward. S6.4 shows why it
+does not establish superiority over a competitive mission-continuation learner:
+both controlled policies and learned-policy probes can earn higher continuing
+reward while completing fewer services. The archived SA-LAC completion gain
+(22.70 versus 19.31/18.44 for Entry-LAC/Entry-SAC) remains supported.
+
+See the [reward audit](rebuttal/audit/FAIRNESS_OBJECTIVE_20261207.md)
+([JSON](rebuttal/audit/objective_sanity_20261207.json)) and
+[learner audit](rebuttal/audit/FAIRNESS_LEARNING_20261207.md)
+([JSON](rebuttal/audit/FAIRNESS_LEARNING_20261207.json)). Training is complete;
+extending the same reward protocol alone would not resolve its mismatch with
+completed collection. The [supplement guide](rebuttal/README.md) distinguishes
+the addressed reviewer concerns from the remaining comparison limits.
 
 ---
 

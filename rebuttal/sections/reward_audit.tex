@@ -1,0 +1,52 @@
+\clearpage
+\subsection{Reward compatibility and baseline learning health}
+\label{sec:reward_audit}
+The very low completion rate in Sec.~S6.3 requires checking what the continuing learner is rewarded for doing. Equal architectures and update counts establish a controlled implementation comparison; they do not establish that the inherited motion reward remains an appropriate mission objective. The additional checks below use the completed checkpoints and the unmodified simulator. No retraining or test-based checkpoint selection was performed.
+
+\subsubsection*{Actual policies: higher task return with fewer services}
+We evaluated both fresh variants with deterministic and stochastic actions on two common scenarios for each of the five training seeds: 40 CPU diagnostic episodes of 500 steps. These probes are separate from the formal CUDA evaluation and do not replace its means or intervals. We record the task-reward component
+\begin{equation}
+R_T^{\rm motion}=\sum_{i\in\mathcal I}\sum_{t=0}^{T-1}
+\gamma^t\mathbb I\{i\text{ is moving at }t\}r_{i,t},\qquad \gamma=0.99.
+\end{equation}
+Forced upload contributes zero, as in the continuation trainer. This finite-horizon diagnostic excludes policy entropy and is not the full infinite-horizon soft value.
+
+\begin{table}[htbp]\centering\small
+\caption{Diagnostic checkpoint rollouts: each row averages ten episodes (five seeds, two scenarios). Reward is summed over both AUVs; higher is better.}\label{tab:reward_probe}
+\begin{tabular}{@{}llrr@{}}\toprule
+Actions & Variant & Completed services & $R_T^{\rm motion}$\\\midrule
+Deterministic & Segment & 22.50 & $-5145.41$\\
+Deterministic & Continuation & 0.30 & $-4504.13$\\
+Stochastic & Segment & 23.20 & $-5254.33$\\
+Stochastic & Continuation & 0.30 & $-4287.37$\\
+\bottomrule\end{tabular}\end{table}
+Continuation obtains higher task return in 19 of the 20 paired probes, including all ten stochastic probes, while completing fewer services in every pair. Under stochastic execution it spends 61.67\% of motion time 6--15 m from the current target, outside the 6 m entry radius, at mean speed 1.299 m/s. Thus deterministic evaluation alone does not explain the deficit. These observations establish a reward/completion ranking reversal in the tested trajectories, rather than convergence or optimality of either learner.
+
+\subsubsection*{A controlled reward check}
+The inherited reward contains an absolute-distance penalty, $-0.5d^+$, and a $+15$ entry bonus. Service completion selects a new target and can introduce substantial new distance penalties into a continuing return. The distance term is not implemented as a potential difference compensating for that reference reset.
+
+To check this incentive independently of neural approximation, we compared legal hand policies in the same simulator on five fixed scenarios. One approaches the target and then follows a 6.1 m circle at 1.2 m/s; the others repeatedly enter service at 1.2, 1.7, or 2.2 m/s. Each comparison starts from a cloned environment and the same RNG state. These policies use exact positions and are privileged objective probes, not observation-matched performance baselines. The motion reward and zero-upload-reward convention are unchanged.
+
+\begin{table}[htbp]\centering\small
+\caption{Controlled objective probes, averaged over five scenarios. Services are fleet totals; reward here is averaged per AUV, unlike the fleet reward in Table~\ref{tab:reward_probe}.}\label{tab:objective_probe}
+\begin{tabular}{@{}lrr@{}}\toprule
+Hand policy & Completed services & Discounted reward/AUV\\\midrule
+Approach then circle; 1.2 m/s & 0.0 & $-2117.83$\\
+Repeated service; 1.2 m/s & 18.2 & $-2867.71$\\
+Repeated service; 1.7 m/s & 29.2 & $-3159.64$\\
+Repeated service; 2.2 m/s & 39.6 & $-4247.01$\\
+\bottomrule\end{tabular}\end{table}
+The zero-service policy obtains higher task return in all 15 scenario-by-speed comparisons. At the matched minimum speed, its discounted distance-penalty advantage averages 821.70 per AUV; productive service earns an entry bonus of 26.23 and saves 29.68 in motion-energy penalties. Reassigned targets average 59.53 m away. This is a concrete counterexample to assuming that the inherited continuing reward reliably ranks collection outcomes. It does not identify the globally best policy or explain every aspect of the trained learner.
+\FloatBarrier
+
+\subsubsection*{Training health and the scope of the comparison}
+All 20 agents completed 249001 optimizer updates with finite actor, Q, and L parameters. Final entropy temperatures range from 0.538 to 0.902 for segment learning and 0.574 to 0.835 for continuation; sampled entropy is close to the shared target of $-2$. There is no evidence here of skipped updates, non-finite final models, or entropy collapse. Continuation nevertheless has a larger last-100-update Q loss (390.43 versus 63.24) and retains only 460 arrival records in its combined million-record replay, versus 24293 for segment learning. Approximation and optimization error may therefore coexist with the verified reward mismatch.
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=.85\textwidth]{experiments/figures/training_health.pdf}
+\caption{Training service initiations, averaged in nonoverlapping 50-episode blocks and then across all five seeds. Bands show seed-level SD. These are training initiations, not the formal completed-service endpoint.}\label{fig:training_health}
+\end{figure}
+The shared learning rates, reward weights, temperature rule, and architecture were inherited from the motion learner; no separate continuation-specific hyperparameter search is documented. Equal settings and budgets thus provide an ablation control, not evidence of equally optimized solutions to different return objectives.
+
+The formal 20.46 versus 0.12 result remains reported in Sec.~S6.3, but it does not establish superiority over a competitive mission-level SMDP baseline. A stronger comparison needs a mission utility tied to completed payload with explicit energy/service costs, correct elapsed-time aggregation, and validation-based tuning. If dense distance shaping is retained, its effect across target resets must first be checked. Merely extending the same training run does not resolve the demonstrated incentive issue. The completed-service, buffer, and current comparisons against Entry-LAC and Entry-SAC in Sec.~S6.1 remain separate evidence; the continuation audit does not establish an independent Lyapunov gain.
+\FloatBarrier

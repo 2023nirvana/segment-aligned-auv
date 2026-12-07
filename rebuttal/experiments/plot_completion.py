@@ -219,6 +219,8 @@ def main():
     tmp=sections/'evaluation_results.tmp';tmp.write_text(rendered);tmp.replace(sections/'evaluation_results.tex')
     from render_fresh_results import render
     render(HERE)
+    from render_training_health import render as render_health
+    render_health(HERE)
 
 
 if __name__=='__main__':main()

@@ -1,9 +1,11 @@
 # Supplementary derivations and additional evaluation
 
-**Snapshot: 7 December 2026.** All additional evaluation is complete: 120 jobs,
+**Snapshot: 7 December 2026.** All formal additional evaluation is complete: 120 jobs,
 2,400 episodes. The archived-policy evaluation accounts for 90 jobs and 1,800
 episodes. The fresh segment/post-upload comparison adds 30 jobs and 600 episodes,
 after all ten training runs completed 500 episodes each.
+Separate CPU diagnostics add 40 learned-policy probes and controlled reward
+checks; these are not pooled with the formal performance results.
 
 - **[English supplementary PDF](supplementary.pdf)**
 - **[中文补充材料 PDF](supplementary_CN.pdf)**
@@ -14,6 +16,10 @@ after all ten training runs completed 500 episodes each.
   [factorial effects](experiments/results/factorial_effects.csv)
 - Verified per-run training budgets: [CSV](training/training_budget_summary.csv) /
   [JSON](training/training_budget_summary.json)
+- Reward-compatibility audit: [report](audit/FAIRNESS_OBJECTIVE_20261207.md) /
+  [JSON](audit/objective_sanity_20261207.json)
+- Learned-policy audit: [report](audit/FAIRNESS_LEARNING_20261207.md) /
+  [JSON](audit/FAIRNESS_LEARNING_20261207.json)
 
 The document expands every methodology symbol and coefficient, derives the
 reference reset and return relations, proves the conditional tracking bound
@@ -44,7 +50,7 @@ batches, pending payload, residual sensor buffers, overflow and uncredited
 clearing. Reported 95% intervals are individual paired intervals across five
 training seeds.
 
-## Fresh matched continuation comparison
+## Fresh matched continuation comparison: inherited-reward diagnostic (S6.3)
 
 These newly trained controls use the same trainer, architecture and auxiliary
 learning settings, with five matched training seeds and 20 evaluation scenarios
@@ -60,9 +66,10 @@ AUV. The nominal results below are separate from the archived-policy table above
 Segment minus continuation gives **20.34 [16.05, 24.63]** completed services and
 **19.87 [16.06, 23.69] Mb** completed payload (mean [paired 95% CI]). All five
 seeds favor segment learning on both outcomes. Gains also remain positive under
-both tested nonzero current settings. These results support the boundary/horizon
-choice at the tested 500-episode budget. They do not establish an independent
-Lyapunov benefit or universal superiority over SMDP formulations.
+both tested nonzero current settings. All of these records are retained. They
+describe two protocols under the inherited motion reward and training budget;
+the reward audit below prevents interpreting the gap as proof of boundary
+superiority over a competitive mission-continuation learner.
 
 Continuation uses elapsed discounting and complete post-upload states. Its
 11–66 extra simulator steps per training run resolve uploads at rollout cutoffs;
@@ -72,6 +79,35 @@ number consumption means subsequent arrival streams need not match. Both
 seed-505 runs resumed from learner checkpoints at episode boundaries; full
 simulator state was not restored, so exact uninterrupted trajectories are not
 claimed.
+
+## Reward compatibility and learned-policy diagnostics (S6.4)
+
+The controlled objective probe finds that approaching a target and then moving
+outside its service radius completes zero services but earns higher discounted
+motion reward than repeatedly serving at the same minimum speed (18.2 services
+on average). The comparison holds in all five diagnostic scenarios; including
+two faster serving policies gives 15 of 15 reward-ranking reversals. These
+policies use exact positions and are objective probes, not observation-fair
+performance baselines.
+
+The separate 40-episode CPU probe tests the actual learned policies, both
+deterministically and stochastically. Continuation averages 0.30 completed
+services in either mode, versus 22.50/23.20 for segment learning, yet earns
+higher discounted motion reward in 19 of 20 paired comparisons. These probes
+exclude the entropy bonus and do not replace the formal CUDA evaluation.
+The audit finds complete training, finite checkpoints and comparable entropy
+scales; deterministic action selection alone does not explain the deficit.
+Reward/metric mismatch contributes to the observed result, while approximation
+and optimization errors remain possible.
+
+For reviewer 70C6, the supplement addresses terminal-mask/SMDP semantics
+(S2.2–S2.3), the active fixed auxiliary regularizer (S3.1), completed outcomes
+and currents (S6.1), and duration-correct continuation with its objective audit
+(S6.3–S6.4). Independent Lyapunov performance gains remain unresolved, and the
+current comparison does not establish a competitive continuation baseline under
+a common mission-aligned objective. Training is complete; the diagnostics do
+not justify assuming that more epochs of the unchanged protocol would resolve
+this mismatch. All original numerical results remain available.
 
 ## Inspect and reproduce the results
 
@@ -84,7 +120,7 @@ python experiments/summarize_completion.py
 
 This recalculates seed means, paired intervals and factorial effects from
 per-episode records, verifies the archived initiation means, and regenerates
-the five figures, the English evaluation results fragment, and the training
+the six figures (including the training-health audit), the English evaluation results fragment, and the training
 results fragment in both English and Chinese. The recorded budget summaries
 supply the per-run training counts. The statistical replication unit is the
 training seed. There is no checkpoint selection using these tests.

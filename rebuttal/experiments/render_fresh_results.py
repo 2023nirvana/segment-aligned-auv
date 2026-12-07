@@ -55,9 +55,8 @@ def render(here):
                         '表~\\ref{tab:fresh_nominal} 显示，分段学习在名义环境下平均完成 20.46 次服务、19.959 Mb 载荷，'
                         '续接对照分别为 0.12 次和 0.084 Mb。五个训练种子上的两项差值均为正；'
                         '配对完成数增益为 '+effect('completed_uploads',0.)+'，载荷增益为 '+effect('completed_payload_mb',0.)+' Mb。\n\n'
-                        '这一结果支持在已测试的 500 回合预算下采用分段学习。正确处理服务时长和上传后状态后，'
-                        '续接对照仍产生很少的完成服务，因此入口处的错误自举并不能单独解释本次对照的差距。'
-                        '这是一项固定任务奖励和训练预算下的学习时域比较，并非对所有 SMDP 学习器的普遍排序。\n')
+                        '这些数值描述了沿用原运动奖励的时域对照。第~\\ref{sec:reward_audit}~节进一步核查奖励与采集指标的关系：'
+                        '该续接奖励可能偏好少完成服务的策略。因此，这一差距不作为分段机制优越性或高质量 SMDP 基线性能的证据。\n')
         else:
             text.append('Both controls completed five training seeds at 500 episodes. Evaluation covers three current conditions '
                         'and 600 episodes. The retrained SA-LAC and duration-correct post-upload control share the trainer, '
@@ -66,10 +65,9 @@ def render(here):
                         '(Table~\\ref{tab:fresh_nominal}). Every training seed favors segment learning on both outcomes. '
                         'The paired count gain is '+effect('completed_uploads',0.)+'; the payload gain is '
                         +effect('completed_payload_mb',0.)+' Mb.\n\n'
-                        'This supports segment learning at the tested 500-episode budget. The continuation control produces '
-                        'few completed services even with correct service duration and post-upload states, so an incorrect entry '
-                        'bootstrap alone cannot explain this comparison. The experiment compares learning horizons under the '
-                        'specified task reward and training budget, rather than ranking all SMDP learners.\n')
+                        'These values describe the horizon comparison under the inherited motion reward. The reward audit in '
+                        'Sec.~\\ref{sec:reward_audit} shows that the continuing reward can favor policies completing fewer services. '
+                        'The gap is therefore not used as evidence of boundary superiority or of a competitive SMDP learner\'s performance.\n')
         names=['SA-LAC（重新训练）','上传后续接'] if cn else ['SA-LAC (retrained)','Post-upload continuation']
         body=[[name,mean_sd(m,'completed_uploads'),mean_sd(m,'completed_payload_mb')] for name,m in zip(names,METHODS)]
         text.append(table('名义条件下同训练器对照：五种子均值 $\\pm$ SD；每种子 20 个场景。' if cn else

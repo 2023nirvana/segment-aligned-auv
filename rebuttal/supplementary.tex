@@ -35,7 +35,7 @@
 \paragraph{Evidence at a glance.}
 Across five training seeds, SA-LAC increases mean completed services by 17.6\% and completed-batch payload by 10.9\% over the same-architecture Entry-LAC control. The corresponding gains over Entry-SAC are 23.1\% and 14.6\%. Each of these four paired 95\% intervals excludes zero. Lower sensor backlogs and overflow, together with sustained collection gains under two nonzero current settings, provide complementary evidence for the shared-boundary design. Completion follows the simulator's upload timers; the measurement protocol and paired intervals are given in Secs.~\ref{sec:experiments}--\ref{sec:results}.
 
-The completed fresh comparison uses five seeds and the same 500-episode budget: the segment control averages 20.46 completed services per nominal test episode, versus 0.12 for the duration-correct post-upload control (Table~\ref{tab:fresh_nominal}). Both retain segment-aligned auxiliary learning; this is a result for the specified objective and budget.
+A separate continuation comparison and reward-compatibility audit are reported in Secs.~S6.3--S6.4. They distinguish correct elapsed-time bookkeeping from whether the inherited reward favors practical collection outcomes.
 
 Main-paper equation and section numbers refer to the archived submission.
 
