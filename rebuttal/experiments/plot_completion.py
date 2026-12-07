@@ -217,21 +217,8 @@ def main():
     if 0<=attribution<currents:
         rendered=rendered[:attribution]+rendered[currents:]+rendered[attribution:currents]
     tmp=sections/'evaluation_results.tmp';tmp.write_text(rendered);tmp.replace(sections/'evaluation_results.tex')
-    if ready(['Fresh-SA-LAC','Fresh-post-upload'],500,[0.]):
-        comparison(['Fresh-SA-LAC','Fresh-post-upload'],500,'fresh_post_upload')
-        fragment=['The fresh matched-budget comparison has completed all five 500-episode checkpoints and 20 scenarios per seed.\n']
-        cn_fragment=['新的匹配预算比较已完成两组各五个种子的 500 回合检查点及每个种子 20 个场景的评估。\n']
-        cn_metrics={'completed_uploads':'完成服务数','completed_payload_mb':'完成批次载荷（Mb）'}
-        for p in pairs:
-            if p['comparator']=='Fresh-post-upload' and p['current_gain']==0. and p['metric'] in ['completed_uploads','completed_payload_mb']:
-                effect=f"${p['difference_salac_minus_comparator']:.3f}$ [${p['ci95_low']:.3f}$, ${p['ci95_high']:.3f}$]"
-                fragment.append(p['metric'].replace('_',' ')+': segment control minus post-upload control '+effect+r', paired 95\% CI.'+'\n')
-                cn_fragment.append(cn_metrics[p['metric']]+': 分段控制组减去上传后续接控制组 '+effect+r'，配对 95\% CI。'+'\n')
-        fragment.append(figure_block('fresh_post_upload','Fresh same-runner segment control and duration-correct post-upload task continuation; both retain segment-aligned auxiliary learning. Evaluation excludes all service completions after $T=500$. Open points show seed means; bars are marginal 95\\% $t$ intervals. Training tail exposure is recorded separately.'))
-        cn_fragment.append(figure_block('fresh_post_upload','采用同一训练器的新增分段控制组与按正确时长折扣的上传后任务续接控制组；两者均保留分段对齐的辅助学习。评估不计入 $T=500$ 之后的服务完成。空心点表示种子均值，误差条为边际 95\\% $t$ 区间。训练尾段的额外模拟量单独记录。'))
-        tmp=sections/'training_results.tmp';tmp.write_text(''.join(fragment));tmp.replace(sections/'training_results.tex')
-        cn_sections=HERE.parent/'translations/sections';cn_sections.mkdir(parents=True,exist_ok=True)
-        tmp=cn_sections/'training_results_cn.tmp';tmp.write_text(''.join(cn_fragment));tmp.replace(cn_sections/'training_results_cn.tex')
+    from render_fresh_results import render
+    render(HERE)
 
 
 if __name__=='__main__':main()

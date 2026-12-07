@@ -2,14 +2,16 @@
 
 ## Supplementary
 
-**6 December 2026:** [Supplementary PDF](rebuttal/supplementary.pdf) ·
+**7 December 2026:** [Supplementary PDF](rebuttal/supplementary.pdf) ·
 [中文译稿](rebuttal/supplementary_CN.pdf) ·
 [Results, figures, proofs and reproducibility](rebuttal/README.md)
 
-The completed additional evaluation reports finished services and payload,
-buffer accounting, current disturbances and alignment ablations. The new
-duration-correct post-upload continuation comparison is still training;
-its status is distinguished from the completed evidence.
+All additional evaluation is complete: 120 jobs and 2,400 episodes, covering
+finished services and payload, buffer accounting, current disturbances and
+alignment ablations. This includes 30 jobs and 600 episodes for the fresh
+segment/post-upload comparison, following ten completed 500-episode training
+runs. The supplement reports this comparison separately from the archived
+policies and interprets it within the tested training budget.
 
 ---
 

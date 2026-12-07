@@ -1,0 +1,38 @@
+% Generated from all five seeds and all three current conditions.
+两组各五个训练种子均完成 500 回合；新增评估覆盖三个海流条件，共 600 个评估回合。重新训练的 SA-LAC 与正确上传后续接对照使用同一训练器、架构和辅助学习设置。表~\ref{tab:fresh_nominal} 显示，分段学习在名义环境下平均完成 20.46 次服务、19.959 Mb 载荷，续接对照分别为 0.12 次和 0.084 Mb。五个训练种子上的两项差值均为正；配对完成数增益为 $20.34\;[16.05,24.63]$，载荷增益为 $19.87\;[16.06,23.69]$ Mb。
+
+这一结果支持在已测试的 500 回合预算下采用分段学习。正确处理服务时长和上传后状态后，续接对照仍产生很少的完成服务，因此入口处的错误自举并不能单独解释本次对照的差距。这是一项固定任务奖励和训练预算下的学习时域比较，并非对所有 SMDP 学习器的普遍排序。
+\begin{table}[htbp]\centering\small
+\caption{名义条件下同训练器对照：五种子均值 $\pm$ SD；每种子 20 个场景。}\label{tab:fresh_nominal}
+\begin{tabular}{@{}lrr@{}}\toprule
+方法 & 完成服务数 & 完成载荷（Mb） \\
+\midrule
+SA-LAC（重新训练） & $20.460\pm3.506$ & $19.959\pm3.109$ \\
+上传后续接 & $0.120\pm0.076$ & $0.084\pm0.053$ \\
+\bottomrule\end{tabular}\end{table}
+\begin{figure}[htbp]\centering
+\includegraphics[width=\textwidth]{experiments/figures/fresh_post_upload.pdf}
+\caption{重新训练的分段控制组与正确上传后续接控制组。线连接同一训练种子的均值；空心点为种子均值，菱形和误差条为均值及边际 95\% $t$ 区间。配对差值区间见表~\ref{tab:fresh_paired}。}\label{fig:fresh_post_upload}
+\end{figure}
+\begin{table}[htbp]\centering\small
+\caption{分段控制组减去续接控制组：均值 [配对 95\% CI]。增益为海流环量倍率，0 为名义条件。}\label{tab:fresh_paired}
+\begin{tabular}{@{}lrr@{}}\toprule
+增益 & 完成服务数 & 完成载荷（Mb） \\
+\midrule
+0 & $20.34\;[16.05,24.63]$ & $19.87\;[16.06,23.69]$ \\
+1 & $19.78\;[16.09,23.47]$ & $19.62\;[16.46,22.79]$ \\
+2 & $18.62\;[14.53,22.71]$ & $18.77\;[15.38,22.16]$ \\
+\bottomrule\end{tabular}\end{table}
+\FloatBarrier
+\clearpage
+\subsubsection*{训练预算核验}
+全部十次训练均完成每 AUV 249,001 次优化更新，每次运行有 250,000 个名义环境步。续接控制组在 rollout 截断后额外模拟 11--66 步，以获取完整的上传后状态；这些尾段不加入运动 replay，也不执行优化更新，未解决的宏转移数为零。评估始终在 $T=500$ 结束。共同种子对应共同初始化；后续随机数消耗与轨迹有关，不意味着完全相同的逐步数据到达序列。
+\begin{table}[htbp]\centering\small
+\caption{每次运行的实际预算；尾段给出五个种子的范围。}\label{tab:fresh_budget}
+\begin{tabular}{@{}lrrr@{}}\toprule
+方法 & 名义步数 & 更新/AUV & 尾段步数 \\
+\midrule
+SA-LAC（重新训练） & 250,000 & 249,001 & 0 \\
+上传后续接 & 250,000 & 249,001 & 11--66 \\
+\bottomrule\end{tabular}\end{table}
+\FloatBarrier

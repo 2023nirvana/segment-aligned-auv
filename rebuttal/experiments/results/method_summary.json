@@ -1650,6 +1650,906 @@
     "n_scenarios_per_seed": 20
   },
   {
+    "method": "Fresh-SA-LAC",
+    "checkpoint": 500,
+    "current_gain": 0.0,
+    "metric": "upload_initiations",
+    "mean": 20.71,
+    "sd": 3.4685011171974547,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Fresh-SA-LAC",
+    "checkpoint": 500,
+    "current_gain": 0.0,
+    "metric": "completed_uploads",
+    "mean": 20.46,
+    "sd": 3.5059592125408416,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Fresh-SA-LAC",
+    "checkpoint": 500,
+    "current_gain": 0.0,
+    "metric": "completed_payload_mb",
+    "mean": 19.958508000000002,
+    "sd": 3.1086909290439277,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Fresh-SA-LAC",
+    "checkpoint": 500,
+    "current_gain": 0.0,
+    "metric": "timer_accounted_payload_mb",
+    "mean": 20.09860837364828,
+    "sd": 3.1191988557909425,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Fresh-SA-LAC",
+    "checkpoint": 500,
+    "current_gain": 0.0,
+    "metric": "entry_credited_mb",
+    "mean": 20.34388,
+    "sd": 3.0217379564416236,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Fresh-SA-LAC",
+    "checkpoint": 500,
+    "current_gain": 0.0,
+    "metric": "sensor_residual_mb",
+    "mean": 27.784784000000002,
+    "sd": 2.9308323083520156,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Fresh-SA-LAC",
+    "checkpoint": 500,
+    "current_gain": 0.0,
+    "metric": "inflight_residual_mb",
+    "mean": 0.24527162635171887,
+    "sd": 0.15857496992251652,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Fresh-SA-LAC",
+    "checkpoint": 500,
+    "current_gain": 0.0,
+    "metric": "overflow_mb",
+    "mean": 0.10952000000000005,
+    "sd": 0.15912631272042982,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Fresh-SA-LAC",
+    "checkpoint": 500,
+    "current_gain": 0.0,
+    "metric": "uncredited_cleared_mb",
+    "mean": 0.39297200000000093,
+    "sd": 0.053497993607237414,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Fresh-SA-LAC",
+    "checkpoint": 500,
+    "current_gain": 0.0,
+    "metric": "duplicate_credit_mb",
+    "mean": 0.0,
+    "sd": 0.0,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Fresh-SA-LAC",
+    "checkpoint": 500,
+    "current_gain": 0.0,
+    "metric": "energy_kj",
+    "mean": 119.18310703276131,
+    "sd": 6.574832199638302,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Fresh-SA-LAC",
+    "checkpoint": 500,
+    "current_gain": 0.0,
+    "metric": "completed_payload_mb_per_kj",
+    "mean": 0.16749391590027535,
+    "sd": 0.019012452329332158,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Fresh-SA-LAC",
+    "checkpoint": 500,
+    "current_gain": 0.0,
+    "metric": "jain_initiations",
+    "mean": 0.9290464679174351,
+    "sd": 0.07956604208114294,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Fresh-SA-LAC",
+    "checkpoint": 500,
+    "current_gain": 0.0,
+    "metric": "nearsep_percent",
+    "mean": 0.9420000000000001,
+    "sd": 0.2452957398733211,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Fresh-SA-LAC",
+    "checkpoint": 500,
+    "current_gain": 0.0,
+    "metric": "overflow_node_fraction",
+    "mean": 0.0015313333333333333,
+    "sd": 0.0022216017744961505,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Fresh-SA-LAC",
+    "checkpoint": 500,
+    "current_gain": 1.0,
+    "metric": "upload_initiations",
+    "mean": 20.21,
+    "sd": 3.154243173884982,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Fresh-SA-LAC",
+    "checkpoint": 500,
+    "current_gain": 1.0,
+    "metric": "completed_uploads",
+    "mean": 19.91,
+    "sd": 3.012142094921819,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Fresh-SA-LAC",
+    "checkpoint": 500,
+    "current_gain": 1.0,
+    "metric": "completed_payload_mb",
+    "mean": 19.715972,
+    "sd": 2.577872990998587,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Fresh-SA-LAC",
+    "checkpoint": 500,
+    "current_gain": 1.0,
+    "metric": "timer_accounted_payload_mb",
+    "mean": 19.922561208599703,
+    "sd": 2.744678381299606,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Fresh-SA-LAC",
+    "checkpoint": 500,
+    "current_gain": 1.0,
+    "metric": "entry_credited_mb",
+    "mean": 20.136076,
+    "sd": 2.7827515178470392,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Fresh-SA-LAC",
+    "checkpoint": 500,
+    "current_gain": 1.0,
+    "metric": "sensor_residual_mb",
+    "mean": 28.076964,
+    "sd": 2.6730162991422257,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Fresh-SA-LAC",
+    "checkpoint": 500,
+    "current_gain": 1.0,
+    "metric": "inflight_residual_mb",
+    "mean": 0.21351479140029694,
+    "sd": 0.12621101558434125,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Fresh-SA-LAC",
+    "checkpoint": 500,
+    "current_gain": 1.0,
+    "metric": "overflow_mb",
+    "mean": 0.11348400000000006,
+    "sd": 0.15891298210026777,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Fresh-SA-LAC",
+    "checkpoint": 500,
+    "current_gain": 1.0,
+    "metric": "uncredited_cleared_mb",
+    "mean": 0.2978400000000009,
+    "sd": 0.03642963354193963,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Fresh-SA-LAC",
+    "checkpoint": 500,
+    "current_gain": 1.0,
+    "metric": "duplicate_credit_mb",
+    "mean": 0.0,
+    "sd": 0.0,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Fresh-SA-LAC",
+    "checkpoint": 500,
+    "current_gain": 1.0,
+    "metric": "energy_kj",
+    "mean": 119.61571792753156,
+    "sd": 6.9327259861660195,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Fresh-SA-LAC",
+    "checkpoint": 500,
+    "current_gain": 1.0,
+    "metric": "completed_payload_mb_per_kj",
+    "mean": 0.16487706500170995,
+    "sd": 0.01484179554095178,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Fresh-SA-LAC",
+    "checkpoint": 500,
+    "current_gain": 1.0,
+    "metric": "jain_initiations",
+    "mean": 0.9250363446978294,
+    "sd": 0.08004655887120556,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Fresh-SA-LAC",
+    "checkpoint": 500,
+    "current_gain": 1.0,
+    "metric": "nearsep_percent",
+    "mean": 0.802,
+    "sd": 0.22993477335975088,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Fresh-SA-LAC",
+    "checkpoint": 500,
+    "current_gain": 1.0,
+    "metric": "overflow_node_fraction",
+    "mean": 0.001594,
+    "sd": 0.0022231864019415415,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Fresh-SA-LAC",
+    "checkpoint": 500,
+    "current_gain": 2.0,
+    "metric": "upload_initiations",
+    "mean": 19.06,
+    "sd": 3.2686771024376204,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Fresh-SA-LAC",
+    "checkpoint": 500,
+    "current_gain": 2.0,
+    "metric": "completed_uploads",
+    "mean": 18.79,
+    "sd": 3.25871907350112,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Fresh-SA-LAC",
+    "checkpoint": 500,
+    "current_gain": 2.0,
+    "metric": "completed_payload_mb",
+    "mean": 18.886716,
+    "sd": 2.7126002228267994,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Fresh-SA-LAC",
+    "checkpoint": 500,
+    "current_gain": 2.0,
+    "metric": "timer_accounted_payload_mb",
+    "mean": 19.062434286307667,
+    "sd": 2.6980777352028293,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Fresh-SA-LAC",
+    "checkpoint": 500,
+    "current_gain": 2.0,
+    "metric": "entry_credited_mb",
+    "mean": 19.302816,
+    "sd": 2.6667246204810877,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Fresh-SA-LAC",
+    "checkpoint": 500,
+    "current_gain": 2.0,
+    "metric": "sensor_residual_mb",
+    "mean": 28.933684,
+    "sd": 2.5400219335037244,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Fresh-SA-LAC",
+    "checkpoint": 500,
+    "current_gain": 2.0,
+    "metric": "inflight_residual_mb",
+    "mean": 0.2403817136923315,
+    "sd": 0.09337151428154238,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Fresh-SA-LAC",
+    "checkpoint": 500,
+    "current_gain": 2.0,
+    "metric": "overflow_mb",
+    "mean": 0.16846000000000005,
+    "sd": 0.1965568436865021,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Fresh-SA-LAC",
+    "checkpoint": 500,
+    "current_gain": 2.0,
+    "metric": "uncredited_cleared_mb",
+    "mean": 0.23890800000000084,
+    "sd": 0.033783627987532774,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Fresh-SA-LAC",
+    "checkpoint": 500,
+    "current_gain": 2.0,
+    "metric": "duplicate_credit_mb",
+    "mean": 0.0,
+    "sd": 0.0,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Fresh-SA-LAC",
+    "checkpoint": 500,
+    "current_gain": 2.0,
+    "metric": "energy_kj",
+    "mean": 118.85090383045745,
+    "sd": 6.842697520049478,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Fresh-SA-LAC",
+    "checkpoint": 500,
+    "current_gain": 2.0,
+    "metric": "completed_payload_mb_per_kj",
+    "mean": 0.15830530313318825,
+    "sd": 0.015132329773864306,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Fresh-SA-LAC",
+    "checkpoint": 500,
+    "current_gain": 2.0,
+    "metric": "jain_initiations",
+    "mean": 0.9036028478554744,
+    "sd": 0.09164633928499019,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Fresh-SA-LAC",
+    "checkpoint": 500,
+    "current_gain": 2.0,
+    "metric": "nearsep_percent",
+    "mean": 0.77,
+    "sd": 0.21771541057077237,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Fresh-SA-LAC",
+    "checkpoint": 500,
+    "current_gain": 2.0,
+    "metric": "overflow_node_fraction",
+    "mean": 0.002342666666666667,
+    "sd": 0.002743325637899292,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Fresh-post-upload",
+    "checkpoint": 500,
+    "current_gain": 0.0,
+    "metric": "upload_initiations",
+    "mean": 0.12,
+    "sd": 0.07582875444051551,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Fresh-post-upload",
+    "checkpoint": 500,
+    "current_gain": 0.0,
+    "metric": "completed_uploads",
+    "mean": 0.12,
+    "sd": 0.07582875444051551,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Fresh-post-upload",
+    "checkpoint": 500,
+    "current_gain": 0.0,
+    "metric": "completed_payload_mb",
+    "mean": 0.08406,
+    "sd": 0.05344357959568202,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Fresh-post-upload",
+    "checkpoint": 500,
+    "current_gain": 0.0,
+    "metric": "timer_accounted_payload_mb",
+    "mean": 0.08406,
+    "sd": 0.05344357959568202,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Fresh-post-upload",
+    "checkpoint": 500,
+    "current_gain": 0.0,
+    "metric": "entry_credited_mb",
+    "mean": 0.08406,
+    "sd": 0.05344357959568202,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Fresh-post-upload",
+    "checkpoint": 500,
+    "current_gain": 0.0,
+    "metric": "sensor_residual_mb",
+    "mean": 44.238828000000005,
+    "sd": 0.013303425122878122,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Fresh-post-upload",
+    "checkpoint": 500,
+    "current_gain": 0.0,
+    "metric": "inflight_residual_mb",
+    "mean": 0,
+    "sd": 0.0,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Fresh-post-upload",
+    "checkpoint": 500,
+    "current_gain": 0.0,
+    "metric": "overflow_mb",
+    "mean": 4.303472,
+    "sd": 0.04032104810145699,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Fresh-post-upload",
+    "checkpoint": 500,
+    "current_gain": 0.0,
+    "metric": "uncredited_cleared_mb",
+    "mean": 0.001976000000000004,
+    "sd": 0.0012698346349033045,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Fresh-post-upload",
+    "checkpoint": 500,
+    "current_gain": 0.0,
+    "metric": "duplicate_credit_mb",
+    "mean": 0.0,
+    "sd": 0.0,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Fresh-post-upload",
+    "checkpoint": 500,
+    "current_gain": 0.0,
+    "metric": "energy_kj",
+    "mean": 87.44032690589844,
+    "sd": 7.053858878894945,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Fresh-post-upload",
+    "checkpoint": 500,
+    "current_gain": 0.0,
+    "metric": "completed_payload_mb_per_kj",
+    "mean": 0.0009179540284830958,
+    "sd": 0.0005667861336833798,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Fresh-post-upload",
+    "checkpoint": 500,
+    "current_gain": 0.0,
+    "metric": "jain_initiations",
+    "mean": 0.05,
+    "sd": 0.030618621784789725,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Fresh-post-upload",
+    "checkpoint": 500,
+    "current_gain": 0.0,
+    "metric": "nearsep_percent",
+    "mean": 1.092,
+    "sd": 1.6659741894759355,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Fresh-post-upload",
+    "checkpoint": 500,
+    "current_gain": 0.0,
+    "metric": "overflow_node_fraction",
+    "mean": 0.060038,
+    "sd": 0.0006571850745583196,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Fresh-post-upload",
+    "checkpoint": 500,
+    "current_gain": 1.0,
+    "metric": "upload_initiations",
+    "mean": 0.13,
+    "sd": 0.0570087712549569,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Fresh-post-upload",
+    "checkpoint": 500,
+    "current_gain": 1.0,
+    "metric": "completed_uploads",
+    "mean": 0.13,
+    "sd": 0.0570087712549569,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Fresh-post-upload",
+    "checkpoint": 500,
+    "current_gain": 1.0,
+    "metric": "completed_payload_mb",
+    "mean": 0.093272,
+    "sd": 0.04402883736825219,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Fresh-post-upload",
+    "checkpoint": 500,
+    "current_gain": 1.0,
+    "metric": "timer_accounted_payload_mb",
+    "mean": 0.093272,
+    "sd": 0.04402883736825219,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Fresh-post-upload",
+    "checkpoint": 500,
+    "current_gain": 1.0,
+    "metric": "entry_credited_mb",
+    "mean": 0.093272,
+    "sd": 0.04402883736825219,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Fresh-post-upload",
+    "checkpoint": 500,
+    "current_gain": 1.0,
+    "metric": "sensor_residual_mb",
+    "mean": 44.249072,
+    "sd": 0.028978007522947106,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Fresh-post-upload",
+    "checkpoint": 500,
+    "current_gain": 1.0,
+    "metric": "inflight_residual_mb",
+    "mean": 0,
+    "sd": 0.0,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Fresh-post-upload",
+    "checkpoint": 500,
+    "current_gain": 1.0,
+    "metric": "overflow_mb",
+    "mean": 4.311432,
+    "sd": 0.037373342371267874,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Fresh-post-upload",
+    "checkpoint": 500,
+    "current_gain": 1.0,
+    "metric": "uncredited_cleared_mb",
+    "mean": 0.001572000000000004,
+    "sd": 0.0009589160547201198,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Fresh-post-upload",
+    "checkpoint": 500,
+    "current_gain": 1.0,
+    "metric": "duplicate_credit_mb",
+    "mean": 0.0,
+    "sd": 0.0,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Fresh-post-upload",
+    "checkpoint": 500,
+    "current_gain": 1.0,
+    "metric": "energy_kj",
+    "mean": 90.25979935302132,
+    "sd": 6.5677530701885685,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Fresh-post-upload",
+    "checkpoint": 500,
+    "current_gain": 1.0,
+    "metric": "completed_payload_mb_per_kj",
+    "mean": 0.0010639668546336982,
+    "sd": 0.00045127818866113175,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Fresh-post-upload",
+    "checkpoint": 500,
+    "current_gain": 1.0,
+    "metric": "jain_initiations",
+    "mean": 0.060000000000000005,
+    "sd": 0.02850438562747845,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Fresh-post-upload",
+    "checkpoint": 500,
+    "current_gain": 1.0,
+    "metric": "nearsep_percent",
+    "mean": 0.928,
+    "sd": 1.120165166392885,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Fresh-post-upload",
+    "checkpoint": 500,
+    "current_gain": 1.0,
+    "metric": "overflow_node_fraction",
+    "mean": 0.060052666666666664,
+    "sd": 0.0005568881794799065,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Fresh-post-upload",
+    "checkpoint": 500,
+    "current_gain": 2.0,
+    "metric": "upload_initiations",
+    "mean": 0.16999999999999998,
+    "sd": 0.11510864433221338,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Fresh-post-upload",
+    "checkpoint": 500,
+    "current_gain": 2.0,
+    "metric": "completed_uploads",
+    "mean": 0.16999999999999998,
+    "sd": 0.11510864433221338,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Fresh-post-upload",
+    "checkpoint": 500,
+    "current_gain": 2.0,
+    "metric": "completed_payload_mb",
+    "mean": 0.119104,
+    "sd": 0.07433416092214938,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Fresh-post-upload",
+    "checkpoint": 500,
+    "current_gain": 2.0,
+    "metric": "timer_accounted_payload_mb",
+    "mean": 0.119104,
+    "sd": 0.07433416092214938,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Fresh-post-upload",
+    "checkpoint": 500,
+    "current_gain": 2.0,
+    "metric": "entry_credited_mb",
+    "mean": 0.119104,
+    "sd": 0.07433416092214938,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Fresh-post-upload",
+    "checkpoint": 500,
+    "current_gain": 2.0,
+    "metric": "sensor_residual_mb",
+    "mean": 44.248096000000004,
+    "sd": 0.01354554834622799,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Fresh-post-upload",
+    "checkpoint": 500,
+    "current_gain": 2.0,
+    "metric": "inflight_residual_mb",
+    "mean": 0,
+    "sd": 0.0,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Fresh-post-upload",
+    "checkpoint": 500,
+    "current_gain": 2.0,
+    "metric": "overflow_mb",
+    "mean": 4.284280000000001,
+    "sd": 0.08254155801776454,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Fresh-post-upload",
+    "checkpoint": 500,
+    "current_gain": 2.0,
+    "metric": "uncredited_cleared_mb",
+    "mean": 0.002116000000000003,
+    "sd": 0.0012620142629938907,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Fresh-post-upload",
+    "checkpoint": 500,
+    "current_gain": 2.0,
+    "metric": "duplicate_credit_mb",
+    "mean": 0.0,
+    "sd": 0.0,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Fresh-post-upload",
+    "checkpoint": 500,
+    "current_gain": 2.0,
+    "metric": "energy_kj",
+    "mean": 90.66968244229368,
+    "sd": 6.492301931158675,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Fresh-post-upload",
+    "checkpoint": 500,
+    "current_gain": 2.0,
+    "metric": "completed_payload_mb_per_kj",
+    "mean": 0.0013781602886401693,
+    "sd": 0.0008626564354620196,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Fresh-post-upload",
+    "checkpoint": 500,
+    "current_gain": 2.0,
+    "metric": "jain_initiations",
+    "mean": 0.079,
+    "sd": 0.046287147244132465,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Fresh-post-upload",
+    "checkpoint": 500,
+    "current_gain": 2.0,
+    "metric": "nearsep_percent",
+    "mean": 0.66,
+    "sd": 0.6863308240200202,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
+    "method": "Fresh-post-upload",
+    "checkpoint": 500,
+    "current_gain": 2.0,
+    "metric": "overflow_node_fraction",
+    "mean": 0.059782666666666665,
+    "sd": 0.0011055225009017219,
+    "n_seeds": 5,
+    "n_scenarios_per_seed": 20
+  },
+  {
     "method": "L-only",
     "checkpoint": 400,
     "current_gain": 0.0,

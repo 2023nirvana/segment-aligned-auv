@@ -2805,6 +2805,771 @@
     ]
   },
   {
+    "reference": "Fresh-SA-LAC",
+    "comparator": "Fresh-post-upload",
+    "checkpoint": 500,
+    "current_gain": 0.0,
+    "metric": "upload_initiations",
+    "difference_salac_minus_comparator": 20.59,
+    "ci95_low": 16.346623504975533,
+    "ci95_high": 24.833376495024467,
+    "seed_differences": [
+      16.5,
+      17.6,
+      21.35,
+      24.25,
+      23.25
+    ]
+  },
+  {
+    "reference": "Fresh-SA-LAC",
+    "comparator": "Fresh-post-upload",
+    "checkpoint": 500,
+    "current_gain": 0.0,
+    "metric": "completed_uploads",
+    "difference_salac_minus_comparator": 20.34,
+    "ci95_low": 16.050100301788902,
+    "ci95_high": 24.629899698211098,
+    "seed_differences": [
+      16.25,
+      17.3,
+      21.1,
+      24.200000000000003,
+      22.85
+    ]
+  },
+  {
+    "reference": "Fresh-SA-LAC",
+    "comparator": "Fresh-post-upload",
+    "checkpoint": 500,
+    "current_gain": 0.0,
+    "metric": "completed_payload_mb",
+    "difference_salac_minus_comparator": 19.874448,
+    "ci95_low": 16.061225637307075,
+    "ci95_high": 23.687670362692927,
+    "seed_differences": [
+      15.98276,
+      17.36342,
+      20.76902,
+      23.01904,
+      22.238
+    ]
+  },
+  {
+    "reference": "Fresh-SA-LAC",
+    "comparator": "Fresh-post-upload",
+    "checkpoint": 500,
+    "current_gain": 0.0,
+    "metric": "timer_accounted_payload_mb",
+    "difference_salac_minus_comparator": 20.014548373648278,
+    "ci95_low": 16.18873937922973,
+    "ci95_high": 23.840357368066826,
+    "seed_differences": [
+      16.065870433959567,
+      17.50589398950843,
+      21.018350396593473,
+      23.066531274523697,
+      22.41609577365623
+    ]
+  },
+  {
+    "reference": "Fresh-SA-LAC",
+    "comparator": "Fresh-post-upload",
+    "checkpoint": 500,
+    "current_gain": 0.0,
+    "metric": "entry_credited_mb",
+    "difference_salac_minus_comparator": 20.25982,
+    "ci95_low": 16.555094205120938,
+    "ci95_high": 23.964545794879065,
+    "seed_differences": [
+      16.45924,
+      17.82026,
+      21.134,
+      23.10486,
+      22.78074
+    ]
+  },
+  {
+    "reference": "Fresh-SA-LAC",
+    "comparator": "Fresh-post-upload",
+    "checkpoint": 500,
+    "current_gain": 0.0,
+    "metric": "sensor_residual_mb",
+    "difference_salac_minus_comparator": -16.454044,
+    "ci95_low": -20.092251253337842,
+    "ci95_high": -12.815836746662159,
+    "seed_differences": [
+      -12.870219999999996,
+      -13.8993,
+      -17.24006,
+      -19.250420000000002,
+      -19.010220000000004
+    ]
+  },
+  {
+    "reference": "Fresh-SA-LAC",
+    "comparator": "Fresh-post-upload",
+    "checkpoint": 500,
+    "current_gain": 0.0,
+    "metric": "inflight_residual_mb",
+    "difference_salac_minus_comparator": 0.24527162635171887,
+    "ci95_low": 0.048374795196712284,
+    "ci95_high": 0.44216845750672545,
+    "seed_differences": [
+      0.39336956604043477,
+      0.3143660104915693,
+      0.11564960340652755,
+      0.0383287254762959,
+      0.36464422634376686
+    ]
+  },
+  {
+    "reference": "Fresh-SA-LAC",
+    "comparator": "Fresh-post-upload",
+    "checkpoint": 500,
+    "current_gain": 0.0,
+    "metric": "overflow_mb",
+    "difference_salac_minus_comparator": -4.193952,
+    "ci95_low": -4.382740811964414,
+    "ci95_high": -4.005163188035587,
+    "seed_differences": [
+      -3.9221000000000004,
+      -4.26922,
+      -4.25974,
+      -4.262519999999999,
+      -4.2561800000000005
+    ]
+  },
+  {
+    "reference": "Fresh-SA-LAC",
+    "comparator": "Fresh-post-upload",
+    "checkpoint": 500,
+    "current_gain": 0.0,
+    "metric": "uncredited_cleared_mb",
+    "difference_salac_minus_comparator": 0.3909960000000009,
+    "ci95_low": 0.32571290974605066,
+    "ci95_high": 0.45627909025395114,
+    "seed_differences": [
+      0.32026000000000077,
+      0.3525200000000008,
+      0.4104000000000009,
+      0.4449600000000011,
+      0.42684000000000105
+    ]
+  },
+  {
+    "reference": "Fresh-SA-LAC",
+    "comparator": "Fresh-post-upload",
+    "checkpoint": 500,
+    "current_gain": 0.0,
+    "metric": "duplicate_credit_mb",
+    "difference_salac_minus_comparator": 0.0,
+    "ci95_low": 0.0,
+    "ci95_high": 0.0,
+    "seed_differences": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "reference": "Fresh-SA-LAC",
+    "comparator": "Fresh-post-upload",
+    "checkpoint": 500,
+    "current_gain": 0.0,
+    "metric": "energy_kj",
+    "difference_salac_minus_comparator": 31.74278012686286,
+    "ci95_low": 19.31182907224386,
+    "ci95_high": 44.17373118148186,
+    "seed_differences": [
+      17.0690368039984,
+      28.606926059589938,
+      31.206089989955387,
+      42.81185320587599,
+      39.019994574894596
+    ]
+  },
+  {
+    "reference": "Fresh-SA-LAC",
+    "comparator": "Fresh-post-upload",
+    "checkpoint": 500,
+    "current_gain": 0.0,
+    "metric": "completed_payload_mb_per_kj",
+    "difference_salac_minus_comparator": 0.16657596187179227,
+    "ci95_low": 0.1433683329346622,
+    "ci95_high": 0.18978359080892235,
+    "seed_differences": [
+      0.14044956120116334,
+      0.15733109021279132,
+      0.16649603051860432,
+      0.18362352439089963,
+      0.1849796030355027
+    ]
+  },
+  {
+    "reference": "Fresh-SA-LAC",
+    "comparator": "Fresh-post-upload",
+    "checkpoint": 500,
+    "current_gain": 0.0,
+    "metric": "jain_initiations",
+    "difference_salac_minus_comparator": 0.879046467917435,
+    "ci95_low": 0.7904258159770565,
+    "ci95_high": 0.9676671198578135,
+    "seed_differences": [
+      0.7582129321854292,
+      0.8890823686195353,
+      0.8899696664548464,
+      0.9121328826847102,
+      0.945834489642654
+    ]
+  },
+  {
+    "reference": "Fresh-SA-LAC",
+    "comparator": "Fresh-post-upload",
+    "checkpoint": 500,
+    "current_gain": 0.0,
+    "metric": "nearsep_percent",
+    "difference_salac_minus_comparator": -0.15000000000000005,
+    "ci95_low": -2.497713779945356,
+    "ci95_high": 2.197713779945356,
+    "seed_differences": [
+      0.6900000000000001,
+      0.8200000000000001,
+      -3.5200000000000005,
+      0.8300000000000001,
+      0.43
+    ]
+  },
+  {
+    "reference": "Fresh-SA-LAC",
+    "comparator": "Fresh-post-upload",
+    "checkpoint": 500,
+    "current_gain": 0.0,
+    "metric": "overflow_node_fraction",
+    "difference_salac_minus_comparator": -0.058506666666666665,
+    "ci95_low": -0.06114039312071007,
+    "ci95_high": -0.05587294021262326,
+    "seed_differences": [
+      -0.05472333333333333,
+      -0.05972333333333334,
+      -0.059296666666666664,
+      -0.059410000000000004,
+      -0.059379999999999995
+    ]
+  },
+  {
+    "reference": "Fresh-SA-LAC",
+    "comparator": "Fresh-post-upload",
+    "checkpoint": 500,
+    "current_gain": 1.0,
+    "metric": "upload_initiations",
+    "difference_salac_minus_comparator": 20.080000000000002,
+    "ci95_low": 16.218195404582275,
+    "ci95_high": 23.94180459541773,
+    "seed_differences": [
+      16.65,
+      17.099999999999998,
+      21.150000000000002,
+      23.900000000000002,
+      21.6
+    ]
+  },
+  {
+    "reference": "Fresh-SA-LAC",
+    "comparator": "Fresh-post-upload",
+    "checkpoint": 500,
+    "current_gain": 1.0,
+    "metric": "completed_uploads",
+    "difference_salac_minus_comparator": 19.78,
+    "ci95_low": 16.094380234878614,
+    "ci95_high": 23.46561976512139,
+    "seed_differences": [
+      16.599999999999998,
+      16.799999999999997,
+      20.8,
+      23.35,
+      21.35
+    ]
+  },
+  {
+    "reference": "Fresh-SA-LAC",
+    "comparator": "Fresh-post-upload",
+    "checkpoint": 500,
+    "current_gain": 1.0,
+    "metric": "completed_payload_mb",
+    "difference_salac_minus_comparator": 19.6227,
+    "ci95_low": 16.46028493196145,
+    "ci95_high": 22.785115068038547,
+    "seed_differences": [
+      16.48528,
+      17.47682,
+      20.50244,
+      22.54188,
+      21.10708
+    ]
+  },
+  {
+    "reference": "Fresh-SA-LAC",
+    "comparator": "Fresh-post-upload",
+    "checkpoint": 500,
+    "current_gain": 1.0,
+    "metric": "timer_accounted_payload_mb",
+    "difference_salac_minus_comparator": 19.829289208599704,
+    "ci95_low": 16.459423529648515,
+    "ci95_high": 23.199154887550893,
+    "seed_differences": [
+      16.497152590898608,
+      17.559931498863026,
+      20.775515760790878,
+      23.01680080948732,
+      21.297045382958682
+    ]
+  },
+  {
+    "reference": "Fresh-SA-LAC",
+    "comparator": "Fresh-post-upload",
+    "checkpoint": 500,
+    "current_gain": 1.0,
+    "metric": "entry_credited_mb",
+    "difference_salac_minus_comparator": 20.042804,
+    "ci95_low": 16.625611751637074,
+    "ci95_high": 23.459996248362927,
+    "seed_differences": [
+      16.53922,
+      17.92838,
+      20.98584,
+      23.31128,
+      21.4493
+    ]
+  },
+  {
+    "reference": "Fresh-SA-LAC",
+    "comparator": "Fresh-post-upload",
+    "checkpoint": 500,
+    "current_gain": 1.0,
+    "metric": "sensor_residual_mb",
+    "difference_salac_minus_comparator": -16.172108,
+    "ci95_low": -19.512207306049074,
+    "ci95_high": -12.832008693950929,
+    "seed_differences": [
+      -12.848599999999998,
+      -13.989580000000004,
+      -17.04414,
+      -19.39416,
+      -17.58406
+    ]
+  },
+  {
+    "reference": "Fresh-SA-LAC",
+    "comparator": "Fresh-post-upload",
+    "checkpoint": 500,
+    "current_gain": 1.0,
+    "metric": "inflight_residual_mb",
+    "difference_salac_minus_comparator": 0.21351479140029694,
+    "ci95_low": 0.05680311718365033,
+    "ci95_high": 0.37022646561694356,
+    "seed_differences": [
+      0.042067409101391215,
+      0.36844850113697636,
+      0.2103242392091232,
+      0.29447919051267896,
+      0.15225461704131504
+    ]
+  },
+  {
+    "reference": "Fresh-SA-LAC",
+    "comparator": "Fresh-post-upload",
+    "checkpoint": 500,
+    "current_gain": 1.0,
+    "metric": "overflow_mb",
+    "difference_salac_minus_comparator": -4.197948,
+    "ci95_low": -4.356920299726125,
+    "ci95_high": -4.038975700273875,
+    "seed_differences": [
+      -3.98734,
+      -4.173400000000001,
+      -4.25866,
+      -4.3144,
+      -4.255940000000001
+    ]
+  },
+  {
+    "reference": "Fresh-SA-LAC",
+    "comparator": "Fresh-post-upload",
+    "checkpoint": 500,
+    "current_gain": 1.0,
+    "metric": "uncredited_cleared_mb",
+    "difference_salac_minus_comparator": 0.29626800000000086,
+    "ci95_low": 0.25180362353738867,
+    "ci95_high": 0.34073237646261306,
+    "seed_differences": [
+      0.24774000000000068,
+      0.27376000000000067,
+      0.3126600000000011,
+      0.339500000000001,
+      0.3076800000000009
+    ]
+  },
+  {
+    "reference": "Fresh-SA-LAC",
+    "comparator": "Fresh-post-upload",
+    "checkpoint": 500,
+    "current_gain": 1.0,
+    "metric": "duplicate_credit_mb",
+    "difference_salac_minus_comparator": 0.0,
+    "ci95_low": 0.0,
+    "ci95_high": 0.0,
+    "seed_differences": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "reference": "Fresh-SA-LAC",
+    "comparator": "Fresh-post-upload",
+    "checkpoint": 500,
+    "current_gain": 1.0,
+    "metric": "energy_kj",
+    "difference_salac_minus_comparator": 29.35591857451024,
+    "ci95_low": 19.414974504846008,
+    "ci95_high": 39.296862644174475,
+    "seed_differences": [
+      18.40554947681187,
+      25.858671845991694,
+      28.268073329019074,
+      38.21761816596424,
+      36.02968005476433
+    ]
+  },
+  {
+    "reference": "Fresh-SA-LAC",
+    "comparator": "Fresh-post-upload",
+    "checkpoint": 500,
+    "current_gain": 1.0,
+    "metric": "completed_payload_mb_per_kj",
+    "difference_salac_minus_comparator": 0.16381309814707626,
+    "ci95_low": 0.14568841473181085,
+    "ci95_high": 0.18193778156234167,
+    "seed_differences": [
+      0.1433186728600445,
+      0.15807288917581275,
+      0.16206397527568905,
+      0.17934187806361473,
+      0.1762680753602202
+    ]
+  },
+  {
+    "reference": "Fresh-SA-LAC",
+    "comparator": "Fresh-post-upload",
+    "checkpoint": 500,
+    "current_gain": 1.0,
+    "metric": "jain_initiations",
+    "difference_salac_minus_comparator": 0.8650363446978294,
+    "ci95_low": 0.7893291302281347,
+    "ci95_high": 0.9407435591675242,
+    "seed_differences": [
+      0.7882773885406057,
+      0.8167211470467446,
+      0.8769043183047138,
+      0.9147270364780618,
+      0.9285518331190211
+    ]
+  },
+  {
+    "reference": "Fresh-SA-LAC",
+    "comparator": "Fresh-post-upload",
+    "checkpoint": 500,
+    "current_gain": 1.0,
+    "metric": "nearsep_percent",
+    "difference_salac_minus_comparator": -0.12599999999999992,
+    "ci95_low": -1.3806214444184097,
+    "ci95_high": 1.12862144441841,
+    "seed_differences": [
+      -0.17999999999999994,
+      0.24000000000000005,
+      -1.8399999999999999,
+      0.4600000000000001,
+      0.6900000000000001
+    ]
+  },
+  {
+    "reference": "Fresh-SA-LAC",
+    "comparator": "Fresh-post-upload",
+    "checkpoint": 500,
+    "current_gain": 1.0,
+    "metric": "overflow_node_fraction",
+    "difference_salac_minus_comparator": -0.058458666666666666,
+    "ci95_low": -0.060652032136053864,
+    "ci95_high": -0.05626530119727947,
+    "seed_differences": [
+      -0.05555,
+      -0.058146666666666666,
+      -0.05930666666666667,
+      -0.06008666666666666,
+      -0.05920333333333333
+    ]
+  },
+  {
+    "reference": "Fresh-SA-LAC",
+    "comparator": "Fresh-post-upload",
+    "checkpoint": 500,
+    "current_gain": 2.0,
+    "metric": "upload_initiations",
+    "difference_salac_minus_comparator": 18.89,
+    "ci95_low": 14.78700966726435,
+    "ci95_high": 22.99299033273565,
+    "seed_differences": [
+      16.0,
+      14.950000000000001,
+      20.35,
+      22.85,
+      20.299999999999997
+    ]
+  },
+  {
+    "reference": "Fresh-SA-LAC",
+    "comparator": "Fresh-post-upload",
+    "checkpoint": 500,
+    "current_gain": 2.0,
+    "metric": "completed_uploads",
+    "difference_salac_minus_comparator": 18.62,
+    "ci95_low": 14.529899609929675,
+    "ci95_high": 22.710100390070327,
+    "seed_differences": [
+      15.75,
+      14.700000000000001,
+      20.1,
+      22.6,
+      19.95
+    ]
+  },
+  {
+    "reference": "Fresh-SA-LAC",
+    "comparator": "Fresh-post-upload",
+    "checkpoint": 500,
+    "current_gain": 2.0,
+    "metric": "completed_payload_mb",
+    "difference_salac_minus_comparator": 18.767612,
+    "ci95_low": 15.377748277797316,
+    "ci95_high": 22.157475722202683,
+    "seed_differences": [
+      16.083199999999998,
+      15.81214,
+      20.138119999999997,
+      22.10246,
+      19.702140000000004
+    ]
+  },
+  {
+    "reference": "Fresh-SA-LAC",
+    "comparator": "Fresh-post-upload",
+    "checkpoint": 500,
+    "current_gain": 2.0,
+    "metric": "timer_accounted_payload_mb",
+    "difference_salac_minus_comparator": 18.943330286307667,
+    "ci95_low": 15.57474967748528,
+    "ci95_high": 22.311910895130055,
+    "seed_differences": [
+      16.118818697210386,
+      16.132703708210272,
+      20.33995969633511,
+      22.209318254369812,
+      19.915851075412753
+    ]
+  },
+  {
+    "reference": "Fresh-SA-LAC",
+    "comparator": "Fresh-post-upload",
+    "checkpoint": 500,
+    "current_gain": 2.0,
+    "metric": "entry_credited_mb",
+    "difference_salac_minus_comparator": 19.183712,
+    "ci95_low": 15.85145876040905,
+    "ci95_high": 22.51596523959095,
+    "seed_differences": [
+      16.47488,
+      16.30348,
+      20.501559999999998,
+      22.395680000000002,
+      20.24296
+    ]
+  },
+  {
+    "reference": "Fresh-SA-LAC",
+    "comparator": "Fresh-post-upload",
+    "checkpoint": 500,
+    "current_gain": 2.0,
+    "metric": "sensor_residual_mb",
+    "difference_salac_minus_comparator": -15.314412,
+    "ci95_low": -18.455333878370602,
+    "ci95_high": -12.173490121629401,
+    "seed_differences": [
+      -12.80638,
+      -12.55518,
+      -16.58372,
+      -18.33542,
+      -16.29136
+    ]
+  },
+  {
+    "reference": "Fresh-SA-LAC",
+    "comparator": "Fresh-post-upload",
+    "checkpoint": 500,
+    "current_gain": 2.0,
+    "metric": "inflight_residual_mb",
+    "difference_salac_minus_comparator": 0.2403817136923315,
+    "ci95_low": 0.12444566595943099,
+    "ci95_high": 0.35631776142523197,
+    "seed_differences": [
+      0.3560613027896105,
+      0.17077629178972753,
+      0.16160030366488853,
+      0.18636174563018534,
+      0.3271089245872455
+    ]
+  },
+  {
+    "reference": "Fresh-SA-LAC",
+    "comparator": "Fresh-post-upload",
+    "checkpoint": 500,
+    "current_gain": 2.0,
+    "metric": "overflow_mb",
+    "difference_salac_minus_comparator": -4.11582,
+    "ci95_low": -4.357341464375802,
+    "ci95_high": -3.874298535624199,
+    "seed_differences": [
+      -3.8661000000000003,
+      -3.9508000000000005,
+      -4.2219999999999995,
+      -4.308000000000001,
+      -4.232200000000001
+    ]
+  },
+  {
+    "reference": "Fresh-SA-LAC",
+    "comparator": "Fresh-post-upload",
+    "checkpoint": 500,
+    "current_gain": 2.0,
+    "metric": "uncredited_cleared_mb",
+    "difference_salac_minus_comparator": 0.23679200000000084,
+    "ci95_low": 0.1947857505008221,
+    "ci95_high": 0.27879824949917953,
+    "seed_differences": [
+      0.18744000000000072,
+      0.2252400000000007,
+      0.25558000000000086,
+      0.27746000000000104,
+      0.23824000000000084
+    ]
+  },
+  {
+    "reference": "Fresh-SA-LAC",
+    "comparator": "Fresh-post-upload",
+    "checkpoint": 500,
+    "current_gain": 2.0,
+    "metric": "duplicate_credit_mb",
+    "difference_salac_minus_comparator": 0.0,
+    "ci95_low": 0.0,
+    "ci95_high": 0.0,
+    "seed_differences": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "reference": "Fresh-SA-LAC",
+    "comparator": "Fresh-post-upload",
+    "checkpoint": 500,
+    "current_gain": 2.0,
+    "metric": "energy_kj",
+    "difference_salac_minus_comparator": 28.181221388163777,
+    "ci95_low": 19.121965164643534,
+    "ci95_high": 37.24047761168402,
+    "seed_differences": [
+      18.50264474749126,
+      25.24458226272617,
+      26.410768191178292,
+      36.79234476350439,
+      33.95576697591878
+    ]
+  },
+  {
+    "reference": "Fresh-SA-LAC",
+    "comparator": "Fresh-post-upload",
+    "checkpoint": 500,
+    "current_gain": 2.0,
+    "metric": "completed_payload_mb_per_kj",
+    "difference_salac_minus_comparator": 0.1569271428445481,
+    "ci95_low": 0.1378906575681197,
+    "ci95_high": 0.1759636281209765,
+    "seed_differences": [
+      0.14035952371858632,
+      0.14248296029644766,
+      0.15982333523308306,
+      0.17615500344133178,
+      0.16581489153329163
+    ]
+  },
+  {
+    "reference": "Fresh-SA-LAC",
+    "comparator": "Fresh-post-upload",
+    "checkpoint": 500,
+    "current_gain": 2.0,
+    "metric": "jain_initiations",
+    "difference_salac_minus_comparator": 0.8246028478554743,
+    "ci95_low": 0.7074462899227267,
+    "ci95_high": 0.9417594057882219,
+    "seed_differences": [
+      0.7479286521173817,
+      0.6994845128993661,
+      0.8763870985647034,
+      0.9081125479899024,
+      0.8911014277060182
+    ]
+  },
+  {
+    "reference": "Fresh-SA-LAC",
+    "comparator": "Fresh-post-upload",
+    "checkpoint": 500,
+    "current_gain": 2.0,
+    "metric": "nearsep_percent",
+    "difference_salac_minus_comparator": 0.10999999999999996,
+    "ci95_low": -0.5002497496208422,
+    "ci95_high": 0.7202497496208422,
+    "seed_differences": [
+      -0.14,
+      0.55,
+      -0.6300000000000001,
+      0.45999999999999996,
+      0.30999999999999994
+    ]
+  },
+  {
+    "reference": "Fresh-SA-LAC",
+    "comparator": "Fresh-post-upload",
+    "checkpoint": 500,
+    "current_gain": 2.0,
+    "metric": "overflow_node_fraction",
+    "difference_salac_minus_comparator": -0.057440000000000005,
+    "ci95_low": -0.06073806542575037,
+    "ci95_high": -0.05414193457424964,
+    "seed_differences": [
+      -0.053963333333333335,
+      -0.05528,
+      -0.05887333333333334,
+      -0.06008,
+      -0.05900333333333333
+    ]
+  },
+  {
     "reference": "SA-LAC",
     "comparator": "L-only",
     "checkpoint": 400,

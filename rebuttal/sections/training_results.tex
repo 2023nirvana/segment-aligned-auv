@@ -1,0 +1,38 @@
+% Generated from all five seeds and all three current conditions.
+Both controls completed five training seeds at 500 episodes. Evaluation covers three current conditions and 600 episodes. The retrained SA-LAC and duration-correct post-upload control share the trainer, architecture, and auxiliary-learning settings. In the nominal environment, segment learning completes 20.46 services and 19.959 Mb on average, compared with 0.12 services and 0.084 Mb for continuation (Table~\ref{tab:fresh_nominal}). Every training seed favors segment learning on both outcomes. The paired count gain is $20.34\;[16.05,24.63]$; the payload gain is $19.87\;[16.06,23.69]$ Mb.
+
+This supports segment learning at the tested 500-episode budget. The continuation control produces few completed services even with correct service duration and post-upload states, so an incorrect entry bootstrap alone cannot explain this comparison. The experiment compares learning horizons under the specified task reward and training budget, rather than ranking all SMDP learners.
+\begin{table}[htbp]\centering\small
+\caption{Same-trainer nominal comparison: five-seed mean $\pm$ SD; 20 scenarios per seed.}\label{tab:fresh_nominal}
+\begin{tabular}{@{}lrr@{}}\toprule
+Method & Completed services & Completed payload (Mb) \\
+\midrule
+SA-LAC (retrained) & $20.460\pm3.506$ & $19.959\pm3.109$ \\
+Post-upload continuation & $0.120\pm0.076$ & $0.084\pm0.053$ \\
+\bottomrule\end{tabular}\end{table}
+\begin{figure}[htbp]\centering
+\includegraphics[width=\textwidth]{experiments/figures/fresh_post_upload.pdf}
+\caption{Retrained segment control and duration-correct continuation. Lines connect matching training-seed means; open points show seed means, and diamonds/bars show means and marginal 95\% $t$ intervals. Paired difference intervals are reported in Table~\ref{tab:fresh_paired}.}\label{fig:fresh_post_upload}
+\end{figure}
+\begin{table}[htbp]\centering\small
+\caption{Segment minus continuation: mean [paired 95\% CI]. Gain is the circulation multiplier; 0 denotes nominal conditions.}\label{tab:fresh_paired}
+\begin{tabular}{@{}lrr@{}}\toprule
+Gain & Completed services & Completed payload (Mb) \\
+\midrule
+0 & $20.34\;[16.05,24.63]$ & $19.87\;[16.06,23.69]$ \\
+1 & $19.78\;[16.09,23.47]$ & $19.62\;[16.46,22.79]$ \\
+2 & $18.62\;[14.53,22.71]$ & $18.77\;[15.38,22.16]$ \\
+\bottomrule\end{tabular}\end{table}
+\FloatBarrier
+\clearpage
+\subsubsection*{Verified training budgets}
+All ten runs completed 249,001 optimizer updates per AUV and 250,000 nominal environment steps. Continuation used 11--66 additional simulator steps after rollout cutoffs to obtain complete post-upload states. These tails contribute no motion replay or optimizer updates, and no unresolved macro-transition remains. Evaluation ends at $T=500$. Common seeds share initialization; trajectory-dependent random-number consumption does not imply identical subsequent arrival streams.
+\begin{table}[htbp]\centering\small
+\caption{Actual per-run budgets; tail steps show the range over five seeds.}\label{tab:fresh_budget}
+\begin{tabular}{@{}lrrr@{}}\toprule
+Method & Nominal steps & Updates/AUV & Tail steps \\
+\midrule
+SA-LAC (retrained) & 250,000 & 249,001 & 0 \\
+Post-upload continuation & 250,000 & 249,001 & 11--66 \\
+\bottomrule\end{tabular}\end{table}
+\FloatBarrier

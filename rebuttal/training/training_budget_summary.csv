@@ -1,0 +1,11 @@
+variant,seed,episodes,nominal_steps,extra_tail_steps,extra_simulator_fraction,motion_transitions,optimizer_updates_auv0,optimizer_updates_auv1,completed_macro_records,unresolved_macro_records,all_500_complete
+post_upload_q_segment_l,101,500,250000,30,0.00012,498353,249001,249001,324,0,True
+post_upload_q_segment_l,202,500,250000,38,0.000152,498456,249001,249001,317,0,True
+post_upload_q_segment_l,303,500,250000,11,4.4e-05,498724,249001,249001,278,0,True
+post_upload_q_segment_l,404,500,250000,66,0.000264,497020,249001,249001,512,0,True
+post_upload_q_segment_l,505,500,250000,43,0.000172,498375,249001,249001,339,0,True
+segment_control,101,500,250000,0,0.0,461121,249001,249001,0,0,True
+segment_control,202,500,250000,0,0.0,462497,249001,249001,0,0,True
+segment_control,303,500,250000,0,0.0,455860,249001,249001,0,0,True
+segment_control,404,500,250000,0,0.0,448722,249001,249001,0,0,True
+segment_control,505,500,250000,0,0.0,456537,249001,249001,0,0,True

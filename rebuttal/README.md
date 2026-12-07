@@ -1,23 +1,26 @@
 # Supplementary derivations and additional evaluation
 
-**Snapshot: 6 December 2026.** The frozen-policy evaluation is complete: 90 jobs,
-1,800 episodes. The new duration-correct post-upload continuation comparison is
-still training and has no completed comparison result in this snapshot.
+**Snapshot: 7 December 2026.** All additional evaluation is complete: 120 jobs,
+2,400 episodes. The archived-policy evaluation accounts for 90 jobs and 1,800
+episodes. The fresh segment/post-upload comparison adds 30 jobs and 600 episodes,
+after all ten training runs completed 500 episodes each.
 
 - **[English supplementary PDF](supplementary.pdf)**
 - **[中文补充材料 PDF](supplementary_CN.pdf)**
 - [English LaTeX source](supplementary.tex) / [中文 LaTeX source](supplementary_CN.tex)
-- [All 90 completed evaluation records](raw_results.zip)
+- [All 120 completed evaluation records](raw_results.zip)
 - [Seed summaries](experiments/results/seed_summary.csv),
   [paired differences and intervals](experiments/results/paired_effects.csv), and
   [factorial effects](experiments/results/factorial_effects.csv)
+- Verified per-run training budgets: [CSV](training/training_budget_summary.csv) /
+  [JSON](training/training_budget_summary.json)
 
 The document expands every methodology symbol and coefficient, derives the
 reference reset and return relations, proves the conditional tracking bound
 and service-count identity, and reports completed collection outcomes with
-paired uncertainty. It also specifies the ongoing continuation comparison.
+paired uncertainty. It also reports the completed matched continuation comparison.
 
-## Completed collection outcomes
+## Archived-policy completed collection outcomes
 
 Nominal environment, 500-episode checkpoints, five training seeds and 20 common
 500-step scenarios per seed:
@@ -41,6 +44,35 @@ batches, pending payload, residual sensor buffers, overflow and uncredited
 clearing. Reported 95% intervals are individual paired intervals across five
 training seeds.
 
+## Fresh matched continuation comparison
+
+These newly trained controls use the same trainer, architecture and auxiliary
+learning settings, with five matched training seeds and 20 evaluation scenarios
+per seed in each of three current conditions. Each run completed 500 training
+episodes, 250,000 nominal environment steps and 249,001 optimizer updates per
+AUV. The nominal results below are separate from the archived-policy table above.
+
+| Fresh control | Completed services, mean ± SD | Completed-batch payload, Mb |
+|---|---:|---:|
+| **SA-LAC (retrained segment control)** | **20.46 ± 3.51** | **19.959 ± 3.109** |
+| Duration-correct post-upload continuation | 0.12 ± 0.08 | 0.084 ± 0.053 |
+
+Segment minus continuation gives **20.34 [16.05, 24.63]** completed services and
+**19.87 [16.06, 23.69] Mb** completed payload (mean [paired 95% CI]). All five
+seeds favor segment learning on both outcomes. Gains also remain positive under
+both tested nonzero current settings. These results support the boundary/horizon
+choice at the tested 500-episode budget. They do not establish an independent
+Lyapunov benefit or universal superiority over SMDP formulations.
+
+Continuation uses elapsed discounting and complete post-upload states. Its
+11–66 extra simulator steps per training run resolve uploads at rollout cutoffs;
+these steps add no motion replay or optimizer updates. Evaluation stops at
+step 500. Common seeds share initialization, but trajectory-dependent random
+number consumption means subsequent arrival streams need not match. Both
+seed-505 runs resumed from learner checkpoints at episode boundaries; full
+simulator state was not restored, so exact uninterrupted trajectories are not
+claimed.
+
 ## Inspect and reproduce the results
 
 From this directory, with the repository's plotting dependencies installed:
@@ -52,8 +84,10 @@ python experiments/summarize_completion.py
 
 This recalculates seed means, paired intervals and factorial effects from
 per-episode records, verifies the archived initiation means, and regenerates
-the four figures and the English results fragment. The statistical replication
-unit is the training seed. There is no checkpoint selection using these tests.
+the five figures, the English evaluation results fragment, and the training
+results fragment in both English and Chinese. The recorded budget summaries
+supply the per-run training counts. The statistical replication unit is the
+training seed. There is no checkpoint selection using these tests.
 The raw archive omits only the server-specific output-path metadata; numerical
 records and source/checkpoint hashes are retained.
 

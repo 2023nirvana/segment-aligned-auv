@@ -15,7 +15,7 @@
 \renewcommand{\arraystretch}{1.15}
 \pagestyle{fancy}\fancyhf{}
 \fancyhead[L]{\small SA-LAC：补充说明（中文译稿）}
-\fancyhead[R]{\small 2026 年 12 月 6 日工作稿}
+\fancyhead[R]{\small 更新于 2026 年 12 月 7 日}
 \fancyfoot[C]{\thepage}
 \newtheorem{proposition}{命题}[section]
 \newtheorem{lemma}[proposition]{引理}
@@ -24,15 +24,14 @@
 \newcommand{\E}{\mathbb E}
 \newcommand{\R}{\mathbb R}
 \newcommand{\ind}{\mathbb I}
-\newcommand{\pending}{\textit{匹配的续接对照实验正在进行。五个训练种子全部完成训练与配对评估后，将补入结果。}}
 \renewcommand{\thesection}{S\arabic{section}}
 \renewcommand{\thefigure}{S\arabic{figure}}
 \renewcommand{\thetable}{S\arabic{table}}
 \setcounter{tocdepth}{1}
 \numberwithin{equation}{section}
 \title{补充说明与回复审稿实验\\[4pt]\large 面向异步水面辅助多 AUV 数据采集的分段对齐运动学习}
-\author{作者审阅用中文译稿}
-\date{2026 年 12 月 6 日}
+\author{}
+\date{2026 年 12 月 7 日}
 \begin{document}
 \maketitle
 \noindent SA-LAC 以每艘 AUV 的服务入口事件，为任务学习、辅助代价学习与漂移评估建立共同的运动分段时域。本补充材料先给出完整符号与推导，再通过完成服务数、完成批次载荷、传感器积压和海流扰动，评估这一设计的采集性能。
@@ -40,7 +39,9 @@
 \paragraph{核心证据。}
 在五个训练种子下，相比采用相同架构的 Entry-LAC 对照，SA-LAC 的平均完成服务数增加 17.6\%，完成批次载荷增加 10.9\%；相比 Entry-SAC，相应增幅为 23.1\% 和 14.6\%。这四项比较的配对 95\% 区间均不包含零。传感器积压与溢出减少，以及两个非零海流设置下持续存在的采集收益，为共同边界设计提供了相互补充的证据。完成依据模拟器上传计时器判定；测量协议与配对区间见第~\ref{sec:experiments}--\ref{sec:results}~节。
 
-主论文公式与章节编号均指归档投稿稿件。正在进行的正确时长折扣续接比较在结果部分单独说明。本文件为作者工作稿。正文、表格说明及图注已译为中文；公式、符号、缩写和图内英文标注保留，以便与英文稿逐项核对。
+已完成的新增比较采用五个种子和相同的 500 回合训练预算：分段控制组在标称测试条件下平均每回合完成 20.46 次服务，时长正确的上传后续接控制组为 0.12 次（表~\ref{tab:fresh_nominal}）。两组均保留分段对齐的辅助学习；该结果对应上述指定目标与预算。
+
+主论文公式与章节编号均指归档投稿稿件。正文、表格说明及图注已译为中文；公式、符号、缩写和图内英文标注保留，以便与英文稿逐项核对。
 
 \section*{阅读指引}
 \noindent\begin{tabularx}{\textwidth}{@{}lX@{}}
