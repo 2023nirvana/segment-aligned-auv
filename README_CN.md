@@ -13,7 +13,7 @@
 
 | 入口 | 文件 |
 |---|---|
-| 网站提交用英文回复 | [纯文本TXT](rebuttal/rebuttal_submission.txt)（按投稿框计数口径，含标题与链接共395词） |
+| 网站提交用英文回复 | [纯文本TXT](rebuttal/rebuttal_submission.txt)（按投稿框计数口径，含标题与链接共399词） |
 | 回复展示版 | [英文PDF](rebuttal/rebuttal.pdf) · [中文PDF](rebuttal/rebuttal_CN.pdf) |
 | 审稿关切定位 | [Reviewer对应章节与页码](rebuttal/README.md#reviewer-guide) |
 | 图表与原始记录 | [直接预览图表](rebuttal/README.md#figure-gallery) · [完整正式评估记录](rebuttal/raw_results.zip) |
