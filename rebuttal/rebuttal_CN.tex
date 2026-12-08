@@ -1,0 +1,30 @@
+\documentclass[UTF8,fontset=none,11pt,a4paper]{ctexart}
+\usepackage[margin=24mm]{geometry}
+\usepackage{mathptmx,microtype,parskip,hyperref}
+\setmainfont{Latin Modern Roman}
+\setCJKmainfont[AutoFakeSlant=.15]{Noto Serif CJK SC}
+\setCJKsansfont{Noto Sans CJK SC}
+\linespread{1.1}
+\hypersetup{colorlinks=true,urlcolor=blue}
+\urlstyle{same}
+\setlength{\parskip}{5pt}
+\begin{document}
+\begin{center}\Large\bfseries ICASSP 2027 作者回复（中文译稿）\end{center}
+\noindent\textbf{Reviewer 7D29.}\par\nopagebreak
+\noindent 感谢您提出澄清要求。我们的压缩表述可能导致了对已有定义和技术贡献的误解。本文的贡献是以同一服务入口为边界，对齐任务价值延续、辅助价值延续及漂移采样，同时保持异步采集任务持续运行（正文第2.1–2.3节）。
+
+\noindent 正文第2.1节已定义了观测、运动分段、入口标志和经验回放约定。式(2)之前的文字定义了运动后的距离、推进功率（W）、速度（m/s）、工作区域越界、溢出缓存数量及间距惩罚。
+
+\noindent \textit{补充材料S1}列出了符号和单位，并逐一解释各系数作为固定任务权重、阈值或归一化尺度的含义。例如，100 m的归一化尺度给出代价下界系数$10^{-4}$。15 m的速度项启用阈值与12 m的邻近代价尺度作用于不同项，均不同于6 m的服务半径。这些设计参数在对照实验中保持一致。\textit{补充材料S2及S3.2–S3.3}给出了参考目标重置关系、回报恒等式和条件性误差界的完整推导；前两项不依赖奖励权重。四页技术正文的篇幅限制要求我们作上述压缩。
+
+\noindent\textbf{Reviewer 460F.}\par\nopagebreak
+\noindent 感谢审稿人概括了事件语义与结论适用范围。\textit{补充材料S4.1}证明了双AUV模型中的发起数I、完成数C及未完成数U满足$I-C=U\le2$；\textit{S3.2–S3.3}在明确假设下建立了条件性误差界。评估采用五个训练种子，每个种子20个配对场景；按计时器判定的平均完成服务数为22.70，Entry-LAC和Entry-SAC分别为19.31和18.44，完整批次载荷分别增加2.14和2.77 Mb。四个配对95\%置信区间均不包含零（\textit{S6.1}）。完成判定遵循模拟器的上传计时器，独立于入口记账。
+
+\noindent\textbf{Reviewer 70C6.}\par\nopagebreak
+\noindent 感谢您的建议。正文第2.2节对运动分段采用标准终止掩码；同一边界还控制辅助目标与漂移采样。任务级SMDP则纳入上传奖励、经过的时长及目标重分配后的价值延续（\textit{补充材料S2.2–S2.3}）。$\mu=0$时固定的$\kappa_L L$正则项仍然存在；Lyapunov部分的独立性能收益尚未在统计上得到区分（\textit{S3.1、S6.1}）。续接对照与奖励适配性审计见\textit{S6.3–S6.4}；完成数偏低本身不能证明边界处理更优。相对于Entry-LAC/Entry-SAC的服务完成量收益在两种测试海流下均保持（\textit{S6.1}）。
+
+\noindent\textbf{Reviewer A7EC.}\par\nopagebreak
+\noindent 感谢您的意见。\textit{补充材料S6.1}报告了相对Entry-LAC/Entry-SAC的完整批次载荷收益，以及更低的传感器剩余缓存与溢出量，相应配对置信区间均不包含零。能效、均衡性及NearSep的变化仍无定论。误差界以critic比较关系及漂移条件为前提，不提供任务全程的安全保证（\textit{S3.2–S3.3}）。
+
+\noindent\textbf{补充材料.}\par\nopagebreak
+\noindent 受回复字数限制，详细说明与图表见以下仓库README中的Supplementary栏目：\par\noindent\url{https://github.com/2023nirvana/segment-aligned-auv}\end{document}

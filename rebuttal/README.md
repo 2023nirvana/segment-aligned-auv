@@ -1,4 +1,21 @@
-# Supplementary derivations and additional evaluation
+# ICASSP 2027 Rebuttal & Supplementary Materials
+
+**[Full English Supplementary Materials — PDF](supplementary.pdf)** · **[完整中文补充材料](supplementary_CN.pdf)**
+
+**[Read the Author Response online](RESPONSE.md)** · [Response PDF](rebuttal.pdf) · [Submission TXT](rebuttal_submission.txt) · [中文回复](RESPONSE_CN.md)
+
+**Quick navigation:** [Reviewer guide](#reviewer-guide) · [Completed outcomes](#archived-policy-completed-collection-outcomes) · [Continuation audit](#reward-compatibility-and-learned-policy-diagnostics-s64) · [Figure gallery](#figure-gallery) · [Reproduce results](#inspect-and-reproduce-the-results)
+
+## Reviewer guide
+
+Page numbers refer to the **18-page English supplementary PDF**. The full PDF contains the derivations; the guide below provides quick entry points.
+
+| Reviewer | Supplementary sections | English PDF pages |
+|---|---|---|
+| **7D29** | **S1:** notation, units, coefficients; **S2:** boundary derivations; **S3.2–S3.3:** conditional bound | **2–7** |
+| **460F** | **S4.1:** initiated/completed identity; **S3.2–S3.3:** assumptions and proof; **S6.1:** completed outcomes | **6–7, 11** |
+| **70C6** | **S2.2–S2.3:** terminal/SMDP semantics; **S3.1:** fixed regularizer; **S6.1:** currents and attribution; **S6.3–S6.4:** continuation and reward audit | **5–6, 13–18** |
+| **A7EC** | **S6.1:** completed payload, residual buffers, overflow and secondary metrics; **S3.2–S3.3:** conditional scope | **6–7, 11–12** |
 
 **Snapshot: 7 December 2026.** All formal additional evaluation is complete: 120 jobs,
 2,400 episodes. The archived-policy evaluation accounts for 90 jobs and 1,800
@@ -108,6 +125,39 @@ current comparison does not establish a competitive continuation baseline under
 a common mission-aligned objective. Training is complete; the diagnostics do
 not justify assuming that more epochs of the unchanged protocol would resolve
 this mismatch. All original numerical results remain available.
+
+## Figure gallery
+
+These previews are the same figures included in the supplementary PDF. The PDF captions and tables specify their statistical interpretation.
+
+### Completed services and payload — S6.1, p. 11
+
+![Completed services and payload: all five seed means with uncertainty](experiments/figures/completed_services.png)
+
+### Current-disturbance evaluation — S6.1, p. 13
+
+![Frozen-policy evaluation across circulation multipliers](experiments/figures/current_robustness.png)
+
+### Q/L alignment effects — S6.1, p. 14
+
+![Factorial effects and paired intervals](experiments/figures/factorial_effects.png)
+
+*The auxiliary-effect intervals do not establish an independent Lyapunov gain.*
+
+### Training diagnostic — S6.4, p. 18
+
+![Service initiations during training, all five seeds](experiments/figures/training_health.png)
+
+*Training initiations are distinct from completed-service evaluation. Read this curve together with the reward-compatibility audit; the continuation deficit is not presented as proof of general SMDP inferiority.*
+
+<details>
+<summary>Additional figures: payload accounting and inherited-reward continuation</summary>
+
+![Payload ledger, including separately reported uncredited clearing](experiments/figures/payload_accounting.png)
+
+![Fresh inherited-reward comparison, interpreted as a diagnostic](experiments/figures/fresh_post_upload.png)
+
+</details>
 
 ## Inspect and reproduce the results
 

@@ -2,28 +2,32 @@
 
 ## Supplementary
 
-**7 December 2026:** [Supplementary PDF](rebuttal/supplementary.pdf) ·
-[中文译稿](rebuttal/supplementary_CN.pdf) ·
-[Results, figures, proofs and reproducibility](rebuttal/README.md)
+### ICASSP 2027 Rebuttal & Supplementary Materials
 
-All additional evaluation is complete: 120 jobs and 2,400 episodes, covering
-finished services and payload, buffer accounting, current disturbances and
-alignment ablations. This includes 30 jobs and 600 episodes for the fresh
-segment/post-upload comparison, following ten completed 500-episode training
-runs. Supplement S6.3 preserves the nominal 20.46 versus 0.12 completed-service
-result as a diagnostic under the inherited motion reward. S6.4 shows why it
-does not establish superiority over a competitive mission-continuation learner:
-both controlled policies and learned-policy probes can earn higher continuing
-reward while completing fewer services. The archived SA-LAC completion gain
-(22.70 versus 19.31/18.44 for Entry-LAC/Entry-SAC) remains supported.
+**Updated 8 December 2026.**
 
-See the [reward audit](rebuttal/audit/FAIRNESS_OBJECTIVE_20261207.md)
-([JSON](rebuttal/audit/objective_sanity_20261207.json)) and
-[learner audit](rebuttal/audit/FAIRNESS_LEARNING_20261207.md)
-([JSON](rebuttal/audit/FAIRNESS_LEARNING_20261207.json)). Training is complete;
-extending the same reward protocol alone would not resolve its mismatch with
-completed collection. The [supplement guide](rebuttal/README.md) distinguishes
-the addressed reviewer concerns from the remaining comparison limits.
+> **[Open the full English Supplementary Materials (PDF)](rebuttal/supplementary.pdf)**
+>
+> **[Read the Author Response online](rebuttal/RESPONSE.md)** · **[Browse the reviewer guide and figures](rebuttal/README.md)**
+
+| Material | English | 中文 |
+|---|---|---|
+| **Rebuttal** | [Read online](rebuttal/RESPONSE.md) · [PDF](rebuttal/rebuttal.pdf) · [Submission TXT](rebuttal/rebuttal_submission.txt) | [在线阅读](rebuttal/RESPONSE_CN.md) · [PDF](rebuttal/rebuttal_CN.pdf) |
+| **Supplementary Materials** | **[Full PDF: definitions, proofs, experiments](rebuttal/supplementary.pdf)** | [完整中文PDF](rebuttal/supplementary_CN.pdf) |
+| **Evidence and navigation** | [Reviewer → section/page guide](rebuttal/README.md#reviewer-guide) · [Figures](rebuttal/README.md#figure-gallery) · [Raw evaluation records](rebuttal/raw_results.zip) | [中文仓库说明](README_CN.md) |
+
+The supplement includes all 120 formal evaluation jobs (2,400 episodes),
+notation and coefficient explanations, complete derivations, completed-service
+and payload measurements, current tests, and separate continuation diagnostics.
+The reward-compatibility audit in **S6.3–S6.4** explains why the inherited-reward
+continuation result is not evidence of superiority over a competitive SMDP
+learner. Independent Lyapunov gains remain unresolved; the completed-outcome
+gains against Entry-LAC and Entry-SAC are reported with paired uncertainty.
+
+[![Completed-service and payload evaluation across five seeds](rebuttal/experiments/figures/completed_services.png)](rebuttal/supplementary.pdf)
+
+*Preview: frozen-policy completed services and payload (Supplement S6.1). The
+full document distinguishes marginal error bars from paired-comparison intervals.*
 
 ---
 

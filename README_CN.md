@@ -3,15 +3,22 @@
 这是论文配套代码与实验记录，原始实验快照对应 2026-09-15。
 英文首页见 [README.md](README.md)。
 
-## 补充材料（2026-12-07）
+## ICASSP 2027 Rebuttal 与 Supplementary Materials
 
-**[英文补充材料](rebuttal/supplementary.pdf)** ·
-**[完整中文译稿](rebuttal/supplementary_CN.pdf)** ·
-[结果、图表、推导与复算方法](rebuttal/README.md)
+**更新：2026-12-08。**
 
-正式新增评估已全部完成，共 120 项作业、2,400 个回合，包含完成服务与载荷、缓存核算、海流扰动和对齐消融。其中，新训练的分段/上传后续接比较已完成 10 次各 500 个 episode 的训练，以及 30 项作业、600 个回合的评估。S6.3保留名义环境20.46对0.12次完成服务的原始结果，将其解释为继承运动奖励下的诊断，不能据此证明分段方法优于有竞争力的任务级SMDP。S6.4的受控策略和实际学习策略检查均发现：延续奖励可以更高，完成采集却更少。归档SA-LAC的22.70次对Entry-LAC/Entry-SAC的19.31/18.44次完成收益继续保留。
+> **[英文补充材料完整版PDF](rebuttal/supplementary.pdf)** · **[中文补充材料PDF](rebuttal/supplementary_CN.pdf)**
+>
+> **[英文回复在线阅读](rebuttal/RESPONSE.md)** · **[中文回复在线阅读](rebuttal/RESPONSE_CN.md)**
 
-证据见[奖励适配性审计](rebuttal/audit/FAIRNESS_OBJECTIVE_20261207.md)（[JSON](rebuttal/audit/objective_sanity_20261207.json)）及[学习状态审计](rebuttal/audit/FAIRNESS_LEARNING_20261207.md)（[JSON](rebuttal/audit/FAIRNESS_LEARNING_20261207.json)）。训练已经完成；单纯延长同一奖励下的训练不能解决奖励与完成指标不一致的问题。[补充材料说明](rebuttal/README.md)列明了已回答的审稿关切及仍未确立的结论。
+| 入口 | 文件 |
+|---|---|
+| 网站提交用英文回复 | [纯文本TXT](rebuttal/rebuttal_submission.txt)（含标题、链接共368空格词／395连字符拆分词） |
+| 回复展示版 | [英文PDF](rebuttal/rebuttal.pdf) · [中文PDF](rebuttal/rebuttal_CN.pdf) |
+| 审稿关切定位 | [Reviewer对应章节与页码](rebuttal/README.md#reviewer-guide) |
+| 图表与原始记录 | [直接预览图表](rebuttal/README.md#figure-gallery) · [完整正式评估记录](rebuttal/raw_results.zip) |
+
+正式评估共120项、2400回合，另有单独报告的CPU诊断。S6.3–S6.4保留续接结果并解释奖励与完成量的排序反转；该结果不作为竞争性SMDP基线优势证据，Lyapunov独立增益仍未确立。相对Entry-LAC和Entry-SAC的完成量及载荷收益在补充材料中给出配对区间。
 
 ## 最快的使用方式
 
