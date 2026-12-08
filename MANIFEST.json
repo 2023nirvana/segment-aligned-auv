@@ -38,8 +38,8 @@
     },
     {
       "path": "README_CN.md",
-      "bytes": 3218,
-      "sha256": "d940a189c9e49eb6745dcf5b2094dce25dfdf18b68a76533bed50e9645398411",
+      "bytes": 3215,
+      "sha256": "93024e272620829619461e65a6d93452df411a3558e86cb040c67b5706789299",
       "adaptation": "new release documentation, metadata, test, or orchestration"
     },
     {

@@ -2,7 +2,7 @@
 
 [Submission text](rebuttal_submission.txt) · [Response PDF](rebuttal.pdf) · [中文译稿](RESPONSE_CN.md) · [Supplementary Materials](README.md)
 
-The submission text contains 368 whitespace-delimited words, including reviewer headings and the URL (395 under the hyphen-split check). Use the plain-text file for the submission form; this page adds display formatting.
+The submission text contains 395 words, including reviewer headings and the URL, using the submission portal counting convention confirmed by the author. Use the plain-text file for the submission form; this page adds display formatting.
 
 ## Reviewer 7D29
 Thank you for requesting clarification. Our compressed presentation may have led to a misunderstanding of the definitions and contribution. Our shared service-entry boundary aligns task continuation, auxiliary continuation, and drift sampling while preserving the asynchronous mission (Secs. 2.1–2.3).
@@ -15,10 +15,10 @@ Section 2.1 already defines observations, segments, entry flags, and replay conv
 We appreciate your account of event semantics and scope. *Supplement S4.1* proves $I-C=U\le2$ for initiated, completed, and unfinished services in this two-AUV model; *S3.2–S3.3* establish the conditional bound under explicit assumptions. Across five seeds and 20 paired scenarios per seed, timer-completed services average 22.70 versus 19.31/18.44 for Entry-LAC/Entry-SAC, with completed-payload gains of 2.14/2.77 Mb. All four paired 95% intervals exclude zero (*S6.1*). Completion follows simulator upload timers, independently of entry credit.
 
 ## Reviewer 70C6
-Thank you. Section 2.2 uses standard terminal masking for motion segments; the shared boundary also governs auxiliary targets and drift samples. A mission SMDP instead includes upload rewards, elapsed duration, and post-reassignment continuation (*Supplement S2.2–S2.3*). The fixed $\kappa_L L$ regularizer remains at $\mu=0$; independent Lyapunov gains remain unresolved (*S3.1, S6.1*). The continuation comparison and reward-compatibility audit are reported in *S6.3–S6.4*; low completion alone does not establish boundary superiority. Completion gains against Entry-LAC/Entry-SAC persist under both tested currents (*S6.1*).
+Thank you. SA-LAC aligns Q, auxiliary cost and drift with one motion segment, using standard terminal masks without extra networks or synchronization (*S2.2–S2.3*). The $\kappa_L L$ term still regularizes actions at $\mu=0$; independent Lyapunov gains remain unresolved (*S3.1, S6.1*). The continuation study identifies a reward/completion mismatch and is reported as a diagnostic (*S6.3–S6.4*). All five seeds favor SA-LAC in nominal completed services and payload over both entry controls; gains persist under both tested currents without retraining, with paired intervals above zero (*S6.1*).
 
 ## Reviewer A7EC
-Thank you. *Supplement S6.1* reports completed-payload gains and lower residual sensor buffers and overflow versus Entry-LAC/Entry-SAC, with paired intervals excluding zero. Efficiency, balance, and NearSep remain inconclusive. The bound is conditional on critic and drift assumptions, without mission-wide safety guarantees (*S3.2–S3.3*).
+Thank you. The gains extend to finished collection: unfinished uploads receive no completed-payload credit. Higher completed payload, lower residual buffers and less overflow all have paired 95% intervals excluding zero against Entry-LAC/Entry-SAC (*S6.1*). Together, these outcomes show more collected data and less backlog within the same horizon. Efficiency, balance and NearSep remain inconclusive; the conditional bound concerns pre-entry tracking rather than mission safety (*S3.2–S3.3*).
 
 ## Supplementary Materials
 Given the word limit, details and figures appear under Supplementary: https://github.com/2023nirvana/segment-aligned-auv
